@@ -128,3 +128,5 @@ Date, slug, term used, volume (from Google + Keyword Surfer where available).
 2026-11-26 | sitaramdas-omkarnath-amrit-katha-part-1.html | "thakur sitaramdas omkarnath" | no live keyword tool in this run, chosen for search intent
 2026-11-27 | sitaramdas-omkarnath-amrit-katha-part-2.html | "thakur sitaramdas omkarnath stories" | no live keyword tool in this run, chosen for search intent
 2026-11-27 | parashurama-kalpa-sutra-chapter-1-initiation.html | "parashurama kalpa sutra" | no live keyword tool in this run, chosen for search intent
+2026-11-28 | sitaramdas-omkarnath-biography-life-and-the-name.html | "sitaramdas omkarnath biography" | no live keyword tool in this run, chosen for search intent
+2026-11-28 | yogishananda-natha-thoughts-of-a-shakta.html | "yogishananda natha" | no live keyword tool in this run, chosen for search intent

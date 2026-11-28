@@ -168,8 +168,8 @@ Tick lines like: `- [x] guruji | URL -> slug.html`
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/parashurama-kalpa-sutra.html -> parashurama-kalpa-sutra-chapter-1-initiation.html
 
 ## Other writers: reference entries (do after the rest)
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/blog-page_12.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/introduction-in-interesting-passage-in.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/blog-page_12.html -> sitaramdas-omkarnath-biography-life-and-the-name.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/introduction-in-interesting-passage-in.html -> yogishananda-natha-thoughts-of-a-shakta.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/more-than-any-other-teacher-in-this.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/durgaprasanna-paramahamsa.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/trailanga-swami.html
