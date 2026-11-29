@@ -130,3 +130,5 @@ Date, slug, term used, volume (from Google + Keyword Surfer where available).
 2026-11-27 | parashurama-kalpa-sutra-chapter-1-initiation.html | "parashurama kalpa sutra" | no live keyword tool in this run, chosen for search intent
 2026-11-28 | sitaramdas-omkarnath-biography-life-and-the-name.html | "sitaramdas omkarnath biography" | no live keyword tool in this run, chosen for search intent
 2026-11-28 | yogishananda-natha-thoughts-of-a-shakta.html | "yogishananda natha" | no live keyword tool in this run, chosen for search intent
+2026-11-29 | vamakshepa-mad-saint-of-tarapith.html | "vamakshepa" | no live keyword tool in this run, chosen for search intent
+2026-11-29 | durgaprasanna-paramahamsa-autobiography.html | "durgaprasanna paramahamsa" | no live keyword tool in this run, chosen for search intent

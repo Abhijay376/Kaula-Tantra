@@ -170,8 +170,8 @@ Tick lines like: `- [x] guruji | URL -> slug.html`
 ## Other writers: reference entries (do after the rest)
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/blog-page_12.html -> sitaramdas-omkarnath-biography-life-and-the-name.html
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/introduction-in-interesting-passage-in.html -> yogishananda-natha-thoughts-of-a-shakta.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/more-than-any-other-teacher-in-this.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/durgaprasanna-paramahamsa.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/more-than-any-other-teacher-in-this.html -> vamakshepa-mad-saint-of-tarapith.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/durgaprasanna-paramahamsa.html -> durgaprasanna-paramahamsa-autobiography.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/trailanga-swami.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/bhagavan-nityananda.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/stanislav-kurilov.html
