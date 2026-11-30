@@ -132,3 +132,5 @@ Date, slug, term used, volume (from Google + Keyword Surfer where available).
 2026-11-28 | yogishananda-natha-thoughts-of-a-shakta.html | "yogishananda natha" | no live keyword tool in this run, chosen for search intent
 2026-11-29 | vamakshepa-mad-saint-of-tarapith.html | "vamakshepa" | no live keyword tool in this run, chosen for search intent
 2026-11-29 | durgaprasanna-paramahamsa-autobiography.html | "durgaprasanna paramahamsa" | no live keyword tool in this run, chosen for search intent
+2026-11-30 | trailanga-swami-life-and-miracles.html | "trailanga swami" | no live keyword tool in this run, chosen for search intent
+2026-11-30 | bhagavan-nityananda-of-ganeshpuri.html | "bhagavan nityananda" | no live keyword tool in this run, chosen for search intent

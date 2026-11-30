@@ -172,8 +172,8 @@ Tick lines like: `- [x] guruji | URL -> slug.html`
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/introduction-in-interesting-passage-in.html -> yogishananda-natha-thoughts-of-a-shakta.html
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/more-than-any-other-teacher-in-this.html -> vamakshepa-mad-saint-of-tarapith.html
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/durgaprasanna-paramahamsa.html -> durgaprasanna-paramahamsa-autobiography.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/trailanga-swami.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/bhagavan-nityananda.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/trailanga-swami.html -> trailanga-swami-life-and-miracles.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/bhagavan-nityananda.html -> bhagavan-nityananda-of-ganeshpuri.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/stanislav-kurilov.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/swami-ramdas.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/bhagwan-gopinath-3-july-1898-28-may.html
