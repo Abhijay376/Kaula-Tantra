@@ -134,3 +134,5 @@ Date, slug, term used, volume (from Google + Keyword Surfer where available).
 2026-11-29 | durgaprasanna-paramahamsa-autobiography.html | "durgaprasanna paramahamsa" | no live keyword tool in this run, chosen for search intent
 2026-11-30 | trailanga-swami-life-and-miracles.html | "trailanga swami" | no live keyword tool in this run, chosen for search intent
 2026-11-30 | bhagavan-nityananda-of-ganeshpuri.html | "bhagavan nityananda" | no live keyword tool in this run, chosen for search intent
+2026-12-01 | stanislav-kurilov-ocean-escape-and-samadhi.html | "stanislav kurilov" | no live keyword tool in this run, chosen for search intent
+2026-12-01 | swami-ramdas-in-quest-of-god.html | "swami ramdas" | no live keyword tool in this run, chosen for search intent
