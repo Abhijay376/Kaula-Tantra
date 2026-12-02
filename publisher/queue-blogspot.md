@@ -176,8 +176,8 @@ Tick lines like: `- [x] guruji | URL -> slug.html`
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/bhagavan-nityananda.html -> bhagavan-nityananda-of-ganeshpuri.html
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/stanislav-kurilov.html -> stanislav-kurilov-ocean-escape-and-samadhi.html
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/swami-ramdas.html -> swami-ramdas-in-quest-of-god.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/bhagwan-gopinath-3-july-1898-28-may.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/rajarshi-vanamali-rajabahadur.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/bhagwan-gopinath-3-july-1898-28-may.html -> bhagwan-gopinath-ji-kashmiri-saint.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/rajarshi-vanamali-rajabahadur.html -> rajarshi-vanamali-raja-of-tanasa.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/premik-maharaj.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/sambhavi-mudra-p-muller-ortega.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/srimat-ramdas-babaji-mahasaya-beyond.html

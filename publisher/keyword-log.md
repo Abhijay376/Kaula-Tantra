@@ -136,3 +136,5 @@ Date, slug, term used, volume (from Google + Keyword Surfer where available).
 2026-11-30 | bhagavan-nityananda-of-ganeshpuri.html | "bhagavan nityananda" | no live keyword tool in this run, chosen for search intent
 2026-12-01 | stanislav-kurilov-ocean-escape-and-samadhi.html | "stanislav kurilov" | no live keyword tool in this run, chosen for search intent
 2026-12-01 | swami-ramdas-in-quest-of-god.html | "swami ramdas" | no live keyword tool in this run, chosen for search intent
+2026-12-02 | bhagwan-gopinath-ji-kashmiri-saint.html | "bhagwan gopinath ji" | no live keyword tool in this run, chosen for search intent
+2026-12-02 | rajarshi-vanamali-raja-of-tanasa.html | "rajarshi banamali" | no live keyword tool in this run, chosen for search intent
