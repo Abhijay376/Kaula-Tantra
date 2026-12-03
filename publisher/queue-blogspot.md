@@ -178,8 +178,8 @@ Tick lines like: `- [x] guruji | URL -> slug.html`
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/swami-ramdas.html -> swami-ramdas-in-quest-of-god.html
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/bhagwan-gopinath-3-july-1898-28-may.html -> bhagwan-gopinath-ji-kashmiri-saint.html
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/rajarshi-vanamali-rajabahadur.html -> rajarshi-vanamali-raja-of-tanasa.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/premik-maharaj.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/sambhavi-mudra-p-muller-ortega.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/premik-maharaj.html -> premik-maharaj-andul-kali-kirtan.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/sambhavi-mudra-p-muller-ortega.html -> sambhavi-mudra-abhinavagupta-seal-of-shambhu.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/srimat-ramdas-babaji-mahasaya-beyond.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/blog-page_15.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/of-all-indian-philosophical-systems.html

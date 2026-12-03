@@ -138,3 +138,5 @@ Date, slug, term used, volume (from Google + Keyword Surfer where available).
 2026-12-01 | swami-ramdas-in-quest-of-god.html | "swami ramdas" | no live keyword tool in this run, chosen for search intent
 2026-12-02 | bhagwan-gopinath-ji-kashmiri-saint.html | "bhagwan gopinath ji" | no live keyword tool in this run, chosen for search intent
 2026-12-02 | rajarshi-vanamali-raja-of-tanasa.html | "rajarshi banamali" | no live keyword tool in this run, chosen for search intent
+2026-12-03 | premik-maharaj-andul-kali-kirtan.html | "premik maharaj" | no live keyword tool in this run, chosen for search intent
+2026-12-03 | sambhavi-mudra-abhinavagupta-seal-of-shambhu.html | "sambhavi mudra" | no live keyword tool in this run, chosen for search intent
