@@ -140,3 +140,5 @@ Date, slug, term used, volume (from Google + Keyword Surfer where available).
 2026-12-02 | rajarshi-vanamali-raja-of-tanasa.html | "rajarshi banamali" | no live keyword tool in this run, chosen for search intent
 2026-12-03 | premik-maharaj-andul-kali-kirtan.html | "premik maharaj" | no live keyword tool in this run, chosen for search intent
 2026-12-03 | sambhavi-mudra-abhinavagupta-seal-of-shambhu.html | "sambhavi mudra" | no live keyword tool in this run, chosen for search intent
+2026-12-04 | ramdas-babaji-kirtan-saint-of-bengal.html | "ramdas babaji" | no live keyword tool in this run, chosen for search intent
+2026-12-04 | purity-and-power-sanderson-kashmir-tantra.html | "purity and power sanderson" | no live keyword tool in this run, chosen for search intent

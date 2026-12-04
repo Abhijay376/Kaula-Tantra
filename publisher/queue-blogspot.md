@@ -180,8 +180,8 @@ Tick lines like: `- [x] guruji | URL -> slug.html`
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/rajarshi-vanamali-rajabahadur.html -> rajarshi-vanamali-raja-of-tanasa.html
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/premik-maharaj.html -> premik-maharaj-andul-kali-kirtan.html
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/sambhavi-mudra-p-muller-ortega.html -> sambhavi-mudra-abhinavagupta-seal-of-shambhu.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/srimat-ramdas-babaji-mahasaya-beyond.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/blog-page_15.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/srimat-ramdas-babaji-mahasaya-beyond.html -> ramdas-babaji-kirtan-saint-of-bengal.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/blog-page_15.html -> purity-and-power-sanderson-kashmir-tantra.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/of-all-indian-philosophical-systems.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/blog-page_31.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/vishudhananda-paramahamsa.html
