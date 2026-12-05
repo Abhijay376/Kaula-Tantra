@@ -182,8 +182,8 @@ Tick lines like: `- [x] guruji | URL -> slug.html`
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/sambhavi-mudra-p-muller-ortega.html -> sambhavi-mudra-abhinavagupta-seal-of-shambhu.html
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/srimat-ramdas-babaji-mahasaya-beyond.html -> ramdas-babaji-kirtan-saint-of-bengal.html
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/blog-page_15.html -> purity-and-power-sanderson-kashmir-tantra.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/of-all-indian-philosophical-systems.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/blog-page_31.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/of-all-indian-philosophical-systems.html -> lilian-silburn-guru-grace-and-transmission.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/blog-page_31.html -> sattarka-abhinavagupta-yoga-of-tantrism.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/vishudhananda-paramahamsa.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/ritual-in-kaula-trika.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/kumarkhali-sivacandras-birthplace-was.html

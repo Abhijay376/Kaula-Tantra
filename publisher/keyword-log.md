@@ -142,3 +142,5 @@ Date, slug, term used, volume (from Google + Keyword Surfer where available).
 2026-12-03 | sambhavi-mudra-abhinavagupta-seal-of-shambhu.html | "sambhavi mudra" | no live keyword tool in this run, chosen for search intent
 2026-12-04 | ramdas-babaji-kirtan-saint-of-bengal.html | "ramdas babaji" | no live keyword tool in this run, chosen for search intent
 2026-12-04 | purity-and-power-sanderson-kashmir-tantra.html | "purity and power sanderson" | no live keyword tool in this run, chosen for search intent
+2026-12-05 | lilian-silburn-guru-grace-and-transmission.html | "guru grace kashmir shaivism" | no live keyword tool in this run, chosen for search intent
+2026-12-05 | sattarka-abhinavagupta-yoga-of-tantrism.html | "sattarka abhinavagupta" | no live keyword tool in this run, chosen for search intent
