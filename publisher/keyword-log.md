@@ -144,3 +144,5 @@ Date, slug, term used, volume (from Google + Keyword Surfer where available).
 2026-12-04 | purity-and-power-sanderson-kashmir-tantra.html | "purity and power sanderson" | no live keyword tool in this run, chosen for search intent
 2026-12-05 | lilian-silburn-guru-grace-and-transmission.html | "guru grace kashmir shaivism" | no live keyword tool in this run, chosen for search intent
 2026-12-05 | sattarka-abhinavagupta-yoga-of-tantrism.html | "sattarka abhinavagupta" | no live keyword tool in this run, chosen for search intent
+2026-12-06 | gandha-baba-vishuddhananda-perfume-saint.html | "gandha baba" | no live keyword tool in this run, chosen for search intent
+2026-12-06 | ritual-transgression-kaula-trika-sanderson.html | "ritual transgression kaula" | no live keyword tool in this run, chosen for search intent

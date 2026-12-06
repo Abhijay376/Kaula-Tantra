@@ -184,8 +184,8 @@ Tick lines like: `- [x] guruji | URL -> slug.html`
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/blog-page_15.html -> purity-and-power-sanderson-kashmir-tantra.html
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/of-all-indian-philosophical-systems.html -> lilian-silburn-guru-grace-and-transmission.html
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/blog-page_31.html -> sattarka-abhinavagupta-yoga-of-tantrism.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/vishudhananda-paramahamsa.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/ritual-in-kaula-trika.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/vishudhananda-paramahamsa.html -> gandha-baba-vishuddhananda-perfume-saint.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/ritual-in-kaula-trika.html -> ritual-transgression-kaula-trika-sanderson.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/kumarkhali-sivacandras-birthplace-was.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/sweats-of-passion-flow-in-streams-down.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/blog-page_21.html
