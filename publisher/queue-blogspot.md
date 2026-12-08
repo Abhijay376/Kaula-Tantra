@@ -188,8 +188,8 @@ Tick lines like: `- [x] guruji | URL -> slug.html`
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/ritual-in-kaula-trika.html -> ritual-transgression-kaula-trika-sanderson.html
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/kumarkhali-sivacandras-birthplace-was.html -> shivacandra-vidyarnava-woodroffes-tantric-guru.html
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/sweats-of-passion-flow-in-streams-down.html -> highest-truth-of-tantra-yogishananda-natha.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/blog-page_21.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/bondage-and-liberation-k-mishra.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/blog-page_21.html -> tat-wale-baba-rishikesh-cave-yogi.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/bondage-and-liberation-k-mishra.html -> bondage-and-liberation-kashmir-shaivism-mishra.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/blog-page_18.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/radharamana-charan-das-deva-barha-baba.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/blog-page_20.html
