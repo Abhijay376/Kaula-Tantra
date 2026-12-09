@@ -190,8 +190,8 @@ Tick lines like: `- [x] guruji | URL -> slug.html`
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/sweats-of-passion-flow-in-streams-down.html -> highest-truth-of-tantra-yogishananda-natha.html
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/blog-page_21.html -> tat-wale-baba-rishikesh-cave-yogi.html
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/bondage-and-liberation-k-mishra.html -> bondage-and-liberation-kashmir-shaivism-mishra.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/blog-page_18.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/radharamana-charan-das-deva-barha-baba.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/blog-page_18.html -> pratyabhijna-divine-recognition-chakravarty.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/radharamana-charan-das-deva-barha-baba.html -> barha-baba-radharamana-charan-das.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/blog-page_20.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/tinkadi-baba-written-by-binode-bihari.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/body-dimentions.html

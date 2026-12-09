@@ -150,3 +150,5 @@ Date, slug, term used, volume (from Google + Keyword Surfer where available).
 2026-12-07 | highest-truth-of-tantra-yogishananda-natha.html | "highest truth of tantra" | no live keyword tool in this run, chosen for search intent
 2026-12-08 | tat-wale-baba-rishikesh-cave-yogi.html | "tat wale baba" | no live keyword tool in this run, chosen for search intent
 2026-12-08 | bondage-and-liberation-kashmir-shaivism-mishra.html | "bondage and liberation kashmir shaivism" | no live keyword tool in this run, chosen for search intent
+2026-12-09 | pratyabhijna-divine-recognition-chakravarty.html | "pratyabhijna" | no live keyword tool in this run, chosen for search intent
+2026-12-09 | barha-baba-radharamana-charan-das.html | "barha baba" | no live keyword tool in this run, chosen for search intent
