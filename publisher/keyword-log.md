@@ -154,3 +154,5 @@ Date, slug, term used, volume (from Google + Keyword Surfer where available).
 2026-12-09 | barha-baba-radharamana-charan-das.html | "barha baba" | no live keyword tool in this run, chosen for search intent
 2026-12-10 | yogiraj-gambhirnath-nath-yogi-of-gorakhpur.html | "yogiraj gambhirnath" | no live keyword tool in this run, chosen for search intent
 2026-12-10 | tinkadi-baba-tinkadi-goswami-of-vrindavan.html | "tinkadi baba" | no live keyword tool in this run, chosen for search intent
+2026-12-11 | body-in-tantra-prem-lata-sharma.html | "body in tantra" | no live keyword tool in this run, chosen for search intent
+2026-12-11 | shaktipata-nine-degrees-of-grace-jankinath-kaul.html | "what is shaktipata" | no live keyword tool in this run, chosen for search intent
