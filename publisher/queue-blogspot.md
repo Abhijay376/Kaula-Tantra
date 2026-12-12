@@ -196,8 +196,8 @@ Tick lines like: `- [x] guruji | URL -> slug.html`
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/tinkadi-baba-written-by-binode-bihari.html -> tinkadi-baba-tinkadi-goswami-of-vrindavan.html
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/body-dimentions.html -> body-in-tantra-prem-lata-sharma.html
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/saktipata-jankinath-kaul.html -> shaktipata-nine-degrees-of-grace-jankinath-kaul.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/hari-puri-baba.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/his-nature-and-personal-details.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/hari-puri-baba.html -> hari-puri-baba-naga-sadhu-juna-akhara.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/his-nature-and-personal-details.html -> vamsidas-babaji-avadhuta-of-navadvipa.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/ramnath-baba-was-guru-of-late-king.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/sheshadri-swamigal.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/becoming-bhairava-p-muller-ortega.html
