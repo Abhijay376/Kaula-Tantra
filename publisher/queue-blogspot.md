@@ -198,9 +198,9 @@ Tick lines like: `- [x] guruji | URL -> slug.html`
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/saktipata-jankinath-kaul.html -> shaktipata-nine-degrees-of-grace-jankinath-kaul.html
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/hari-puri-baba.html -> hari-puri-baba-naga-sadhu-juna-akhara.html
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/his-nature-and-personal-details.html -> vamsidas-babaji-avadhuta-of-navadvipa.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/ramnath-baba-was-guru-of-late-king.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/sheshadri-swamigal.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/becoming-bhairava-p-muller-ortega.html
+- [x] skipped | https://amritananda-natha-saraswati.blogspot.com/p/ramnath-baba-was-guru-of-late-king.html -> skipped (author Durga, in a 2021 comment on the post, refuses permission to rewrite the article; owner to decide)
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/sheshadri-swamigal.html -> seshadri-swamigal-saint-of-tiruvannamalai.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/becoming-bhairava-p-muller-ortega.html -> becoming-bhairava-muller-ortega-abhinavagupta.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/bhairava-terrifying-aspect-of-siva-is.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/for-kashmir-saivism-reality-is-essence.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/blog-page_90.html

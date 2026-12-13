@@ -158,3 +158,5 @@ Date, slug, term used, volume (from Google + Keyword Surfer where available).
 2026-12-11 | shaktipata-nine-degrees-of-grace-jankinath-kaul.html | "what is shaktipata" | no live keyword tool in this run, chosen for search intent
 2026-12-12 | hari-puri-baba-naga-sadhu-juna-akhara.html | "hari puri baba" | no live keyword tool in this run, chosen for search intent
 2026-12-12 | vamsidas-babaji-avadhuta-of-navadvipa.html | "vamsidas babaji" | no live keyword tool in this run, chosen for search intent
+2026-12-13 | seshadri-swamigal-saint-of-tiruvannamalai.html | "seshadri swamigal" | no live keyword tool in this run, chosen for search intent
+2026-12-13 | becoming-bhairava-muller-ortega-abhinavagupta.html | "becoming bhairava" | no live keyword tool in this run, chosen for search intent
