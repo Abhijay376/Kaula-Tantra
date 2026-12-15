@@ -203,6 +203,6 @@ Tick lines like: `- [x] guruji | URL -> slug.html`
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/becoming-bhairava-p-muller-ortega.html -> becoming-bhairava-muller-ortega-abhinavagupta.html
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/bhairava-terrifying-aspect-of-siva-is.html -> bhairava-god-of-transgression-visuvalingam.html
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/for-kashmir-saivism-reality-is-essence.html -> three-upayas-liberating-paths-lilian-silburn.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/blog-page_90.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/throughoutthis-article-we-have-alluded.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/blog-page_90.html -> six-obstacle-removing-mantras-sri-vidya-atmanandanatha.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/throughoutthis-article-we-have-alluded.html -> bhairava-sin-eater-kotwal-of-kashi-visuvalingam.html
 - [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/nigamananda-paramahamsa.html

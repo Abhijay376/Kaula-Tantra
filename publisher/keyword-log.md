@@ -162,3 +162,5 @@ Date, slug, term used, volume (from Google + Keyword Surfer where available).
 2026-12-13 | becoming-bhairava-muller-ortega-abhinavagupta.html | "becoming bhairava" | no live keyword tool in this run, chosen for search intent
 2026-12-14 | bhairava-god-of-transgression-visuvalingam.html | "bhairava god of transgression" | no live keyword tool in this run, chosen for search intent
 2026-12-14 | three-upayas-liberating-paths-lilian-silburn.html | "three upayas kashmir shaivism" | no live keyword tool in this run, chosen for search intent
+2026-12-15 | six-obstacle-removing-mantras-sri-vidya-atmanandanatha.html | "obstacle removing mantras sri vidya" | no live keyword tool in this run, chosen for search intent
+2026-12-15 | bhairava-sin-eater-kotwal-of-kashi-visuvalingam.html | "bhairava kotwal of kashi" | no live keyword tool in this run, chosen for search intent
