@@ -205,4 +205,4 @@ Tick lines like: `- [x] guruji | URL -> slug.html`
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/for-kashmir-saivism-reality-is-essence.html -> three-upayas-liberating-paths-lilian-silburn.html
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/blog-page_90.html -> six-obstacle-removing-mantras-sri-vidya-atmanandanatha.html
 - [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/throughoutthis-article-we-have-alluded.html -> bhairava-sin-eater-kotwal-of-kashi-visuvalingam.html
-- [ ] reference | https://amritananda-natha-saraswati.blogspot.com/p/nigamananda-paramahamsa.html
+- [x] reference | https://amritananda-natha-saraswati.blogspot.com/p/nigamananda-paramahamsa.html -> nigamananda-paramahamsa-tantra-jnana-yoga-prema.html

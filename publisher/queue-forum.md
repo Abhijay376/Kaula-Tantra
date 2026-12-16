@@ -1,0 +1,708 @@
+# Forum queue: oldest first, from https://forum.amritananda.org/api/discussions?sort=createdAt
+
+Tick lines like: `- [x] guruji | URL -> slug.html`. Pre-marked `skipped` lines are admin/help threads (see skill).
+Abuse or dispute threads: skip and list them for the owner.
+
+- [x] guruji | https://forum.amritananda.org/d/4-what-is-devipuram -> what-is-devipuram-guruji-in-his-own-words.html | What is Devipuram? | by admin
+- [ ] | https://forum.amritananda.org/d/5-who-is-guruji-sri-amtananda-natha-saraswati | Who is Guruji Śrī Amṛtānanda Nātha Saraswatī? | by admin | 2021-06-09
+- [ ] | https://forum.amritananda.org/d/7-why-are-all-the-figures-of-god-at-devipuram-are-in-the-form-of-the-woman | Why are all the ﬁgures of God at Devipuram are in the form of the woman? | by admin | 2021-06-09
+- [ ] | https://forum.amritananda.org/d/8-why-are-so-many-of-female-idols-at-devipuram-are-nude | Why are so many of female idols at Devipuram are nude? | by admin | 2021-06-09
+- [ ] | https://forum.amritananda.org/d/9-why-are-there-so-many-idols-there-is-not-god-one | Why are there so many idols there? Is not God One? | by admin | 2021-06-09
+- [x] skipped | https://forum.amritananda.org/d/13-forum-rules -> skipped (admin/help thread) | Forum Rules | by admin
+- [x] skipped | https://forum.amritananda.org/d/15-sanskrit-dictionaries -> skipped (admin/help thread) | Sanskrit Dictionaries | by admin
+- [x] skipped | https://forum.amritananda.org/d/16-online-devanagari-keyboards -> skipped (admin/help thread) | Online Devanagari Keyboards | by admin
+- [x] skipped | https://forum.amritananda.org/d/17-online-transliteration -> skipped (admin/help thread) | Online Transliteration | by admin
+- [ ] | https://forum.amritananda.org/d/18-sources-of-rare-scanned-books | Sources of Rare Scanned Books | by admin | 2021-06-12
+- [ ] | https://forum.amritananda.org/d/19-stotras-in-sanskrit-and-other-languages | Stotras in Sanskrit and Other Languages | by admin | 2021-06-12
+- [x] skipped | https://forum.amritananda.org/d/20-how-to-type-transliterated-sanskrit-with-diacritics-in-mac-osx -> skipped (admin/help thread) | How to Type Transliterated Sanskrit with Diacritics in Mac OSX | by admin
+- [x] skipped | https://forum.amritananda.org/d/21-devanagari-typing-and-keyboard-layouts -> skipped (admin/help thread) | Devanāgarī Typing and Keyboard Layouts | by admin
+- [ ] | https://forum.amritananda.org/d/24-on-the-variations-of-gurujis-teachings-audio | On the Variations of Guruji’s Teachings (Audio) | by admin | 2021-06-13
+- [x] skipped | https://forum.amritananda.org/d/25-about-this-forum -> skipped (admin/help thread) | About this Forum | by admin
+- [ ] | https://forum.amritananda.org/d/27-the-goddess-and-the-guru-gurujis-biography | "The Goddess and the Guru" - Guruji's Biography | by admin | 2021-06-20
+- [ ] | https://forum.amritananda.org/d/28-gifts-from-the-goddess-gurujis-selected-works | "Gifts from the Goddess" - Guruji's Selected Works | by admin | 2021-06-20
+- [x] skipped | https://forum.amritananda.org/d/30-tutorial-how-to-create-a-post -> skipped (admin/help thread) | Tutorial: How to Create a Post | by admin
+- [ ] | https://forum.amritananda.org/d/32-guruji-on-the-symbolism-of-kamakhya-seated-above-siva | Guruji on the symbolism of Kāmākhyā seated above Śiva | by admin | 2021-06-23
+- [ ] | https://forum.amritananda.org/d/33-guru-stotram-compiled-by-guruji-english-devanagari-telugu-video-pdf | Guru Stotram Compiled by Guruji (English, Devanāgari, Telugu) (Video & PDF) | by admin | 2021-06-23
+- [ ] | https://forum.amritananda.org/d/34-guruji-amritananda-a-documentary-by-raja-choudhury-video-audio | Guruji Amritananda - A Documentary by Raja Choudhury (Video & Audio) | by admin | 2021-06-23
+- [ ] | https://forum.amritananda.org/d/35-powerful-healing-nama-trayi-astra-mantra-by-guruji-audio | Powerful Healing Nama Trayi Astra Mantra by Guruji (Audio) | by admin | 2021-06-23
+- [ ] | https://forum.amritananda.org/d/37-adoration-of-sri-guru-a-compilation-pdf | Adoration of Śrī Guru: A Compilation (PDF) | by admin | 2021-06-23
+- [ ] | https://forum.amritananda.org/d/38-panca-pallava-5-mantra-extensions | Pañca Pallava - 5 Mantra Extensions | by admin | 2021-06-24
+- [ ] | https://forum.amritananda.org/d/41-ganapatis-vedic-mantra-and-its-meaning-recited-by-guruji-audio | Gaṇapati's Vedic Mantra and its Meaning – Recited by Guruji (Audio) | by admin | 2021-07-02
+- [ ] | https://forum.amritananda.org/d/42-why-do-the-last-two-vowels-in-satcakra-japa-differ-from-the-alphabet-sequence | Why do the last two vowels in Ṣaṭcakra Japa differ from the alphabet sequence? | by admin | 2021-07-16
+- [x] skipped | https://forum.amritananda.org/d/43-goldendict-install-sanskrit-dictionaries-on-your-computer -> skipped (admin/help thread) | GoldenDict - Install Sanskrit Dictionaries on your Computer | by admin
+- [ ] | https://forum.amritananda.org/d/44-who-is-dattatreya | Who is Dattatreya? | by admin | 2021-07-16
+- [ ] | https://forum.amritananda.org/d/45-who-is-the-goddess-bala | Who is the Goddess Bālā? | by admin | 2021-07-16
+- [ ] | https://forum.amritananda.org/d/46-who-are-the-nitya-devis | Who are the Nityā Devis? | by admin | 2021-07-16
+- [ ] | https://forum.amritananda.org/d/47-who-are-the-10-wisdom-goddesses | Who are the 10 Wisdom Goddesses? | by admin | 2021-07-16
+- [ ] | https://forum.amritananda.org/d/48-what-is-devipurams-mahameru | What is Devipuram's Mahāmeru? | by admin | 2021-07-16
+- [ ] | https://forum.amritananda.org/d/49-devipuram-mahameru-a-divine-mother-speaks | Devipuram Mahāmeru: A Divine Mother Speaks | by admin | 2021-07-16
+- [ ] | https://forum.amritananda.org/d/50-the-merus-of-devipuram-a-conversation-with-guruji | The Merus of Devipuram: A Conversation with Guruji | by admin | 2021-07-16
+- [ ] | https://forum.amritananda.org/d/51-healing-chakras-through-affirmations-by-guruji-audio | Healing Chakras Through Affirmations by Guruji (Audio) | by admin | 2021-07-16
+- [ ] | https://forum.amritananda.org/d/54-the-cosmic-journey-of-the-soul-satsang-by-guruji-in-1991-audio-video-pdf | "The Cosmic Journey of the Soul" Satsang by Guruji in 1991 (Audio, Video & PDF) | by admin | 2021-07-16
+- [ ] | https://forum.amritananda.org/d/55-interview-with-guruji-amritananda-video-text | Interview with Guruji Amritananda (Video & Text) | by admin | 2021-07-16
+- [ ] | https://forum.amritananda.org/d/56-parama-guru-sri-svaprakasananda-tirtha-hasa-avadhuta-guru-garu | Parama Guru: Śrī Svaprākāśānanda Tīrtha Haṁsa Avadhūta [Guru Garu] | by admin | 2021-07-16
+- [ ] | https://forum.amritananda.org/d/57-parameshti-guru-sri-kalyanananda-tirtha | Parameshti Guru: Śrī Kalyāṇānanda Tīrtha | by admin | 2021-07-16
+- [ ] | https://forum.amritananda.org/d/58-guruji-and-the-yakshini | Guruji and the Yakshini | by admin | 2021-07-16
+- [ ] | https://forum.amritananda.org/d/59-sri-lalita-pancaratna-stotra-learn-with-guruji-audio | Śrī Lalitā Pañcaratna Stotra - Learn with Guruji (Audio) | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/60-varahi-dhyana-sloka-parasurama-kalpasutra | Vārāhī Dhyāna Śloka (Paraśurāma Kalpasūtra) | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/61-sri-varahi-dvadasa-nama-stotram-12-names-of-sri-varahi | Śrī Vārāhī Dvādaśa Nāma Stotram (12 Names Of Śrī Vārāhī) | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/62-sri-varahi-kavacam | Śrī Vārāhī Kavacam | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/63-mahaganapati-dhyana-sloka-recited-by-guruji | Mahāgaṇapati Dhyāna Śloka (Recited by Guruji) | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/65-varahi-navaratri-mantras-stotras-namavalis-pdf | Vārāhī Navarātri: Mantras, Stotras, Namavalis PDF | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/66-guruji-on-matangi | Guruji on Mātaṅgī | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/67-sri-syamala-soasanama-stotram-16-names-of-syamala | Śrī Śyāmalā Ṣōḍaśanāma Stōtram (16 Names of Śyāmalā) | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/68-bala-tripurasundari-meditation-by-yogamba-sahita-atmanandantha | Bālā Tripurasundari Meditation (by Yogamba Sahita Atmanandantha) | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/69-mahaganapati-meditation-by-yogamba-sahita-atmanandantha | Mahāgaṇapati Meditation (by Yogamba Sahita Atmanandantha) | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/70-raja-syama-navaratri-resources-mantras-stotras-namavalis | Rāja Śyāmā Navarātri Resources (Mantras, Stotras, Namavalis) | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/71-lalitopakhyana-lalita-mahatmya | Lalitopākhyāna (Lalitā Mahatmya) | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/112-parasurama-kalpasutra | Paraśurāma Kalpasūtra | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/73-guruji-on-nyasa | Guruji on Nyāsa | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/74-durga-suktam-text-audio-video | Durgā Sūktam (Text, Audio, Video) | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/75-sri-suktam-text-video-audio | Śrī Sūktam (Text, Video, Audio) | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/76-sri-vidyaranya-samputita-sri-sukta-english-devanagari-and-telugu-pdf | Śrī Vidyāraṇya Sampuṭita Śrī Sūktaṃ (English, Devanāgari and Telugu) PDF | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/77-consciousness-1988-lecture-at-andhra-university-by-guruji-pdf | Consciousness - 1988 Lecture at Andhra University by Guruji (PDF) | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/78-varahis-retinue-stambhini-krodhini-and-canoccana-dhyana-sloka | Vārāhī's retinue: Stambhinī, Krodhinī and Caṇḍoccaṇḍa Dhyāna Śloka | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/79-guruji-amritananda-mahaganapati-tarpanam-class-and-related-commentary | Guruji Amritananda - Mahāgaṇapati Tarpaṇam Class and related Commentary | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/80-guruji-on-the-importance-of-mahaganapati-and-his-worship-audio-commentary | Guruji on the Importance of Mahāgaṇapati and his Worship (Audio & Commentary) | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/81-gurujis-favourite-books | Guruji's Favourite Books | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/82-gurujis-favourite-movies | Guruji's Favourite Movies | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/83-devotional-song-to-guruji-jaya-jaya-gurave-amtananda-audio | Devotional Song to Guruji - Jaya Jaya Gurave Amṛtānanda (Audio) | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/84-10-sri-vidya-mudras-by-guruji-video-audio | 10 Śrī Vidyā Mudrās by Guruji (Video & Audio) | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/85-dattatreya-mantra-108x-recited-by-guruji-audio | Dattatreya Mantra 108x recited by Guruji (Audio) | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/86-why-do-we-use-bija-sa-sa-for-ajna-in-satcakra-japa-instead-of-a-li | Why do we use bījā "saṃ (सं)" for Ājñā in Śaṭcakra Japa instead of "ḻaṁ (ळं)"? | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/87-guruji-on-the-importance-of-guru-paduka-mantra | Guruji on the importance of Guru Pāduka Mantra | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/88-the-meaning-of-the-guru-paduka-mantra-by-guruji | The Meaning of the Guru Pādukā Mantra by Guruji | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/89-goddess-varahi-by-yogamba-sahita-atmanandantha | Goddess Vārāhī (by Yogamba Sahita Atmanandantha) | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/90-the-one-and-the-three-guruji-on-siva-and-sri-rudram | "The One and the Three…" Guruji on Śiva and Śrī Rudram | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/91-lalita-navaratri-mantras-stotras-namavalis-pdf | Lalitā Navarātri: Mantras, Stotras, Namavalis PDF | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/92-sri-dattatreya-jayanti-compilation-2020 | Śrī Dattātreya Jayanti Compilation (2020) | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/93-kartika-utsava-mantras-stotras-namavalis-2025-pdf | Kartika Utsava: Mantras, Stotras, Namavalis (2025) PDF | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/94-dasara-brahmotsavam-pdf | Dasara Brahmotsavam PDF | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/95-some-impressions-on-kunalini-by-guruji | Some Impressions on Kuṇḍalinī by Guruji | by admin | 2021-07-17
+- [ ] | https://forum.amritananda.org/d/96-guruji-on-meditation | Guruji on Meditation | by admin | 2021-07-18
+- [ ] | https://forum.amritananda.org/d/97-see-goddess-fast-try-this-it-works-by-guruji | "See Goddess fast. Try this. It works!" by Guruji | by admin | 2021-07-18
+- [ ] | https://forum.amritananda.org/d/98-worship-of-lalita-a-tantra-of-beauty-bliss-and-immortality-by-guruji | "Worship of Lalitā: a Tantra of Beauty, Bliss and Immortality" by Guruji | by admin | 2021-07-18
+- [ ] | https://forum.amritananda.org/d/99-khagamala-stotra-and-sri-chakra-visualisations-by-guruji | Khaḍgamālā Stotra and Śrī Chakra Visualisations by Guruji | by admin | 2021-07-18
+- [ ] | https://forum.amritananda.org/d/100-the-practice-of-the-9-sri-vidya-mantras-by-guruji | The Practice of the 9 Śrī Vidyā Mantras by Guruji | by admin | 2021-07-18
+- [ ] | https://forum.amritananda.org/d/101-gurujis-guru-parampara | Guruji's Guru Parampara | by admin | 2021-07-18
+- [ ] | https://forum.amritananda.org/d/102-saptasloki-durga | Saptaślokī Durgā | by admin | 2021-07-18
+- [ ] | https://forum.amritananda.org/d/103-aspects-of-sri-vidya-mantras-by-guruji | Aspects of Śrī Vidyā: Mantras by Guruji | by admin | 2021-07-18
+- [ ] | https://forum.amritananda.org/d/107-goddess-para-dhyana | Goddess Parā Dhyāna | by admin | 2021-07-19
+- [ ] | https://forum.amritananda.org/d/109-guruji-on-homa-fire-ritual | Guruji on Homa (Fire Ritual) | by admin | 2021-07-19
+- [ ] | https://forum.amritananda.org/d/110-bhaskararaya-bhaskararaya-makhin-1690-1785 | Bhaskararaya (Bhāskararāya Makhin) (1690–1785) | by admin | 2021-07-19
+- [ ] | https://forum.amritananda.org/d/111-bhramari-pranayama-by-guruji | Bhrāmarī prāṇāyāma by Guruji | by admin | 2021-07-19
+- [ ] | https://forum.amritananda.org/d/113-rasmi-mala-mantras-in-parasurama-kalpasutra | Raśmi Mālā Mantras in Paraśurāma Kalpasūtra | by admin | 2021-07-19
+- [ ] | https://forum.amritananda.org/d/114-siri-jyoti-puja-group-empowerment-ritual | Siri Jyoti Pūjā (Group Empowerment Ritual) | by admin | 2021-07-19
+- [ ] | https://forum.amritananda.org/d/115-what-is-satcakra-japa | What is Ṣaṭcakra Japa? | by admin | 2021-07-19
+- [ ] | https://forum.amritananda.org/d/116-what-is-kalavahana | What is Kalāvāhanā? | by admin | 2021-07-19
+- [ ] | https://forum.amritananda.org/d/117-what-is-astamatka-abhisekam-oblation-ritual-to-the-8-mothers | What is Aṣṭamatṛkā Abhiṣekam (Oblation Ritual to the 8 Mothers)? | by admin | 2021-07-19
+- [ ] | https://forum.amritananda.org/d/121-the-vallabhesa-mahaganapati-upanisad-pdf | The Vallabheśa (Mahāgaṇapati) Upaniṣad (PDF) | by admin | 2021-07-20
+- [x] skipped | https://forum.amritananda.org/d/122-forum-policies-and-terms-of-use -> skipped (admin/help thread) | Forum Policies and Terms of Use | by admin
+- [ ] | https://forum.amritananda.org/d/123-the-meaning-of-nama-namaskar-mudra-by-guruji | The Meaning of Namaḥ (Namaskar Mudrā) by Guruji | by admin | 2021-07-20
+- [ ] | https://forum.amritananda.org/d/124-rukmini-kalyanam-podcast-episode-by-sundari-amma | Rukmini Kalyanam (Podcast Episode by Sundari Amma) | by admin | 2021-07-21
+- [ ] | https://forum.amritananda.org/d/125-guruji-favorite-memories-narration-by-sri-amtananda-natha-saraswati | Guruji Favorite Memories - Narration by Śrī Amṛtānanda Nātha Saraswatī | by admin | 2021-07-21
+- [ ] | https://forum.amritananda.org/d/126-guruji-doing-prana-prathista-to-rajarajeswari-in-rochester-pitham-1991 | Guruji doing prana-prathista to Rajarajeswari in Rochester Pitham (1991) | by admin | 2021-07-21
+- [ ] | https://forum.amritananda.org/d/127-guru-garus-letter-to-devipuram-for-1994-mahakumbhabhishekam | Guru Garu's letter to Devipuram for 1994 Mahakumbhabhishekam | by admin | 2021-07-21
+- [ ] | https://forum.amritananda.org/d/129-haran-aiya-performing-sri-sukta-vidahnam-puja-1990 | Haran Aiya performing Śrī Sūkta Vidahnam Pūjā (1990) | by admin | 2021-07-21
+- [ ] | https://forum.amritananda.org/d/130-transformation-with-sri-vidya-satsang-by-guruji | Transformation with Śrī Vidyā (satsang by Guruji) | by admin | 2021-07-22
+- [ ] | https://forum.amritananda.org/d/131-gurujis-talk-in-the-early-90s-at-the-indian-community-center-rochester-ny | Guruji's talk in the early 90's at the Indian Community Center (Rochester, NY) | by admin | 2021-07-22
+- [ ] | https://forum.amritananda.org/d/132-1994-guru-purnima-celebrations-at-rochester-ny-usa | 1994 Guru Purnima celebrations at Rochester N.Y. U.S.A. | by admin | 2021-07-22
+- [ ] | https://forum.amritananda.org/d/133-mantra-bhajans-3-cd-by-haran-aiya | Mantra Bhajans 3 CD by Haran Aiya | by admin | 2021-07-22
+- [ ] | https://forum.amritananda.org/d/134-mantra-bhajans-4-cd-by-haran-aiya | Mantra Bhajans 4 CD by Haran Aiya | by admin | 2021-07-22
+- [ ] | https://forum.amritananda.org/d/135-abhishekam-to-sahasrakshi-rajarajeshwari-devi-at-devipuram-in-1994 | Abhishekam to Sahasrakshi Rajarajeshwari Devi at Devipuram in 1994 | by admin | 2021-07-22
+- [ ] | https://forum.amritananda.org/d/136-guruji-performing-puja-at-dr-viswanathan-in-webster-ny | Guruji performing pūjā at Dr. Viswanathan in Webster N.Y. | by admin | 2021-07-22
+- [ ] | https://forum.amritananda.org/d/139-sri-vidya-courses-at-devipuram | Śrī Vidyā Courses at Devipuram | by Rama | 2021-07-22
+- [ ] | https://forum.amritananda.org/d/140-moola-virat-at-devipuram-sri-sahasrakshi-raja-rajeswari-devi | Moola Virat at Devipuram- Sri Sahasrakshi Raja Rajeswari Devi | by Rama | 2021-07-22
+- [ ] | https://forum.amritananda.org/d/143-nityakala-devis-in-the-lalita-sahasranama | Nityākalā Devīs in the Lalitā Sahasranāma | by Adikeshava | 2021-07-23
+- [ ] | https://forum.amritananda.org/d/144-bhaskararaya-on-internal-mantra-japa | Bhāskararāya on Internal Mantra Japa | by Adikeshava | 2021-07-23
+- [ ] | https://forum.amritananda.org/d/145-ramana-maharshi-on-srividya-sadhana | Ramana Maharshi on Śrīvidyā Sādhanā | by Adikeshava | 2021-07-23
+- [ ] | https://forum.amritananda.org/d/146-gurujis-2013-birthday-satsang-fear-mahamaya-and-the-guru | Guruji's 2013 Birthday Satsang - "Fear, Mahamaya and the Guru" | by admin | 2021-07-23
+- [ ] | https://forum.amritananda.org/d/147-15-nitya-devis-according-to-tantrarajatantra-source-mike-magee | 15 Nityā Devīs according to Tantrarājatantra (source Mike Magee) | by admin | 2021-07-23
+- [ ] | https://forum.amritananda.org/d/148-guruji-kamakhya-and-her-temple | Guruji, Kāmākhyā and Her Temple | by admin | 2021-07-24
+- [ ] | https://forum.amritananda.org/d/149-sri-cakra-puja-preliminaries-by-guruji-video | Śrī Cakra Pūjā Preliminaries by Guruji (Video) | by admin | 2021-07-24
+- [ ] | https://forum.amritananda.org/d/150-gurujis-talks-at-the-indian-community-center-rochester-ny | Guruji's talks at the Indian Community Center (Rochester, NY) | by admin | 2021-07-24
+- [ ] | https://forum.amritananda.org/d/151-guruji-on-people-asking-him-for-mantras | Guruji on people asking him for mantras | by admin | 2021-07-25
+- [ ] | https://forum.amritananda.org/d/152-guruji-on-the-connection-between-daksinamurti-and-dattatreya-in-sri-vidya | Guruji on the connection between Dakṣiṇāmūrti and Dattātreya in Śrī Vidyā | by admin | 2021-07-25
+- [ ] | https://forum.amritananda.org/d/153-guruji-bala-and-the-sahasraksi-meru-temple | Guruji, Bālā and the Sahasrākṣī Meru Temple | by admin | 2021-07-25
+- [ ] | https://forum.amritananda.org/d/154-sugarcane-in-the-parasurama-kalpasutra | Sugarcane in the Paraśurāma Kalpasūtra | by Adikeshava | 2021-07-25
+- [ ] | https://forum.amritananda.org/d/155-the-power-of-mantra-in-the-parasurama-kalpasutra-by-mp-pandit | The Power of Mantra in the Paraśurāma Kalpasūtra by M.P. Pandit | by Adikeshava | 2021-07-25
+- [ ] | https://forum.amritananda.org/d/156-lalitas-redness | Lalitā's Redness | by Adikeshava | 2021-07-26
+- [ ] | https://forum.amritananda.org/d/157-guruji-on-sri-guru-amta-janani-mantra | Guruji on Śrī Guru (Amṛta Janani Mantra) | by admin | 2021-07-26
+- [ ] | https://forum.amritananda.org/d/158-guruji-on-sharing-secret-knowledge-mantras-and-initiations-online | Guruji on sharing secret knowledge, mantras and initiations online | by admin | 2021-07-26
+- [ ] | https://forum.amritananda.org/d/159-gurujis-kalavahana-class-audio-and-video | Guruji's Kalāvahānā Class (Audio and Video) | by admin | 2021-07-26
+- [ ] | https://forum.amritananda.org/d/160-the-story-of-how-satcakra-japa-came-to-be-introduced-by-guruji | The story of how Ṣaṭcakra Japa came to be introduced by Guruji | by admin | 2021-07-26
+- [x] skipped | https://forum.amritananda.org/d/162-tutorial-how-to-flag-a-post -> skipped (admin/help thread) | Tutorial: How to Flag a Post | by admin
+- [ ] | https://forum.amritananda.org/d/163-pronunciation-of-bija-phat-taught-by-guruji | Pronunciation of bija "PHAṬ" taught by Guruji | by admin | 2021-07-27
+- [ ] | https://forum.amritananda.org/d/165-pranayama-technique-revealed-to-guruji-by-devi | Prāṇayama technique revealed to Guruji by Devi | by Sundhara | 2021-07-28
+- [x] guruji | https://forum.amritananda.org/d/166-on-the-priority-of-mantras-if-strapped-for-time-by-guruji-audio -> untying-three-granthis-kundalini-kaula-sri-vidya.html (already on site) | On the priority of mantras, if strapped for time, by Guruji (Audio) | by admin | 2021-07-28
+- [x] guruji | https://forum.amritananda.org/d/168-on-the-importance-of-diksa-and-the-guru-by-guruji-audio -> untying-three-granthis-kundalini-kaula-sri-vidya.html (already on site) | On the importance of Dīkṣā and the Guru by Guruji (Audio) | by admin | 2021-07-28
+- [ ] | https://forum.amritananda.org/d/170-alphabet-body-and-saraswati-mantra-by-guruji-audio | Alphabet, body and Saraswatī mantra by Guruji (Audio) | by admin | 2021-07-29
+- [ ] | https://forum.amritananda.org/d/171-guruji-on-bijas-sri-hri-and-three-kriya-saktis-ai-kli-sau-audio | Guruji on bījas Śrīṁ, Hrīṁ and three Kriya Śaktis - Aiṃ, Klīṁ, Sauḥ (Audio) | by admin | 2021-07-29
+- [ ] | https://forum.amritananda.org/d/172-guruji-on-mantra-o-audio | Guruji on mantra Oṁ (Audio) | by admin | 2021-07-29
+- [ ] | https://forum.amritananda.org/d/174-on-the-meaning-of-anandabhairava-bhairavi-bija-by-yogamba-sahita-atmanandantha | On the meaning of Ānandabhairava-bhairavī bīja (by Yogamba Sahita Atmanandantha) | by admin | 2021-08-01
+- [ ] | https://forum.amritananda.org/d/175-khecari-bija-an-exploration-into-the-individual-seed-letter | Khecari Bīja: An exploration into the individual seed letter | by admin | 2021-08-01
+- [ ] | https://forum.amritananda.org/d/177-jewel-from-my-mothers-crown-sri-cakra-puja-explained-by-guruji | "Jewel from my Mother's Crown" - Śrī Cakra Pūjā Explained by Guruji | by Sundhara | 2021-08-02
+- [ ] | https://forum.amritananda.org/d/178-guru-disciple-reality | Guru Disciple Reality | by Sundhara | 2021-08-04
+- [ ] | https://forum.amritananda.org/d/182-krishna-and-gopi-in-us-explained-by-guruji | Krishna and Gopi in us explained by Guruji | by Sundhara | 2021-08-12
+- [ ] | https://forum.amritananda.org/d/186-sri-chakra-pooja-vidhanam-by-haran-aiya | Sri Chakra Pooja Vidhanam by Haran Aiya | by Sundhara | 2021-08-14
+- [ ] | https://forum.amritananda.org/d/187-chants-sri-amtanandalahari-bhavani-palaya-rama-sri-cakraraja-simhasanesvari | Chants: Śrī Amṛtānandalaharī, Bhavāni, Pālaya Rāmā, Srī Cakrarāja Simhāsaneśvari | by Sundhara | 2021-08-15
+- [ ] | https://forum.amritananda.org/d/188-innovational-yagna-phala-stothram-by-haran-aiya-prologue-and-meanings | Innovational Yagna Phala Stothram by Haran Aiya -  Prologue and meanings. | by Sundhara | 2021-08-15
+- [ ] | https://forum.amritananda.org/d/189-various-meditation-techniques-by-guruji | Various Meditation Techniques by Guruji | by admin | 2021-08-15
+- [ ] | https://forum.amritananda.org/d/190-mantra-japa | Mantra Japa | by rbpkumar | 2021-08-16
+- [ ] | https://forum.amritananda.org/d/191-devi-temples-in-chennai | Devi temples in Chennai | by deviupasaka | 2021-08-16
+- [ ] | https://forum.amritananda.org/d/193-how-do-i-buy-sri-chakra-meru | How do I buy Sri Chakra Meru? | by venumusunuri | 2021-08-16
+- [ ] | https://forum.amritananda.org/d/194-sri-vidya-guru-yoga | Sri Vidya Guru Yoga | by 224960 | 2021-08-17
+- [ ] | https://forum.amritananda.org/d/195-who-is-raajshyamala-maamay-i-have-information-about-the-mother | Who is Raajshyamala Maa?may I have information about the Mother?🙏 | by Ananya | 2021-08-17
+- [ ] | https://forum.amritananda.org/d/196-who-is-raajshyamala-maa-may-i-have-information-about-the-mother | Who is Raajshyamala Maa? May I have information about the Mother?🙏 | by Ananya | 2021-08-17
+- [ ] | https://forum.amritananda.org/d/197-guruji-on-language | Guruji on language | by deviupasaka | 2021-08-17
+- [ ] | https://forum.amritananda.org/d/198-transcript-from-gurujis-experience-of-maha-shodashi-meditation-1976 | Transcript from Guruji's experience of Maha Shodashi meditation (1976) | by Sundhara | 2021-08-18
+- [ ] | https://forum.amritananda.org/d/199-the-madhyamaka-sri-vidya-views-on-the-importance-of-foundation-practices | The Madhyamaka Sri Vidya views on the importance of foundation practices | by 224960 | 2021-08-20
+- [ ] | https://forum.amritananda.org/d/200-how-can-i-start-meditating-or-chant-mantra-of-maa-tripura | How can I start meditating or chant mantra of Maa Tripura? | by Gitartha | 2021-08-20
+- [ ] | https://forum.amritananda.org/d/201-sri-vidya-books | Sri vidya books శ్రీవిద్య పుస్తకాలు | by Upendra | 2021-08-20
+- [ ] | https://forum.amritananda.org/d/202 | త్రిపురా రహస్యం ప్రవచనములు | by deviupasaka | 2021-08-23
+- [ ] | https://forum.amritananda.org/d/203-poem-by-guruji-amritananda-my-love-for-you-knows-no-limits | Poem by Guruji Amritananda - My Love for You Knows No Limits | by Sundhara | 2021-08-25
+- [ ] | https://forum.amritananda.org/d/204-i-love-you-by-guruji-amritananda | I LOVE YOU by Guruji Amritananda | by Sundhara | 2021-08-27
+- [ ] | https://forum.amritananda.org/d/205-i-love-you-poem-by-guruji-amritananda | "I Love You" Poem by Guruji Amritananda | by Sundhara | 2021-08-27
+- [ ] | https://forum.amritananda.org/d/206-is-it-necessary-to-get-raja-matangi-syamala-diksha-before-lalita | Is it necessary to get Rāja Mātaṅgī / Śyāmalā diksha before Lalitā? | by Shashwat | 2021-08-28
+- [ ] | https://forum.amritananda.org/d/207-guruji-on-the-necessity-of-the-progression-of-worship-in-pks | Guruji on the necessity of the progression of worship in PKS | by admin | 2021-08-30
+- [ ] | https://forum.amritananda.org/d/208-how-to-draw-sri-cakra-freehand-easy-method | How to Draw Śrī Cakra Freehand (Easy Method) | by admin | 2021-09-01
+- [x] skipped | https://forum.amritananda.org/d/210-update-on-the-september-2021-sri-vidya-beginners-online-course -> skipped (admin/help thread) | Update on the September 2021 Śrī Vidyā Beginner's Online Course | by admin
+- [ ] | https://forum.amritananda.org/d/211-conversation-between-guruji-and-a-disciple-on-without-life-2009 | Conversation between Guruji and a Disciple on "With(out) Life?" (2009) | by Sundhara | 2021-09-06
+- [x] skipped | https://forum.amritananda.org/d/213-how-do-i-sign-up-for-a-beginners-course -> skipped (admin/help thread) | How do I sign up for a Beginner's Course? | by Vipultrivedi
+- [ ] | https://forum.amritananda.org/d/214-do-you-teach-mahashodashi-mantra-japa | Do you teach Mahashodashi Mantra Japa? | by chanter | 2021-09-07
+- [ ] | https://forum.amritananda.org/d/215-mahaganapati-navaratri-mantras-stotras-namavalis-pdf | Mahāgaṇapati Navarātri: Mantras, Stotras, Namavalis PDF | by admin | 2021-09-08
+- [ ] | https://forum.amritananda.org/d/216-guruji-on-sri-rajarajeswari-devi-as-absolute-truth | Guruji on Śri Rājarājeswari Devi as Absolute Truth | by Sundhara | 2021-09-11
+- [ ] | https://forum.amritananda.org/d/217-performing-prana-pratistha-life-invocation-to-sri-meru | Performing Prāṇa Pratiṣṭhā (Life Invocation) to Sri Meru | by Nirupama | 2021-09-14
+- [ ] | https://forum.amritananda.org/d/218-guruiji-on-using-negativities-in-a-positive-way | Guruiji on using negativities in a positive way | by Sundhara | 2021-09-15
+- [ ] | https://forum.amritananda.org/d/219-lalita-sahasranama-1000-names-of-lalita-text-video-audio | Lalitā Sahasranāma (1,000 Names of Lalitā) (Text, Video, Audio) | by admin | 2021-09-16
+- [ ] | https://forum.amritananda.org/d/220-sri-rudram-gurujis-recitation-class-other-resources-text-audio | Śrī Rudram Guruji's Recitation Class & Other Resources (Text, Audio) | by admin | 2021-09-16
+- [ ] | https://forum.amritananda.org/d/221-purusa-sukta-audio-text | Puruṣa Sūkta (Audio, Text) | by admin | 2021-09-16
+- [ ] | https://forum.amritananda.org/d/222-the-lalita-trisati-stotra-audio-text-translation | The Lalitā Triśatī Stotra (Audio, Text, Translation) | by admin | 2021-09-16
+- [ ] | https://forum.amritananda.org/d/223-sanskrit-learning-resources | Sanskrit Learning Resources | by admin | 2021-09-17
+- [ ] | https://forum.amritananda.org/d/224-guruji-to-haran-aiya-lighting-the-lamp-and-passing-the-torch | Guruji to Haran Aiya - Lighting the lamp and passing the torch | by Sundhara | 2021-09-18
+- [ ] | https://forum.amritananda.org/d/225-see-goddess-fast-try-this-it-works-by-guruji-amritananda | "See Goddess fast. Try this. It works." by Guruji Amritananda | by admin | 2021-09-19
+- [ ] | https://forum.amritananda.org/d/226-ganapatis-8-favourite-fire-offerings | Gaṇapati's 8 favourite fire offerings | by admin | 2021-09-20
+- [ ] | https://forum.amritananda.org/d/227-ganapati-atharvasirsa | Gaṇapati Atharvaśīrṣa | by admin | 2021-09-21
+- [ ] | https://forum.amritananda.org/d/228-sri-tripurasundari-danakam-chanting-and-commentary-by-dr-giridharan-ur | Śrī Tripurasundarī Daṇḍakam – Chanting and Commentary by Dr. Giridharan U.R. | by admin | 2021-09-22
+- [ ] | https://forum.amritananda.org/d/229-sri-cakra-navavaranas-and-sri-vidya-10-mudras-by-dr-giridharan-ur | Śrī Cakra Navāvaraṇas and Śrī Vidyā 10 Mudrās by Dr. Giridharan U.R. | by admin | 2021-09-22
+- [ ] | https://forum.amritananda.org/d/230-gurujis-advice-listen-before-speaking | Guruji's advice - Listen before speaking | by Sundhara | 2021-09-23
+- [ ] | https://forum.amritananda.org/d/231-any-one-in-this-forum-has-experienced-or-seen-the-non-dual-state | Any one in this forum has experienced or seen the non dual state? | by kdasari | 2021-09-23
+- [ ] | https://forum.amritananda.org/d/232-guruji-lsn-commentary-1-srimata | Guruji – LSN Commentary – 1) Śrīmātā | by admin | 2021-09-24
+- [ ] | https://forum.amritananda.org/d/233-guruji-lsn-commentary-2-srimaharajni | Guruji – LSN Commentary – 2) Śrīmahārājñī | by admin | 2021-09-24
+- [ ] | https://forum.amritananda.org/d/234-guruji-lsn-commentary-3-srimatsihasanesvari | Guruji – LSN Commentary – 3) Śrīmatsiṁhāsaneśvarī | by admin | 2021-09-24
+- [ ] | https://forum.amritananda.org/d/235-guruji-lsn-commentary-4-cidagnikunasambhuta | Guruji – LSN Commentary – 4) Cidagnikuṇḍasambhūtā | by admin | 2021-09-24
+- [ ] | https://forum.amritananda.org/d/236-thoughts-on-mantras-gauri-mimaya | Thoughts on Mantras: Gaurī mimāya | by Adikeshava | 2021-09-24
+- [ ] | https://forum.amritananda.org/d/237-sri-amtanandanatha-saraswati-astottaram-108-names-by-haran-aiya | Śrī Amṛtānandanātha Saraswatī Aṣṭottaram (108 Names) by Haran Aiya | by admin | 2021-09-24
+- [ ] | https://forum.amritananda.org/d/238-sri-amtanandanatha-saraswati-gives-a-speech-during-kumbha-abhishekam-in-1994 | Śrī Amṛtānandanātha Saraswatī gives a speech during Kumbha Abhishekam in 1994 | by admin | 2021-09-25
+- [ ] | https://forum.amritananda.org/d/239-jayalakshmi-amma-navavarana-puja-recording-in-9-ragas-1979 | Jayalakshmi Amma Navāvaraṇa Pūjā Recording in 9 Ragas (1979) | by admin | 2021-09-25
+- [ ] | https://forum.amritananda.org/d/240-guruji-lsn-commentary-introduction-audio | Guruji – LSN Commentary - Introduction (Audio) | by admin | 2021-09-25
+- [ ] | https://forum.amritananda.org/d/241-sundari-amma-on-lalita-sahasranama | Sundari Amma on Lalitā Sahasranāma | by admin | 2021-09-25
+- [ ] | https://forum.amritananda.org/d/243-gurujis-recitation-of-devi-mahatmyam | Guruji's Recitation of Devī Māhātmyam | by admin | 2021-09-28
+- [ ] | https://forum.amritananda.org/d/244-100-names-of-kali-from-mahanirvana-tantra-by-guruji | 100 Names of Kālī from Mahānirvāṇa Tantra by Guruji | by admin | 2021-09-28
+- [ ] | https://forum.amritananda.org/d/245-guruji-lsn-commentary-5-devakaryasamudyata | Guruji – LSN Commentary – 5) Devakāryasamudyatā | by admin | 2021-09-29
+- [ ] | https://forum.amritananda.org/d/247-guruji-lsn-commentary-6-udyadbhanusahasrabha | Guruji – LSN Commentary – 6) Udyadbhānusahasrābhā | by admin | 2021-09-30
+- [ ] | https://forum.amritananda.org/d/248-kali-her-yantra-and-dhyana-sloka-gurujis-commentary | Kālī, Her Yantra and Dhyāna Śloka - Guruji's Commentary | by admin | 2021-09-30
+- [ ] | https://forum.amritananda.org/d/249-dussehra-celebrations | Dussehra Celebrations | by kdasari | 2021-10-01
+- [ ] | https://forum.amritananda.org/d/250-guruji-lsn-commentary-7-caturbahusamanvita | Guruji – LSN Commentary – 7) Caturbāhusamanvitā | by admin | 2021-10-01
+- [ ] | https://forum.amritananda.org/d/251-guruji-lsn-commentary-8-ragasvarupapasahya | Guruji – LSN Commentary – 8) Rāgasvarūpapāśāḍhyā | by admin | 2021-10-01
+- [ ] | https://forum.amritananda.org/d/252-guruji-lsn-commentary-9-krodhakarankusojjvala | Guruji – LSN Commentary – 9) Krodhākārāṅkuśojjvalā | by admin | 2021-10-01
+- [ ] | https://forum.amritananda.org/d/253-guruji-lsn-commentary-10-manorupeksukodana | Guruji – LSN Commentary – 10) Manorūpekṣukodaṇḍā | by admin | 2021-10-01
+- [ ] | https://forum.amritananda.org/d/254-guruji-lsn-commentary-11-pancatanmatrasayaka | Guruji – LSN Commentary – 11) Pañcatanmātrasāyakā | by admin | 2021-10-01
+- [ ] | https://forum.amritananda.org/d/255-sri-lalita-sahasranama-stotram-recited-by-guruji-and-guru-amma | Śrī Lalitā Sahasranāma Stotram recited by Guruji and Guru Amma | by admin | 2021-10-01
+- [ ] | https://forum.amritananda.org/d/256-mantras-of-sri-amtananda-natha-saraswati | Mantras of Śrī Amṛtānanda Nātha Saraswatī | by admin | 2021-10-02
+- [ ] | https://forum.amritananda.org/d/257-guru-namavali-audio | Guru Nāmāvali (Audio) | by admin | 2021-10-02
+- [ ] | https://forum.amritananda.org/d/258-simha-ethical-principles-to-live-by-by-guruji | "SIMHA" Ethical Principles to Live By - by Guruji | by admin | 2021-10-02
+- [ ] | https://forum.amritananda.org/d/259-guruji-on-10-mahavidyas-video | Guruji on 10 Mahāvidyās (Video) | by admin | 2021-10-02
+- [ ] | https://forum.amritananda.org/d/260-the-three-granthis-gurujis-commentary-video | The Three Granthis - Guruji's Commentary (Video) | by admin | 2021-10-02
+- [ ] | https://forum.amritananda.org/d/261-a-pakodi-loop-a-conversation-with-guruji | A Pakodi Loop - a conversation with Guruji | by admin | 2021-10-02
+- [ ] | https://forum.amritananda.org/d/262-our-will-or-gods-will-a-conversation-with-guruji | Our Will or God's Will? - a Conversation with Guruji | by admin | 2021-10-03
+- [ ] | https://forum.amritananda.org/d/264-introduction-to-chakras-by-guruji-video | Introduction to Chakras by Guruji (Video) | by admin | 2021-10-05
+- [ ] | https://forum.amritananda.org/d/265-human-chakras-a-4-part-explanation-by-guruji-video | Human Chakras: a 4-Part explanation by Guruji (Video) | by admin | 2021-10-05
+- [ ] | https://forum.amritananda.org/d/266-chakras-and-the-alphabet | Chakras and the Alphabet | by admin | 2021-10-05
+- [ ] | https://forum.amritananda.org/d/665-15-khadagmalas | 15 Khadagmalas | by admin | 2021-10-06
+- [ ] | https://forum.amritananda.org/d/268-the-allegory-and-symbolism-of-maha-ganapati | The allegory and symbolism of Maha-Ganapati | by PravinVijay | 2021-10-07
+- [ ] | https://forum.amritananda.org/d/269-guruji-lsn-commentary-12-nijaruna-prabhapura-majjadbrahmana-manala | Guruji – LSN Commentary – 12) Nijāruṇa-prabhāpūra-majjadbrahmāṇḍa-maṇḍalā | by admin | 2021-10-07
+- [ ] | https://forum.amritananda.org/d/270-guruji-lsn-commentary-13-campakasoka-punnaga-saugandhika-lasatkaca | Guruji – LSN Commentary – 13) Campakāśoka-punnāga-saugandhika-lasatkacā | by admin | 2021-10-07
+- [ ] | https://forum.amritananda.org/d/271-guruji-lsn-commentary-14-kuruvindamani-sreni-kanatkotira-manita | Guruji – LSN Commentary – 14) Kuruvindamaṇi-śreṇī-kanatkoṭīra-maṇḍitā | by admin | 2021-10-07
+- [ ] | https://forum.amritananda.org/d/272-guruji-lsn-commentary-15-astamicandra-vibhraja-dalikasthala-sobhita | Guruji – LSN Commentary – 15) Aṣṭamīcandra-vibhrāja-dalikasthala-śobhitā | by admin | 2021-10-07
+- [ ] | https://forum.amritananda.org/d/273-guruji-lsn-commentary-16-mukhacandra-kalankabha-mganabhi-visesaka | Guruji – LSN Commentary – 16) Mukhacandra-kalaṅkābha-mṛganābhi-viśeṣakā | by admin | 2021-10-07
+- [ ] | https://forum.amritananda.org/d/274-guruji-lsn-commentary-17-vadanasmara-mangalya-ghatorana-cillika | Guruji – LSN Commentary – 17) Vadanasmara-māṅgalya-gṛhatoraṇa-cillikā | by admin | 2021-10-07
+- [ ] | https://forum.amritananda.org/d/275-devi-mahatmya-durga-saptasati-gurujis-recitation-class | Devī Māhātmya (Durgā Saptaśatī) - Guruji's Recitation Class | by admin | 2021-10-08
+- [ ] | https://forum.amritananda.org/d/276-durga-saptasati-inquiring-beyond-the-stories-gurujis-talk-audio-pdf | Durgā Saptaśatī, Inquiring Beyond the Stories - Guruji's Talk (Audio + PDF) | by admin | 2021-10-08
+- [ ] | https://forum.amritananda.org/d/277-o-in-the-navarana-chandi-mantra | Oṃ in the Navarana Chandi mantra | by Shashwat | 2021-10-09
+- [ ] | https://forum.amritananda.org/d/278-two-kamakhya-stotras-composed-by-guruji | Two Kāmākhyā Stotras composed by Guruji | by admin | 2021-10-09
+- [ ] | https://forum.amritananda.org/d/279-sri-cakra-cosmos-and-you-lecture-by-guruji | Śrī Cakra, Cosmos and You - lecture by Guruji | by admin | 2021-10-09
+- [ ] | https://forum.amritananda.org/d/282-how-to-get-sri-vidya-initiation | How to get Śri Vidyā Initiation? | by NoraLim | 2021-10-11
+- [ ] | https://forum.amritananda.org/d/285-cymatics-and-devi | Cymatics and Devi | by deviupasaka | 2021-10-13
+- [ ] | https://forum.amritananda.org/d/290-guruji-lsn-commentary-18-vaktralaksmi-parivaha-calanminabha-locana | Guruji – LSN Commentary – 18) Vaktralakṣmī-parīvāha-calanmīnābha-locanā | by admin | 2021-10-16
+- [ ] | https://forum.amritananda.org/d/291-guruji-lsn-commentary-19-navacampaka-puspabha-nasadana-virajita | Guruji – LSN Commentary – 19) Navacampaka-puṣpābha-nāsādaṇḍa-virājitā | by admin | 2021-10-17
+- [ ] | https://forum.amritananda.org/d/292-guruji-lsn-commentary-20-tarakanti-tiraskari-nasabharana-bhasura | Guruji – LSN Commentary – 20) Tārākānti-tiraskāri-nāsābharaṇa-bhāsurā | by admin | 2021-10-18
+- [ ] | https://forum.amritananda.org/d/293-guruji-lsn-commentary-21-kadambamanjari-klpta-karnapura-manohara | Guruji – LSN Commentary – 21) Kadambamañjarī-kḷpta-karṇapūra-manoharā | by admin | 2021-10-19
+- [ ] | https://forum.amritananda.org/d/294-is-navaratri-an-auspicious-time-for-sadhana | Is Navarātri an Auspicious Time for Sādhanā? | by Adikeshava | 2021-10-19
+- [ ] | https://forum.amritananda.org/d/295-guruji-lsn-commentary-22-tatanka-yugali-bhuta-tapanoupa-manala | Guruji – LSN Commentary – 22) Tāṭaṅka-yugalī-bhūta-tapanoḍupa-maṇḍalā | by admin | 2021-10-20
+- [ ] | https://forum.amritananda.org/d/296-anga-upanga-and-pratyanga-devatas-for-rajarajeshwari-and-bala | Anga, upanga and pratyanga devatas for Rajarajeshwari and Bala | by STharma | 2021-10-21
+- [ ] | https://forum.amritananda.org/d/297-guruji-lsn-commentary-23-padmaraga-siladarsa-paribhavi-kapolabhu | Guruji – LSN Commentary – 23) Padmarāga-śilādarśa-paribhāvi-kapolabhūḥ | by admin | 2021-10-21
+- [ ] | https://forum.amritananda.org/d/298-guruji-lsn-commentary-24-navavidruma-bimbasri-nyakkari-radanacchada | Guruji – LSN Commentary – 24) Navavidruma-bimbaśrī-nyakkāri-radanacchadā | by admin | 2021-10-22
+- [ ] | https://forum.amritananda.org/d/299-guruji-in-dreams | Guruji in Dreams | by JyothiViswanadham | 2021-10-22
+- [ ] | https://forum.amritananda.org/d/302-guruji-lsn-commentary-25-suddha-vidyankurakara-dvijapankti-dvayojjvala | Guruji – LSN Commentary – 25) Śuddha-vidyāṅkurākāra-dvijapaṅkti-dvayojjvalā | by admin | 2021-10-23
+- [ ] | https://forum.amritananda.org/d/303-guruji-lsn-commentary-26-karpura-vitikamoda-samakarsi-digantara | Guruji – LSN Commentary – 26) Karpūra-vīṭikāmoda-samākarṣi-digantarā | by admin | 2021-10-24
+- [ ] | https://forum.amritananda.org/d/304-katapayadi-and-lalita-sahasranamam | Katapayadi and Lalita Sahasranamam | by JyothiViswanadham | 2021-10-24
+- [ ] | https://forum.amritananda.org/d/305-why-mantra-works-lecture-by-guruji | "Why Mantra Works" - lecture by Guruji | by admin | 2021-10-24
+- [ ] | https://forum.amritananda.org/d/306-a-new-way-of-meditation-seminar-by-guruji-april-2008 | "A New Way of Meditation" seminar by Guruji (April 2008) | by admin | 2021-10-24
+- [ ] | https://forum.amritananda.org/d/307-the-gist-of-the-2010-guru-purnima-talks-by-guruji | The Gist of the 2010 Guru Purnima Talks by Guruji | by admin | 2021-10-24
+- [ ] | https://forum.amritananda.org/d/308-tantra-mantra-yantra-and-mudra-lecture-by-guruji-rome-italy-june-2008 | "Tantra, Mantra, Yantra and Mudra" lecture by Guruji (Rome, Italy | June 2008) | by admin | 2021-10-24
+- [ ] | https://forum.amritananda.org/d/309-sri-cakra-10-mahavidyas-lecture-by-guruji | "Śrī Cakra & 10 Mahāvidyās" lecture by Guruji | by admin | 2021-10-24
+- [ ] | https://forum.amritananda.org/d/310-who-are-yoginis | Who are Yoginis? | by JyothiViswanadham | 2021-10-25
+- [ ] | https://forum.amritananda.org/d/311-guruji-lsn-commentary-27-nija-sallapa-madhurya-vinirbhartsita-kacchapi | Guruji – LSN Commentary – 27) Nija-sallāpa-mādhurya-vinirbhartsita-kacchapī | by admin | 2021-10-25
+- [ ] | https://forum.amritananda.org/d/312-symbolism-of-the-khadgamala-devis-in-the-sri-chakra-temple-at-devipuram | Symbolism of the Khadgamala Devis in the Sri Chakra Temple at Devipuram | by JyothiViswanadham | 2021-10-25
+- [ ] | https://forum.amritananda.org/d/314-destiny-revisited-lecture-by-guruji | "Destiny Revisited" - lecture by Guruji | by admin | 2021-10-25
+- [ ] | https://forum.amritananda.org/d/315-unique-sensations-feelings | Unique Sensations/ Feelings | by JyothiViswanadham | 2021-10-26
+- [ ] | https://forum.amritananda.org/d/316-viraja-homam-and-practice | Viraja Homam and practice | by kdasari | 2021-10-26
+- [ ] | https://forum.amritananda.org/d/317-guruji-lsn-commentary-28-mandasmita-prabhapura-majjatkamesa-manasa | Guruji – LSN Commentary – 28) Mandasmita-prabhāpūra-majjatkāmeśa-mānasā | by admin | 2021-10-27
+- [ ] | https://forum.amritananda.org/d/318-guruji-bala | Guruji & Bala | by JyothiViswanadham | 2021-10-27
+- [ ] | https://forum.amritananda.org/d/319-guruji-lsn-commentary-29-anakalita-sadsya-cibukasri-virajita | Guruji – LSN Commentary – 29) Anākalita-sādṛśya-cibukaśrī-virājitā | by admin | 2021-10-28
+- [ ] | https://forum.amritananda.org/d/320-how-to-perform-saanga-and-kara-nyasas | How to perform Ṣaḍaṅga and Kara Nyāsas | by admin | 2021-10-28
+- [ ] | https://forum.amritananda.org/d/321-mudra-shakti-astha-pashas | Mudra Shakti & Astha Pashas | by JyothiViswanadham | 2021-10-29
+- [ ] | https://forum.amritananda.org/d/322-lotus-meaning-in-yantra | Lotus meaning in Yantra | by JyothiViswanadham | 2021-10-29
+- [ ] | https://forum.amritananda.org/d/323-guruji-lsn-commentary-30-kamesa-baddha-mangalya-sutra-sobhita-kandhara | Guruji – LSN Commentary – 30) Kāmeśa-baddha-māṅgalya-sūtra-śobhita-kandharā | by admin | 2021-10-29
+- [ ] | https://forum.amritananda.org/d/328-guruji-lsn-commentary-32-ratnagraiveya-cintaka-lola-mukta-phalanvita | Guruji – LSN Commentary – 32) Ratnagraiveya-cintāka-lola-muktā-phalānvitā | by admin | 2021-10-30
+- [ ] | https://forum.amritananda.org/d/330-guruji-lsn-commentary-33-kamesvara-premaratna-mani-pratipana-stani | Guruji – LSN Commentary – 33) Kāmeśvara-premaratna-maṇi-pratipaṇa-stanī | by admin | 2021-10-30
+- [ ] | https://forum.amritananda.org/d/331-guruji-lsn-commentary-34-nabhyalavala-romali-lata-phala-kucadvayi | Guruji – LSN Commentary – 34) Nābhyālavāla-romāli-latā-phala-kucadvayī | by admin | 2021-10-30
+- [ ] | https://forum.amritananda.org/d/332-guruji-lsn-commentary-35-laksya-roma-latadharata-samunneya-madhyama | Guruji – LSN Commentary – 35) Lakṣya-roma-latādhāratā-samunneya-madhyamā | by admin | 2021-10-30
+- [ ] | https://forum.amritananda.org/d/333-guruji-lsn-commentary-36-stanabhara-dalanmadhya-pattabandha-valitraya | Guruji – LSN Commentary – 36) Stanabhāra-dalanmadhya-paṭṭabandha-valitrayā | by admin | 2021-10-30
+- [ ] | https://forum.amritananda.org/d/326-kundalinis-35-coils | Kundalini's 3.5 coils | by JyothiViswanadham | 2021-10-30
+- [ ] | https://forum.amritananda.org/d/327-guruji-lsn-commentary-31-kanakangada-keyura-kamaniya-bhujanvita | Guruji – LSN Commentary – 31) Kanakāṅgada-keyūra-kamanīya-bhujānvitā | by admin | 2021-10-31
+- [ ] | https://forum.amritananda.org/d/329-navavarana-puja-manual-in-telugu | Navavarana Pūja Manual in Telugu? | by Sairam | 2021-11-01
+- [ ] | https://forum.amritananda.org/d/334-guruji-lsn-commentary-37-arunaruna-kausumbha-vastra-bhasvat-katitati | Guruji – LSN Commentary – 37) Aruṇaruṇa-kausumbha-vastra-bhāsvat-kaṭītaṭī | by admin | 2021-11-06
+- [ ] | https://forum.amritananda.org/d/335-guruji-lsn-commentary-38-ratna-kinkinika-ramya-rasana-dama-bhusita | Guruji – LSN Commentary – 38) Ratna-kiṅkiṇikā-ramya-raśanā-dāma-bhūṣitā | by admin | 2021-11-06
+- [ ] | https://forum.amritananda.org/d/336-guruji-lsn-commentary-39-kamesa-jnata-saubhagya-mardavoru-dvayanvita | Guruji – LSN Commentary – 39) Kāmeśa-jñāta-saubhāgya-mārdavoru-dvayānvitā | by admin | 2021-11-06
+- [ ] | https://forum.amritananda.org/d/339-guruji-lsn-commentary-40-manikya-mukutakara-janudvaya-virajita | Guruji – LSN Commentary – 40) Māṇikya-mukuṭākāra-jānudvaya-virājitā | by admin | 2021-11-06
+- [ ] | https://forum.amritananda.org/d/340-guruji-lsn-commentary-41-indragopa-pariksipta-smaratunabha-janghika | Guruji – LSN Commentary – 41) Indragopa-parikṣipta-smaratūṇābha-jaṅghikā | by admin | 2021-11-06
+- [ ] | https://forum.amritananda.org/d/341-guruji-lsn-commentary-42-43-guha-gulpha-kurma-pstha-jayisnu | Guruji – LSN Commentary – 42-43) Gūḍha-gulphā & Kūrma-pṛṣṭha-jayiṣṇu... | by admin | 2021-11-06
+- [ ] | https://forum.amritananda.org/d/338-volunteering-opportunities-at-devipuram | Volunteering Opportunities at Devipuram | by admin | 2021-11-09
+- [ ] | https://forum.amritananda.org/d/343-guruji-lsn-commentary-44-nakhadidhiti-sachanna-namajjana-tamoguna | Guruji – LSN Commentary – 44) Nakhadīdhiti-saṃchanna-namajjana-tamoguṇā | by admin | 2021-11-16
+- [ ] | https://forum.amritananda.org/d/346-guruji-lsn-commentary-45-pada-dvaya-prabha-jala-parakta-saroruha | Guruji – LSN Commentary – 45) Pada-dvaya-prabhā-jāla-parākṛta-saroruhā | by admin | 2021-11-16
+- [ ] | https://forum.amritananda.org/d/342-what-mantra-should-i-chant-for-difficulties-and-limitations | What mantra should I chant for difficulties and limitations? | by Seres | 2021-11-17
+- [ ] | https://forum.amritananda.org/d/344-guruji-on-his-experiences-with-goddess-saraswati-audio | Guruji on his experiences with Goddess Saraswatī (Audio) | by admin | 2021-11-17
+- [ ] | https://forum.amritananda.org/d/345-japa-and-sadhana-during-an-eclipse | Japa and sādhana during an eclipse | by Adikeshava | 2021-11-19
+- [ ] | https://forum.amritananda.org/d/347-guruji-lsn-commentary-46-sinjana-mani-manjira-manita-sripadambuja | Guruji – LSN Commentary – 46) Siñjāna-maṇi-mañjīra-maṇḍita-śrīpadāmbujā | by admin | 2021-11-20
+- [ ] | https://forum.amritananda.org/d/348-guruji-lsn-commentary-47-marali-manda-gamana | Guruji – LSN Commentary – 47) Marālī-manda-gamanā | by admin | 2021-11-20
+- [ ] | https://forum.amritananda.org/d/351-guruji-lsn-commentary-48-maha-lavanya-sevadhi | Guruji – LSN Commentary – 48) Mahā-lāvaṇya-śevadhiḥ | by admin | 2021-11-20
+- [ ] | https://forum.amritananda.org/d/354-guruji-lsn-commentary-49-sarvaruna | Guruji – LSN Commentary – 49) Sarvāruṇā | by admin | 2021-11-20
+- [ ] | https://forum.amritananda.org/d/360-guruji-lsn-commentary-50-anavadyangi | Guruji – LSN Commentary – 50) Anavadyāṅgī | by admin | 2021-11-20
+- [ ] | https://forum.amritananda.org/d/363-guruji-lsn-commentary-51-sarvabharana-bhusita | Guruji – LSN Commentary – 51) Sarvābharaṇa-bhūṣitā | by admin | 2021-11-20
+- [ ] | https://forum.amritananda.org/d/366-guruji-lsn-commentary-52-siva-kamesvarankastha | Guruji – LSN Commentary – 52) Śiva-kāmeśvarāṅkasthā | by admin | 2021-11-20
+- [ ] | https://forum.amritananda.org/d/371-guruji-lsn-commentary-53-siva | Guruji – LSN Commentary – 53) Śivā | by admin | 2021-11-20
+- [ ] | https://forum.amritananda.org/d/349-spiritual-reality-meditation-journey-within-by-guruji | "Spiritual Reality: Meditation, Journey Within" by Guruji | by admin | 2021-11-22
+- [ ] | https://forum.amritananda.org/d/350-the-experience-of-srividya-at-devipuram-by-mani-rao | "The Experience of Srividya at Devipuram" by Mani Rao | by admin | 2021-11-22
+- [ ] | https://forum.amritananda.org/d/352-raja-matangi-mantra-siddhi | Rāja Mātaṅgī Mantra Siddhi | by Prasad | 2021-11-24
+- [ ] | https://forum.amritananda.org/d/353-advice-needed-for-rudra-namaka-chamkam-pooja | Advice Needed for Rudra Namaka Chamkam pooja | by kdasari | 2021-11-24
+- [ ] | https://forum.amritananda.org/d/355-daksina-kalika-svarupa-vimarsanam-by-yogamba-sahita-atmanandantha | Dakṣiṇa Kālikā Svarūpa Vimarśanam (by Yogamba Sahita Atmanandantha) | by admin | 2021-11-25
+- [ ] | https://forum.amritananda.org/d/356-six-obstacle-removing-mantras-in-parasurama-kalpasutra | Six Obstacle Removing Mantras in Paraśurāma Kalpasūtra | by admin | 2021-11-25
+- [ ] | https://forum.amritananda.org/d/357-tarpana-the-act-of-satisfying-the-deity | Tarpaṇaṃ: The Act of Satisfying the Deity | by Adikeshava | 2021-11-25
+- [ ] | https://forum.amritananda.org/d/358-why-is-garima-siddhi-missing-in-devipuram | Why is Garima Siddhi missing in Devipuram? | by kdasari | 2021-11-26
+- [ ] | https://forum.amritananda.org/d/359-modes-of-cosmogony-within-the-sricakra | Modes of Cosmogony within the Śrīcakra | by Adikeshava | 2021-11-26
+- [ ] | https://forum.amritananda.org/d/362-controlling-obstacles-fulfilling-desires-indra-and-ganapati-in-srividya | Controlling Obstacles, Fulfilling Desires: Indra and Gaṇapati in Śrīvidyā | by Adikeshava | 2021-11-28
+- [ ] | https://forum.amritananda.org/d/364-experiencing-sexual-desires-while-chanting-candi-navakshari-mantra | Experiencing Sexual Desires while chanting Candi Navakshari Mantra | by Shashwat | 2021-11-28
+- [ ] | https://forum.amritananda.org/d/365-preceding-goddess-of-chakras-in-lalitha-sahasranamam-and-satchakra-nirupanam | Preceding Goddess of Chakras in Lalitha Sahasranamam and SatChakra Nirupanam | by JyothiViswanadham | 2021-12-01
+- [ ] | https://forum.amritananda.org/d/367-story-from-lalitopakhyana-about-the-daughters-of-sage-matanga | Story from Lalitopakhyana about the daughters of Sage Mātaṅga | by admin | 2021-12-01
+- [ ] | https://forum.amritananda.org/d/368-smelling-fragnance-around-300-400-am | smelling fragnance around 3.00 - 4.00 a.m | by JyothiViswanadham | 2021-12-01
+- [ ] | https://forum.amritananda.org/d/369-guruji-in-dream | Guruji in Dream | by JyothiViswanadham | 2021-12-01
+- [ ] | https://forum.amritananda.org/d/370-is-devipuram-original-sri-meru-picture-available | Is Devipuram original Sri Meru picture available? | by kdasari | 2021-12-02
+- [ ] | https://forum.amritananda.org/d/372-guruji-lsn-commentary-54-svadhina-vallabha | Guruji – LSN Commentary – 54) Svādhīna-vallabhā | by admin | 2021-12-03
+- [ ] | https://forum.amritananda.org/d/373-guruji-lsn-commentary-55-sumeru-madhya-sngastha | Guruji – LSN Commentary – 55) Sumeru-madhya-śṛṅgasthā | by admin | 2021-12-03
+- [ ] | https://forum.amritananda.org/d/375-guruji-lsn-commentary-56-sriman-nagara-nayika | Guruji – LSN Commentary – 56) Śrīman-nagara-nāyikā | by admin | 2021-12-03
+- [ ] | https://forum.amritananda.org/d/376-guruji-lsn-commentary-57-cintamani-guhantastha | Guruji – LSN Commentary – 57) Cintāmaṇi-gṛuhāntasthā | by admin | 2021-12-03
+- [ ] | https://forum.amritananda.org/d/377-guruji-lsn-commentary-58-panca-brahmasana-sthita | Guruji – LSN Commentary – 58) Pañca-brahmāsana-sthitā | by admin | 2021-12-03
+- [ ] | https://forum.amritananda.org/d/378-guruji-lsn-commentary-59-mahapadmatavi-sastha | Guruji – LSN Commentary – 59) Mahāpadmāṭavī-saṃsthā | by admin | 2021-12-03
+- [ ] | https://forum.amritananda.org/d/380-guruji-lsn-commentary-60-kadabavana-vasini | Guruji – LSN Commentary – 60) Kadaṃbavana-vāsinī | by admin | 2021-12-03
+- [ ] | https://forum.amritananda.org/d/383-guruji-lsn-commentary-61-sudhasagaramadhyastha | Guruji – LSN Commentary – 61) Sudhāsāgaramadhyasthā | by admin | 2021-12-03
+- [ ] | https://forum.amritananda.org/d/392-guruji-lsn-commentary-63-kamaksi | Guruji – LSN Commentary – 63) Kāmākṣī | by admin | 2021-12-03
+- [ ] | https://forum.amritananda.org/d/374-soundarya-lahari | Soundarya lahari | by JyothiViswanadham | 2021-12-07
+- [ ] | https://forum.amritananda.org/d/379-kularnava-tantra-on-guru-paduka-mantra | Kulārṇava Tantra On Guru Pādukā Mantra | by admin | 2021-12-22
+- [ ] | https://forum.amritananda.org/d/381-inquiry-about-next-course | Inquiry about next course | by admin | 2021-12-31
+- [ ] | https://forum.amritananda.org/d/382-starter-regime-and-sacred-vak-support-board | "Starter Regime" and "Sacred Vāk" Support Board | by admin | 2021-12-31
+- [ ] | https://forum.amritananda.org/d/384-devipuram-soundcloud-playlists | Devipuram Soundcloud Playlists | by BargOdEvasyadhImahi | 2022-01-04
+- [ ] | https://forum.amritananda.org/d/385-meditation-on-mahatripurasundari-from-ghandarva-tantra | Meditation on Mahātripurasundarī from Ghandarva Tantra | by admin | 2022-01-05
+- [ ] | https://forum.amritananda.org/d/386-bhuta-suddhi-self-purification-in-various-sources | Bhūta Śuddhi (Self Purification) in Various Sources | by admin | 2022-01-05
+- [ ] | https://forum.amritananda.org/d/387-dehastha-devata-cakra-stotram-by-abhinavagupta | Dehastha Devata Cakra Stotram by Abhinavagupta | by admin | 2022-01-06
+- [ ] | https://forum.amritananda.org/d/388-whats-the-purpose-of-amrita-janani-site | What's the purpose of Amrita Janani site? | by Prashant | 2022-01-06
+- [ ] | https://forum.amritananda.org/d/389-trailokyamohana-ganesa-mahaganapati-kavacam | Trailokyamohana Gaṇeśa (Mahāgaṇapati) Kavacam | by admin | 2022-01-08
+- [ ] | https://forum.amritananda.org/d/391-why-is-bala-mantra-cursed | Why is Bala Mantra Cursed? | by kdasari | 2022-01-11
+- [ ] | https://forum.amritananda.org/d/395-gurur-brahma-gurur-visnu-mantra-by-guruji | Gurur Brahmā Gurur Viṣṇu Mantra by Guruji | by admin | 2022-01-17
+- [ ] | https://forum.amritananda.org/d/399-matangi-the-utterance-of-the-divine-word-by-david-frawley | Mātaṅgī - The Utterance of the Divine Word (by David Frawley) | by admin | 2022-01-20
+- [ ] | https://forum.amritananda.org/d/400-matangi-shivashakticom | Mātaṅgī (ShivaShakti.com) | by admin | 2022-01-21
+- [ ] | https://forum.amritananda.org/d/401-matangi-the-ten-great-cosmic-powers-by-s-shankaranarayanan | Mātaṅgī - The Ten Great Cosmic Powers (by S. Shankaranarayanan) | by admin | 2022-01-21
+- [ ] | https://forum.amritananda.org/d/402-nakuli-raja-syamalas-pratyanga-devata | Nakulī - Rājā Śyāmalā's Pratyaṅga Devata | by admin | 2022-01-21
+- [ ] | https://forum.amritananda.org/d/403-laghusyama-raja-syamalas-anga-devata | Laghuśyāmā - Rājā Śyāmalā's Aṅga Devata | by admin | 2022-01-21
+- [ ] | https://forum.amritananda.org/d/404-vagvadini-raja-syamalas-upanga-devata | Vāgvādinī - Rājā Śyāmalā's Upāṅga Devata | by admin | 2022-01-21
+- [ ] | https://forum.amritananda.org/d/405-raja-syamala-deity-of-sound-prime-minister-of-lalita | Rājā Śyāmalā - Deity of Sound, Prime Minister of Lalitā | by admin | 2022-01-21
+- [ ] | https://forum.amritananda.org/d/406-kashmir-shaivism-and-sri-vidya | Kashmir Shaïvism and Śrī Vidyā | by rojeanty | 2022-01-21
+- [ ] | https://forum.amritananda.org/d/407-paduka-pancaka-fivefold-gurus-sandals | Pādukā Pañcaka - Fivefold Guru's Sandals | by admin | 2022-01-23
+- [ ] | https://forum.amritananda.org/d/408-is-diksha-need-to-chant-lalita-trishati-and-panchadasi-mantra | Is diksha need to chant Lalita Trishati and Panchadasi mantra? | by Chaitrali_21 | 2022-01-28
+- [ ] | https://forum.amritananda.org/d/409-navavarana-puja-ginger-and-arghyas | Navāvaraṇa pūjā - Ginger and Arghyas | by VenkateshRaman | 2022-01-29
+- [ ] | https://forum.amritananda.org/d/412-syama-navaratri-qa | Śyāmā Navaratri Q&A | by admin | 2022-01-29
+- [ ] | https://forum.amritananda.org/d/413-remembering-the-words-of-the-preceptor | Remembering The Words Of The preceptor | by 224960 | 2022-02-01
+- [ ] | https://forum.amritananda.org/d/416-the-principal-of-manala-in-tantric-tradition | The Principal of Maṇḍala in Tantric Tradition | by admin | 2022-02-02
+- [x] skipped | https://forum.amritananda.org/d/417-troubleshooting-i-cant-download-a-pdf -> skipped (admin/help thread) | Troubleshooting: "I can't download a PDF" | by admin
+- [ ] | https://forum.amritananda.org/d/418-the-meaning-of-tantra-by-yogamba-sahita-atmanandantha | The Meaning of Tantra (by Yogamba Sahita Atmanandantha) | by admin | 2022-02-05
+- [ ] | https://forum.amritananda.org/d/419-nature-of-bliss-by-yogamba-sahita-atmanandantha | Nature of Bliss (by Yogamba Sahita Atmanandantha) | by admin | 2022-02-05
+- [ ] | https://forum.amritananda.org/d/420-suddhavidya-by-yogamba-sahita-atmanandantha | Śuddhavidyā (by Yogamba Sahita Atmanandantha) | by admin | 2022-02-05
+- [ ] | https://forum.amritananda.org/d/421-secret-code-in-tantra-by-yogamba-sahita-atmanandantha | Secret Code in Tantra (by Yogamba Sahita Atmanandantha) | by admin | 2022-02-05
+- [ ] | https://forum.amritananda.org/d/422-thirty-six-tattva-parahoma-by-yogamba-sahita-atmanandantha | Thirty Six Tattva Parāhoma (by Yogamba Sahita Atmanandantha) | by admin | 2022-02-05
+- [ ] | https://forum.amritananda.org/d/423-reflections-on-the-sri-vidya-upasaka-dharmas-by-yogamba-sahita-atmanandantha | Reflections on the Śrī Vidyā Upāsaka Dharmas (by Yogamba Sahita Atmanandantha) | by admin | 2022-02-05
+- [ ] | https://forum.amritananda.org/d/424-guru-meditative-verse-by-yogamba-sahita-atmanandantha | Guru Meditative Verse (by Yogamba Sahita Atmanandantha) | by admin | 2022-02-05
+- [ ] | https://forum.amritananda.org/d/425-guru-paduka-mantra-meanings-by-yogamba-sahita-atmanandantha | Guru Pādukā Mantra Meanings (by Yogamba Sahita Atmanandantha) | by admin | 2022-02-05
+- [ ] | https://forum.amritananda.org/d/426-japa-sadhana-by-yogamba-sahita-atmanandantha | Japa Sadhana (by Yogamba Sahita Atmanandantha) | by admin | 2022-02-05
+- [ ] | https://forum.amritananda.org/d/427-rasmi-mala-mantra-meditations-by-yogamba-sahita-atmanandantha | Raśmi Mālā Mantra Meditations (by Yogamba Sahita Atmanandantha) | by admin | 2022-02-05
+- [ ] | https://forum.amritananda.org/d/428-sarabha-siva-meditation-by-yogamba-sahita-atmanandantha | Śarabha (Śiva) Meditation (by Yogamba Sahita Atmanandantha) | by admin | 2022-02-05
+- [ ] | https://forum.amritananda.org/d/429-the-mind-of-absolute-trust-by-yogamba-sahita-atmanandantha | The Mind of Absolute Trust (by Yogamba Sahita Atmanandantha) | by admin | 2022-02-05
+- [ ] | https://forum.amritananda.org/d/430-sulini-durga-mantra-by-yogamba-sahita-atmanandantha | Śūlinī Durgā Mantra (by Yogamba Sahita Atmanandantha) | by admin | 2022-02-05
+- [ ] | https://forum.amritananda.org/d/431-purascaranam-receiving-darsan-and-fulfilling-a-sankalpa | Puraścaraṇam – Receiving Darśan and Fulfilling a Saṅkalpa | by admin | 2022-02-06
+- [ ] | https://forum.amritananda.org/d/432-role-of-desire-in-tantra-by-guruji | Role of Desire in Tantra (by Guruji) | by admin | 2022-02-07
+- [ ] | https://forum.amritananda.org/d/433-six-esoteric-practices-satkarmas-and-spiritual-progression | Six Esoteric Practices (Ṣaṭkarmas) and Spiritual Progression | by admin | 2022-02-07
+- [ ] | https://forum.amritananda.org/d/434-sri-mahaganapati-mulamantrapadamala-stotram | Śrī Mahāgaṇapati Mūlamantrapadamālā Stotram | by admin | 2022-02-07
+- [ ] | https://forum.amritananda.org/d/435 | శ్యామలా దండకం ప్రవచనములు | by deviupasaka | 2022-02-07
+- [ ] | https://forum.amritananda.org/d/436-sri-syamala-pancasatsvara-varnamalika-stotram | Śrī Śyāmalā Pañcāśatsvara  Varṇamālikā Stotram | by deviupasaka | 2022-02-10
+- [ ] | https://forum.amritananda.org/d/437-kali-the-devourer-of-time-and-siva-himself | Kālī – the Devourer of Time and Śiva Himself | by admin | 2022-02-14
+- [ ] | https://forum.amritananda.org/d/439-guruji-lsn-commentary-74-bhanaputravadhodyuktabalavikramanandita | Guruji – LSN Commentary – 74) Bhaṇḍaputravadhodyuktabālāvikramananditā | by admin | 2022-02-15
+- [ ] | https://forum.amritananda.org/d/440-guruji-lsn-commentary-91-kulasanketapalini | Guruji – LSN Commentary – 91) Kulasaṅketapālinī | by admin | 2022-02-16
+- [ ] | https://forum.amritananda.org/d/441-guruji-lsn-commentary-92-kulangana | Guruji – LSN Commentary – 92) Kulāṅganā | by admin | 2022-02-17
+- [ ] | https://forum.amritananda.org/d/442-guruji-lsn-commentary-94-kaulini | Guruji – LSN Commentary – 94) Kaulinī | by admin | 2022-02-20
+- [ ] | https://forum.amritananda.org/d/443-goddess-turiyamba | Goddess Turiyāmbā | by Prakash | 2022-03-05
+- [ ] | https://forum.amritananda.org/d/444-world-crisis | World Crisis | by Sathya | 2022-03-06
+- [ ] | https://forum.amritananda.org/d/445-how-can-i-get-initiation-in-sri-vidya | How can I get initiation in Sri Vidya? | by snehali | 2022-03-06
+- [ ] | https://forum.amritananda.org/d/446-si-chandas-ityadi | Ṛṣi, Chandas ityādi | by bene_be | 2022-03-15
+- [ ] | https://forum.amritananda.org/d/447-sri-annapurna-mantra-by-yogamba-sahita-atmanandantha | Śrī Annapūrṇā Mantra (by Yogamba Sahita Atmanandantha) | by admin | 2022-03-23
+- [ ] | https://forum.amritananda.org/d/448-sri-asvaruhamba-mantra-by-yogamba-sahita-atmanandantha | Śrī Aśvārūḍhāmbā Mantra (by Yogamba Sahita Atmanandantha) | by admin | 2022-03-23
+- [ ] | https://forum.amritananda.org/d/449-anga-upanga-and-pratyanga-devatas | Aṅga, Upāṅga and Pratyaṅga Devatās | by deviupasaka | 2022-03-25
+- [ ] | https://forum.amritananda.org/d/450-goddesses-of-sri-meru | Goddesses of Sri Meru | by pankajphull | 2022-03-27
+- [ ] | https://forum.amritananda.org/d/452-changing-ones-name | Changing one's name | by sarag | 2022-03-29
+- [ ] | https://forum.amritananda.org/d/451-lalitopakhyana-the-story-of-the-goddess-lalita-day-1-of-lalita-navaratri | Lalitopākhyāna - The Story of the Goddess Lalitā - Day 1 of Lalitā Navarātri | by deviupasaka | 2022-04-02
+- [ ] | https://forum.amritananda.org/d/453-lalitopakhyana-the-story-of-the-goddess-lalita-day-2-of-lalita-navaratri | Lalitopākhyāna - The Story of the Goddess Lalitā - Day 2 of Lalitā Navarātri | by deviupasaka | 2022-04-03
+- [ ] | https://forum.amritananda.org/d/454-lalitopakhyana-the-story-of-the-goddess-lalita-day-3-of-lalita-navaratri | Lalitopākhyāna - The Story of the Goddess Lalitā - Day 3 of Lalitā Navarātri | by deviupasaka | 2022-04-04
+- [ ] | https://forum.amritananda.org/d/455-lalitopakhyana-the-story-of-the-goddess-lalita-day-4-of-lalita-navaratri | Lalitopākhyāna - The Story of the Goddess Lalitā - Day 4 of Lalitā Navarātri | by deviupasaka | 2022-04-05
+- [ ] | https://forum.amritananda.org/d/456-saubhagya-bhaskara-bhasya-the-commentary-of-lalita-sahasranama | Saubhāgya Bhāskara Bhāṣya, the commentary of Lalitā Sahasranāma | by bene_be | 2022-04-05
+- [ ] | https://forum.amritananda.org/d/457-lalitopakhyana-the-story-of-the-goddess-lalita-day-5-of-lalita-navaratri | Lalitopākhyāna - The Story of the Goddess Lalitā - Day 5 of Lalitā Navarātri | by deviupasaka | 2022-04-06
+- [ ] | https://forum.amritananda.org/d/458-lalitopakhyana-the-story-of-the-goddess-lalita-day-6-of-lalita-navaratri | Lalitopākhyāna - The Story of the Goddess Lalitā - Day 6 of Lalitā Navarātri | by deviupasaka | 2022-04-07
+- [ ] | https://forum.amritananda.org/d/459-lalitopakhyana-the-story-of-the-goddess-lalita-day-7-of-lalita-navaratri | Lalitopākhyāna - The Story of the Goddess Lalitā - Day 7 of Lalitā Navarātri | by deviupasaka | 2022-04-08
+- [ ] | https://forum.amritananda.org/d/460-lalitopakhyana-the-story-of-the-goddess-lalita-day-8-of-lalita-navaratri | Lalitopākhyāna - The Story of the Goddess Lalitā - Day 8 of Lalitā Navarātri | by deviupasaka | 2022-04-09
+- [ ] | https://forum.amritananda.org/d/461-lalitopakhyana-the-story-of-the-goddess-lalita-day-9-of-lalita-navaratri | Lalitopākhyāna - The Story of the Goddess Lalitā - Day 9 of Lalitā Navarātri | by deviupasaka | 2022-04-10
+- [ ] | https://forum.amritananda.org/d/462-para-devi-in-vijnanabhairava-tantra | Parā Devī in Vijñānabhairava Tantra | by admin | 2022-04-15
+- [ ] | https://forum.amritananda.org/d/463-how-to-get-initiation-online | How to get initiation online | by jayanta | 2022-04-18
+- [ ] | https://forum.amritananda.org/d/464-how-to-get-initiation-online | How to get initiation online | by jayanta | 2022-04-18
+- [x] skipped | https://forum.amritananda.org/d/465-new-beginners-course-online-batch-06-may-2022-to-17-jun-2022 -> skipped (admin/help thread) | New Beginner's Course Online Batch - 06 May 2022 to 17 Jun 2022 | by Rama
+- [ ] | https://forum.amritananda.org/d/466-grateful-thankful-merci | Grateful ! Thankful ! Merci ! | by Anu | 2022-04-24
+- [ ] | https://forum.amritananda.org/d/467-assessment | Assessment | by Anu | 2022-04-24
+- [ ] | https://forum.amritananda.org/d/469-for-practice-with-french-speakers-on-line-or-in-my-place-in-paris-france | For practice with french speakers on line or in my place in Paris - France | by Birjeet | 2022-04-26
+- [ ] | https://forum.amritananda.org/d/471-jala-dravya-for-tarpana | Jala Dravya for Tarpaṇa | by bene_be | 2022-04-28
+- [ ] | https://forum.amritananda.org/d/472-download-from-sound-cloud | Download from sound cloud. | by Anu | 2022-04-30
+- [ ] | https://forum.amritananda.org/d/474-how-to-start-a-private-discussion | How to start a private discussion? | by Prashant | 2022-05-17
+- [ ] | https://forum.amritananda.org/d/476-srividya-course | Srividya Course | by bindu | 2022-05-23
+- [ ] | https://forum.amritananda.org/d/477-position-of-laksmi-and-sarasvati-next-to-lalita-tripurasundari | Position of Lakṣmī and Sarasvatī next to Lalitā Tripurasundarī | by deviupasaka | 2022-06-06
+- [x] skipped | https://forum.amritananda.org/d/479-new-beginners-course-online-batch-06-july-2022-to-17-aug-2022 -> skipped (admin/help thread) | New Beginner's Course Online Batch - 06 July 2022 to 17 Aug 2022 | by Rama
+- [ ] | https://forum.amritananda.org/d/481-confirmation-of-submitted-assessment | Confirmation of submitted assessment | by Rishi | 2022-06-28
+- [ ] | https://forum.amritananda.org/d/480-varahi-navaratri-2022-mantras-stotras-namavalis-pdfs | Vārāhī Navarātri 2022 - Mantras, Stotras, Namavalis PDFs | by deviupasaka | 2022-06-28
+- [ ] | https://forum.amritananda.org/d/482-varahi-devi-and-annapoorna-devi | Varahi Devi and Annapoorna Devi | by Shashwat | 2022-07-02
+- [ ] | https://forum.amritananda.org/d/483-balambika-homa-draviam | Bālāmbikā Homa Draviam | by Yena | 2022-07-03
+- [ ] | https://forum.amritananda.org/d/484-is-the-amrita-janani-site-still-active | Is the Amrita-Janani site still active? | by sp2022 | 2022-07-04
+- [ ] | https://forum.amritananda.org/d/485-varahi-navaratri | Varahi Navaratri | by Radhachandan | 2022-07-09
+- [ ] | https://forum.amritananda.org/d/486-the-role-of-the-guru-by-guruji | The Role of the Guru by Guruji | by deviupasaka | 2022-07-12
+- [ ] | https://forum.amritananda.org/d/487-sampoorna-devi-bhagavatham-2-vols | Sampoorna Devi Bhagavatham (2 Vols.) | by deviupasaka | 2022-07-13
+- [ ] | https://forum.amritananda.org/d/488-telugu-version-of-the-beginner-course-documents | Telugu version of the beginner course documents | by gvnr234 | 2022-07-16
+- [ ] | https://forum.amritananda.org/d/489-sri-chakra-yantram | Sri Chakra Yantram | by Ramadevi | 2022-07-18
+- [ ] | https://forum.amritananda.org/d/490-queries-related-to-purchasing-a-meru | Queries related to purchasing a Meru | by deviupasaka | 2022-07-20
+- [ ] | https://forum.amritananda.org/d/491-amrita-jayanti-2022 | Amrita Jayanti 2022 | by deviupasaka | 2022-07-20
+- [ ] | https://forum.amritananda.org/d/492-learning-sri-vidya | Learning Sri Vidya | by Eswar | 2022-07-23
+- [ ] | https://forum.amritananda.org/d/493-sri-vidya-courses-faqs-for-beginners | Śrī Vidyā Courses - FAQs for Beginners | by deviupasaka | 2022-07-24
+- [ ] | https://forum.amritananda.org/d/495 | శ్రీ విద్యా - షోడశీ మంత్రము | by Sowmyasai | 2022-08-22
+- [ ] | https://forum.amritananda.org/d/496-mahaganapati-navaratri-2022-mantras-stotras-namavalis-pdf | Mahāgaṇapati Navarātri 2022 - Mantras, Stotras, Namavalis PDF | by deviupasaka | 2022-08-30
+- [x] skipped | https://forum.amritananda.org/d/498-question-about-beginners-online-course -> skipped (admin/help thread) | Question about Beginner's Online Course | by Lavkush
+- [ ] | https://forum.amritananda.org/d/499-cani-navarna-navaksari-mantra-viniyoga-rsayadi-dhyanam | Caṇḍī Navārna / Navākṣarī Mantra - Viniyogaḥ / Rṣayadi & Dhyānam | by BM210 | 2022-09-05
+- [ ] | https://forum.amritananda.org/d/500-help-with-the-drawing-of-sri-yantra | Help with the drawing of Sri Yantra | by pothigairrv | 2022-09-17
+- [ ] | https://forum.amritananda.org/d/501-dasara-brahmotsava-2022-mantras-stotras-namavalis-pdf | Dasarā Brahmotsavaṃ 2022 - Mantras, Stotras, Namavalis PDF | by deviupasaka | 2022-09-25
+- [ ] | https://forum.amritananda.org/d/503-ucchista-ganapati | Ucchista Ganapati | by Shashwat | 2022-09-29
+- [ ] | https://forum.amritananda.org/d/504-online-classes-are-taken-here | Online classes are taken here ? | by Gireesh | 2022-10-14
+- [x] skipped | https://forum.amritananda.org/d/505-new-beginners-course-online-batch-29-oct-2022-to-11-dec-2022 -> skipped (admin/help thread) | New Beginner's Course Online Batch - 29 Oct 2022 to 11 Dec 2022 | by deviupasaka
+- [ ] | https://forum.amritananda.org/d/506-re-resendential-srividya-course | Re: resendential srividya course | by Pavankumar1708 | 2022-10-18
+- [ ] | https://forum.amritananda.org/d/507-bombay-satsang | Bombay Satsang | by Akash_Chaturvedi | 2022-10-29
+- [ ] | https://forum.amritananda.org/d/509-antaryaga-vidhi-kramam | Antaryāgaḥ vidhi / kramam | by kbrc | 2022-11-08
+- [ ] | https://forum.amritananda.org/d/510-syama-navaratri-2023-mantras-stotras-namavalis-pdf | Śyāmā Navarātri 2023 - Mantras, Stotras, Namavalis PDF | by deviupasaka | 2023-01-20
+- [ ] | https://forum.amritananda.org/d/511-lalita-suprabhatam | Lalita Suprabhatam | by argmanda | 2023-02-01
+- [ ] | https://forum.amritananda.org/d/512-initiation-and-courses | Initiation and courses | by desikan | 2023-02-05
+- [ ] | https://forum.amritananda.org/d/513-meaning-of-dieties-in-sri-chakra-puja | Meaning of Dieties in Sri chakra puja | by JyothiViswanadham | 2023-02-18
+- [ ] | https://forum.amritananda.org/d/514-courses-online | Courses Online | by AparnaR | 2023-03-04
+- [ ] | https://forum.amritananda.org/d/515-resuming-an-interrupted-journey | Resuming an interrupted journey | by sheilakrish | 2023-03-16
+- [ ] | https://forum.amritananda.org/d/516-nivaran-shanti-pujas | Nivaran / Shanti Pujas | by Lavkush | 2023-03-18
+- [ ] | https://forum.amritananda.org/d/517-residential-courses-2023 | Residential Courses 2023 | by Lavkush | 2023-03-19
+- [x] skipped | https://forum.amritananda.org/d/518-sri-vidya-beginners-course-online-april-22-2023-jun-3-2023 -> skipped (admin/help thread) | Sri Vidya Beginner's Course Online April 22 2023- Jun 3, 2023 | by Rama
+- [ ] | https://forum.amritananda.org/d/519-residential-sri-vidya-course-for-beginners | Residential Sri Vidya Course for Beginners | by Rama | 2023-03-22
+- [ ] | https://forum.amritananda.org/d/521-sri-vidya-deities-and-navagrahas | Sri Vidya Deities and Navagrahas | by Lavkush | 2023-04-04
+- [ ] | https://forum.amritananda.org/d/522-ardhanarisvara-as-a-form-of-a-guru-and-the-existence-itself | Ardhanārīśvara as a form of a Guru and the existence itself | by admin | 2023-04-08
+- [ ] | https://forum.amritananda.org/d/523-purushartha-most-powerful-ritual-for-financial-issues | Purushartha - Most Powerful Ritual for Financial Issues? | by Lavkush | 2023-04-12
+- [ ] | https://forum.amritananda.org/d/525-guruji-lsn-commentary-95-kulayogini | Guruji – LSN Commentary – 95) Kulayoginī | by admin | 2023-04-16
+- [ ] | https://forum.amritananda.org/d/526-guruji-lsn-commentary-96-akula | Guruji – LSN Commentary – 96) Akulā | by admin | 2023-04-21
+- [ ] | https://forum.amritananda.org/d/527-guruji-lsn-commentary-97-samayantastha | Guruji – LSN Commentary – 97) Samayāntasthā | by admin | 2023-04-22
+- [ ] | https://forum.amritananda.org/d/528-guruji-lsn-commentary-98-samayacaratatpara | Guruji – LSN Commentary – 98) Samayācāratatparā | by deviupasaka | 2023-04-23
+- [ ] | https://forum.amritananda.org/d/529-guruji-lsn-commentary-99-muladharaikanilaya | Guruji – LSN Commentary – 99) Mūlādhāraikanilayā | by deviupasaka | 2023-04-24
+- [ ] | https://forum.amritananda.org/d/530-guruji-lsn-commentary-101-102-manipurantarudita-visnugranthivibhedini | Guruji – LSN Commentary – 101, 102) Maṇipūrāntaruditā & Viṣṇugranthivibhedinī | by deviupasaka | 2023-04-25
+- [ ] | https://forum.amritananda.org/d/531-samayachara-srividya | Samayachara SriVidya | by DRDEEP | 2023-04-25
+- [ ] | https://forum.amritananda.org/d/532-samayacara-daksinacara-and-kaulacara-according-to-guruji | Samayācāra, Dakṣiṇācāra and Kaulācāra according to Guruji | by admin | 2023-04-25
+- [ ] | https://forum.amritananda.org/d/533-guruji-lsn-commentary-103-104-ajnacakrantaralastha-rudragranthivibhedini | Guruji – LSN Commentary – 103, 104) Ājñācakrāntarālasthā & Rudragranthivibhedinī | by deviupasaka | 2023-04-26
+- [ ] | https://forum.amritananda.org/d/534-guruji-lsn-commentary-105-sahasrarambujaruha | Guruji – LSN Commentary – 105) Sahasrārāmbujārūḍhā | by deviupasaka | 2023-04-27
+- [ ] | https://forum.amritananda.org/d/535-guruji-lsn-commentary-106-sudhasarabhivarsini | Guruji – LSN Commentary – 106) Sudhāsārābhivarṣiṇī | by deviupasaka | 2023-04-28
+- [ ] | https://forum.amritananda.org/d/536-guruji-lsn-commentary-107-tatillatasamaruci | Guruji – LSN Commentary – 107) Taṭillatāsamaruciḥ | by deviupasaka | 2023-04-29
+- [ ] | https://forum.amritananda.org/d/537-guruji-lsn-commentary-108-satcakroparisasthita | Guruji – LSN Commentary – 108) Ṣaṭcakroparisaṁsthitā | by deviupasaka | 2023-04-30
+- [ ] | https://forum.amritananda.org/d/538-guruji-lsn-commentary-109-mahasakti | Guruji – LSN Commentary – 109) Mahāśakti | by deviupasaka | 2023-05-01
+- [ ] | https://forum.amritananda.org/d/539-guruji-lsn-commentary-110-kunalini | Guruji – LSN Commentary – 110) Kuṇḍalinī | by deviupasaka | 2023-05-02
+- [ ] | https://forum.amritananda.org/d/540-visiting-devipuram | Visiting Devipuram | by sheilakrish | 2023-05-02
+- [ ] | https://forum.amritananda.org/d/541-guruji-lsn-commentary-111-bisatantutaniyasi | Guruji – LSN Commentary – 111) Bisatantutanīyasī | by deviupasaka | 2023-05-03
+- [ ] | https://forum.amritananda.org/d/542-guruji-lsn-commentary-112-bhavani | Guruji – LSN Commentary – 112) Bhavānī | by deviupasaka | 2023-05-04
+- [ ] | https://forum.amritananda.org/d/543-guruji-lsn-commentary-113-bhavanagamya | Guruji – LSN Commentary – 113) Bhāvanāgamyā | by deviupasaka | 2023-05-05
+- [ ] | https://forum.amritananda.org/d/544-guruji-lsn-commentary-114-bhavaranyakutharika | Guruji – LSN Commentary – 114) Bhavāraṇyakuṭhārikā | by deviupasaka | 2023-05-06
+- [ ] | https://forum.amritananda.org/d/545-on-the-importance-of-guru-parampara | On The Importance of Guru Parampara | by admin | 2023-05-07
+- [ ] | https://forum.amritananda.org/d/546-guruji-lsn-commentary-115-bhadrapriya | Guruji – LSN Commentary – 115) Bhadrapriyā | by deviupasaka | 2023-05-07
+- [ ] | https://forum.amritananda.org/d/547-guruji-lsn-commentary-116-bhadramurti | Guruji – LSN Commentary – 116) Bhadramūrti | by deviupasaka | 2023-05-08
+- [ ] | https://forum.amritananda.org/d/548-guruji-lsn-commentary-117-bhaktasaubhagyadayini | Guruji – LSN Commentary – 117) Bhaktasaubhāgyadāyinī | by deviupasaka | 2023-05-09
+- [ ] | https://forum.amritananda.org/d/549-guruji-lsn-commentary-118-bhaktipriya | Guruji – LSN Commentary – 118) Bhaktipriyā | by deviupasaka | 2023-05-10
+- [ ] | https://forum.amritananda.org/d/550-guruji-lsn-commentary-120-bhaktivasya | Guruji – LSN Commentary – 120) Bhaktivaśyā | by deviupasaka | 2023-05-11
+- [ ] | https://forum.amritananda.org/d/551-guruji-lsn-commentary-121-bhayapaha | Guruji – LSN Commentary – 121) Bhayāpahā | by deviupasaka | 2023-05-12
+- [ ] | https://forum.amritananda.org/d/552-guruji-lsn-commentary-122-sambhavi | Guruji – LSN Commentary – 122) Śāmbhavī | by deviupasaka | 2023-05-13
+- [ ] | https://forum.amritananda.org/d/553-guruji-lsn-commentary-123-saradaradhya | Guruji – LSN Commentary – 123) Śāradārādhyā | by deviupasaka | 2023-05-14
+- [ ] | https://forum.amritananda.org/d/554-guruji-lsn-commentary-124-sarvani | Guruji – LSN Commentary – 124) Śarvāṇī | by deviupasaka | 2023-05-15
+- [ ] | https://forum.amritananda.org/d/555-guruji-lsn-commentary-125-sarmadayini | Guruji – LSN Commentary – 125) Śarmadāyinī | by deviupasaka | 2023-05-16
+- [ ] | https://forum.amritananda.org/d/556-astral-travel | Astral Travel | by Lavkush | 2023-05-16
+- [ ] | https://forum.amritananda.org/d/557-guruji-lsn-commentary-126-sankari | Guruji – LSN Commentary – 126) Śāṅkarī | by deviupasaka | 2023-05-17
+- [ ] | https://forum.amritananda.org/d/558-guruji-lsn-commentary-127-srikari | Guruji – LSN Commentary – 127) Śrīkarī | by deviupasaka | 2023-05-18
+- [ ] | https://forum.amritananda.org/d/559-guruji-lsn-commentary-128-sadhvi | Guruji – LSN Commentary – 128) Sādhvī | by deviupasaka | 2023-05-19
+- [ ] | https://forum.amritananda.org/d/560-guruji-lsn-commentary-129-saradcandranibhanana | Guruji – LSN Commentary – 129) Śaradcandranibhānanā | by deviupasaka | 2023-05-20
+- [ ] | https://forum.amritananda.org/d/561-guruji-lsn-commentary-130-satodari | Guruji – LSN Commentary – 130) Śātodarī | by deviupasaka | 2023-05-21
+- [ ] | https://forum.amritananda.org/d/562-guruji-lsn-commentary-131-santimati | Guruji – LSN Commentary – 131) Śāntimatī | by deviupasaka | 2023-05-22
+- [ ] | https://forum.amritananda.org/d/563-guruji-lsn-commentary-132-niradhara | Guruji – LSN Commentary – 132) Nirādhārā | by deviupasaka | 2023-05-23
+- [ ] | https://forum.amritananda.org/d/564-guruji-lsn-commentary-133-niranjana | Guruji – LSN Commentary – 133) Nirañjanā | by deviupasaka | 2023-05-24
+- [ ] | https://forum.amritananda.org/d/565-guruji-lsn-commentary-134-nirlepa | Guruji – LSN Commentary – 134) Nirlepā | by deviupasaka | 2023-05-25
+- [ ] | https://forum.amritananda.org/d/566-guruji-lsn-commentary-135-nirmala | Guruji – LSN Commentary – 135) Nirmalā | by deviupasaka | 2023-05-26
+- [ ] | https://forum.amritananda.org/d/567-guruji-lsn-commentary-136-nitya | Guruji – LSN Commentary – 136) Nityā | by deviupasaka | 2023-05-27
+- [ ] | https://forum.amritananda.org/d/568-guruji-lsn-commentary-137-nirakara | Guruji – LSN Commentary – 137) Nirākārā | by deviupasaka | 2023-05-28
+- [ ] | https://forum.amritananda.org/d/569-guruji-lsn-commentary-138-nirakula | Guruji – LSN Commentary – 138) Nirākulā | by deviupasaka | 2023-05-29
+- [ ] | https://forum.amritananda.org/d/570-guruji-lsn-commentary-139-nirguna | Guruji – LSN Commentary – 139) Nirguṇā | by deviupasaka | 2023-05-30
+- [ ] | https://forum.amritananda.org/d/571-guruji-lsn-commentary-140-niskala | Guruji – LSN Commentary – 140) Niṣkalā | by deviupasaka | 2023-05-31
+- [ ] | https://forum.amritananda.org/d/572-guruji-lsn-commentary-141-santa | Guruji – LSN Commentary – 141) Śāntā | by deviupasaka | 2023-06-01
+- [ ] | https://forum.amritananda.org/d/573-guruji-lsn-commentary-142-niskama | Guruji – LSN Commentary – 142) Niṣkāmā | by deviupasaka | 2023-06-02
+- [ ] | https://forum.amritananda.org/d/574-guruji-lsn-commentary-143-nirupaplava | Guruji – LSN Commentary – 143) Nirupaplavā | by deviupasaka | 2023-06-03
+- [ ] | https://forum.amritananda.org/d/575-guruji-lsn-commentary-144-nityamukta | Guruji – LSN Commentary – 144) Nityamuktā | by deviupasaka | 2023-06-04
+- [ ] | https://forum.amritananda.org/d/576-guruji-lsn-commentary-145-nirvikara | Guruji – LSN Commentary – 145) Nirvikārā | by deviupasaka | 2023-06-05
+- [ ] | https://forum.amritananda.org/d/577-guruji-lsn-commentary-146-nisprapanca | Guruji – LSN Commentary – 146) Niṣprapañcā | by deviupasaka | 2023-06-06
+- [ ] | https://forum.amritananda.org/d/578-guruji-lsn-commentary-147-nirasraya | Guruji – LSN Commentary – 147) Nirāśrayā | by deviupasaka | 2023-06-07
+- [ ] | https://forum.amritananda.org/d/579-guruji-lsn-commentary-148-nityasuddha | Guruji – LSN Commentary – 148) Nityaśuddhā | by deviupasaka | 2023-06-08
+- [ ] | https://forum.amritananda.org/d/580-guruji-lsn-commentary-149-nityabuddha | Guruji – LSN Commentary – 149) Nityabuddhā | by deviupasaka | 2023-06-09
+- [ ] | https://forum.amritananda.org/d/581-guruji-lsn-commentary-150-niravadya | Guruji – LSN Commentary – 150) Niravadyā | by deviupasaka | 2023-06-10
+- [ ] | https://forum.amritananda.org/d/582-references-from-lalitopakhyana-in-lalita-sahasranama | References from Lalitopākhyāna in Lalitā Sahasranāma | by admin | 2023-06-11
+- [ ] | https://forum.amritananda.org/d/583-guruji-lsn-commentary-151-nirantara | Guruji – LSN Commentary – 151) Nirantarā | by deviupasaka | 2023-06-11
+- [ ] | https://forum.amritananda.org/d/584-guruji-lsn-commentary-152-niskarana | Guruji – LSN Commentary – 152) Niṣkāraṇā | by deviupasaka | 2023-06-12
+- [ ] | https://forum.amritananda.org/d/585-guruji-lsn-commentary-153-niskalanka | Guruji – LSN Commentary – 153) Niṣkalaṅkā | by deviupasaka | 2023-06-13
+- [ ] | https://forum.amritananda.org/d/586-guruji-lsn-commentary-154-nirupadhi | Guruji – LSN Commentary – 154) Nirupādhi | by deviupasaka | 2023-06-14
+- [ ] | https://forum.amritananda.org/d/587-guruji-lsn-commentary-155-nirisvara | Guruji – LSN Commentary – 155) Nirīśvarā | by deviupasaka | 2023-06-15
+- [ ] | https://forum.amritananda.org/d/588-guruji-lsn-commentary-156-niraga | Guruji – LSN Commentary – 156) Nīrāgā | by deviupasaka | 2023-06-16
+- [ ] | https://forum.amritananda.org/d/589-guruji-lsn-commentary-157-ragamathani | Guruji – LSN Commentary – 157) Rāgamathanī | by deviupasaka | 2023-06-17
+- [ ] | https://forum.amritananda.org/d/590-guruji-lsn-commentary-158-nirmada | Guruji – LSN Commentary – 158) Nirmadā | by deviupasaka | 2023-06-18
+- [ ] | https://forum.amritananda.org/d/591-varahi-navaratri-2023-mantras-stotras-namavalis-pdfs | Vārāhī Navarātri 2023 - Mantras, Stotras, Namavalis PDFs | by deviupasaka | 2023-06-18
+- [ ] | https://forum.amritananda.org/d/592-guruji-lsn-commentary-159-madanasini | Guruji – LSN Commentary – 159) Madanāśinī | by deviupasaka | 2023-06-19
+- [ ] | https://forum.amritananda.org/d/593-guruji-lsn-commentary-160-niscinta | Guruji – LSN Commentary – 160) Niścintā | by deviupasaka | 2023-06-20
+- [ ] | https://forum.amritananda.org/d/594-guruji-lsn-commentary-161-nirahankara | Guruji – LSN Commentary – 161) Nirahaṅkārā | by deviupasaka | 2023-06-21
+- [ ] | https://forum.amritananda.org/d/595-guruji-lsn-commentary-162-nirmoha | Guruji – LSN Commentary – 162) Nirmohā | by deviupasaka | 2023-06-22
+- [ ] | https://forum.amritananda.org/d/596-svatantra-tantra-any-informations-about-this-text | Svatantra Tantra - any informations about this text? | by MauriceO | 2023-06-22
+- [ ] | https://forum.amritananda.org/d/597-guruji-lsn-commentary-163-mohanasini | Guruji – LSN Commentary – 163) Mohanāśinī | by deviupasaka | 2023-06-23
+- [ ] | https://forum.amritananda.org/d/598-guruji-lsn-commentary-164-nirmama | Guruji – LSN Commentary – 164) Nirmamā | by deviupasaka | 2023-06-24
+- [ ] | https://forum.amritananda.org/d/599-guruji-lsn-commentary-165-mamatahantri | Guruji – LSN Commentary – 165) Mamatāhantrī | by deviupasaka | 2023-06-25
+- [ ] | https://forum.amritananda.org/d/600-guruji-lsn-commentary-166-nispapa | Guruji – LSN Commentary – 166) Niṣpāpā | by deviupasaka | 2023-06-26
+- [ ] | https://forum.amritananda.org/d/601-guruji-lsn-commentary-167-papanasini | Guruji – LSN Commentary – 167) Pāpanāśinī | by deviupasaka | 2023-06-27
+- [ ] | https://forum.amritananda.org/d/602-guruji-lsn-commentary-168-niskrodha | Guruji – LSN Commentary – 168) Niṣkrodhā | by deviupasaka | 2023-06-28
+- [ ] | https://forum.amritananda.org/d/603-guruji-lsn-commentary-169-krodhasamani | Guruji – LSN Commentary – 169) Krodhaśamanī | by deviupasaka | 2023-06-29
+- [ ] | https://forum.amritananda.org/d/604-guruji-lsn-commentary-170-nirlobha | Guruji – LSN Commentary – 170) Nirlobhā | by deviupasaka | 2023-06-30
+- [ ] | https://forum.amritananda.org/d/605-guruji-lsn-commentary-171-lobhanasini | Guruji – LSN Commentary – 171) Lobhanāśinī | by deviupasaka | 2023-07-01
+- [ ] | https://forum.amritananda.org/d/606-guruji-lsn-commentary-172-nisasaya | Guruji – LSN Commentary – 172) Niḥsaṃśayā | by deviupasaka | 2023-07-02
+- [ ] | https://forum.amritananda.org/d/607-108-names-of-sri-svami-svaprakasananda-tirtha-avadhuta-ver-1 | 108 names of Śrī Svāmi Svaprakāśānanda Tīrtha Avadhūta (Ver. 1) | by admin | 2023-07-02
+- [ ] | https://forum.amritananda.org/d/608-108-names-of-sri-svami-svaprakasananda-tirtha-avadhuta-ver-2 | 108 names of Śrī Svāmi Svaprakāśānanda Tīrtha Avadhūta (Ver. 2) | by admin | 2023-07-02
+- [ ] | https://forum.amritananda.org/d/609-books-dedicated-to-sri-svami-svaprakasananda-tirtha-avadhuta-guru-garu | Books dedicated to Śrī Svāmi Svaprakāśānanda Tīrtha Avadhūta (Guru Garu) | by admin | 2023-07-02
+- [ ] | https://forum.amritananda.org/d/610-guruji-lsn-commentary-173-sasayaghni | Guruji – LSN Commentary – 173) Saṃśayaghnī | by deviupasaka | 2023-07-03
+- [ ] | https://forum.amritananda.org/d/611-guruji-lsn-commentary-174-nirbhava | Guruji – LSN Commentary – 174) Nirbhavā | by deviupasaka | 2023-07-04
+- [ ] | https://forum.amritananda.org/d/612-guruji-lsn-commentary-175-bhavanasini | Guruji – LSN Commentary – 175) Bhavanāśinī | by deviupasaka | 2023-07-05
+- [ ] | https://forum.amritananda.org/d/613-guruji-lsn-commentary-176-nirvikalpa | Guruji – LSN Commentary – 176) Nirvikalpā | by deviupasaka | 2023-07-06
+- [ ] | https://forum.amritananda.org/d/614-who-exactly-is-chamunda | Who exactly is Chamunda? | by MauriceO | 2023-07-06
+- [ ] | https://forum.amritananda.org/d/615-guruji-lsn-commentary-177-nirabadha | Guruji – LSN Commentary – 177) Nirābādhā | by deviupasaka | 2023-07-07
+- [ ] | https://forum.amritananda.org/d/616-guruji-lsn-commentary-179-bhedanasini | Guruji – LSN Commentary – 179) Bhedanāśinī | by deviupasaka | 2023-07-08
+- [ ] | https://forum.amritananda.org/d/617-guruji-lsn-commentary-180-nirnasa | Guruji – LSN Commentary – 180) Nirnāśā | by deviupasaka | 2023-07-09
+- [ ] | https://forum.amritananda.org/d/618-guruji-lsn-commentary-181-mtyumathani | Guruji – LSN Commentary – 181) Mṛtyumathanī | by deviupasaka | 2023-07-10
+- [ ] | https://forum.amritananda.org/d/619-yoni-mudra-and-dhenu-mudra | Yoni Mudra and Dhenu Mudra | by JyothiViswanadham | 2023-07-11
+- [ ] | https://forum.amritananda.org/d/620-guruji-lsn-commentary-182-niskriya | Guruji – LSN Commentary – 182) Niṣkriyā | by deviupasaka | 2023-07-11
+- [ ] | https://forum.amritananda.org/d/621-paratpara-guru-sri-rajarajesvarananda-tirtha | Parātpara Guru: Śrī Rājarājeśvarānanda Tīrtha | by admin | 2023-07-12
+- [ ] | https://forum.amritananda.org/d/622-guruji-lsn-commentary-183-nisparigraha | Guruji – LSN Commentary – 183) Niṣparigrahā | by deviupasaka | 2023-07-12
+- [ ] | https://forum.amritananda.org/d/623-guruji-lsn-commentary-184-nistula | Guruji – LSN Commentary – 184) Nistulā | by deviupasaka | 2023-07-13
+- [ ] | https://forum.amritananda.org/d/624-guruji-lsn-commentary-185-nilacikura | Guruji – LSN Commentary – 185) Nīlacikurā | by deviupasaka | 2023-07-14
+- [ ] | https://forum.amritananda.org/d/625-guruji-lsn-commentary-186-nirapaya | Guruji – LSN Commentary – 186) Nirapāyā | by deviupasaka | 2023-07-15
+- [ ] | https://forum.amritananda.org/d/626-guruji-lsn-commentary-188-durlabha | Guruji – LSN Commentary – 188) Durlabhā | by deviupasaka | 2023-07-17
+- [ ] | https://forum.amritananda.org/d/627-guruji-lsn-commentary-189-durgama | Guruji – LSN Commentary – 189) Durgamā | by deviupasaka | 2023-07-17
+- [ ] | https://forum.amritananda.org/d/628-the-9-causative-forces-in-saundaryalahari | The 9 causative forces in Saundaryalahari | by JyothiViswanadham | 2023-07-17
+- [ ] | https://forum.amritananda.org/d/629-correspondance-of-ashta-pasha-to-ashta-matrikas | Correspondance of Ashta Pasha to Ashta Matrika's | by JyothiViswanadham | 2023-07-18
+- [ ] | https://forum.amritananda.org/d/630-guruji-lsn-commentary-190-durga | Guruji – LSN Commentary – 190) Durgā | by deviupasaka | 2023-07-18
+- [ ] | https://forum.amritananda.org/d/631-64-shakti-tantras | 64 Shakti Tantras | by JyothiViswanadham | 2023-07-18
+- [ ] | https://forum.amritananda.org/d/632-guruji-lsn-commentary-191-dukhahantri | Guruji – LSN Commentary – 191) Duḥkhahantrī | by deviupasaka | 2023-07-19
+- [ ] | https://forum.amritananda.org/d/633-guruji-lsn-commentary-192-sukhaprada | Guruji – LSN Commentary – 192) Sukhapradā | by deviupasaka | 2023-07-20
+- [ ] | https://forum.amritananda.org/d/634-guruji-lsn-commentary-193-dustadura | Guruji – LSN Commentary – 193) Duṣṭadūrā | by deviupasaka | 2023-07-21
+- [ ] | https://forum.amritananda.org/d/635-para-japa-vidhi-and-para-mantra-vidhi-translations-by-alexis-sanderson | Parā Japa Vidhi and Parā Mantra Vidhi translations by Alexis Sanderson | by admin | 2023-07-22
+- [ ] | https://forum.amritananda.org/d/636-guruji-lsn-commentary-194-duracharasamani | Guruji – LSN Commentary – 194) Durāchāraśamanī | by deviupasaka | 2023-07-23
+- [ ] | https://forum.amritananda.org/d/637-guruji-lsn-commentary-195-dosavarjita | Guruji – LSN Commentary – 195) Doṣavarjitā | by deviupasaka | 2023-07-23
+- [ ] | https://forum.amritananda.org/d/638-guruji-lsn-commentary-196-sarvajna | Guruji – LSN Commentary – 196) Sarvajñā | by deviupasaka | 2023-07-24
+- [ ] | https://forum.amritananda.org/d/639-guruji-lsn-commentary-197-sandrakaruna | Guruji – LSN Commentary – 197) Sāndrakaruṇā | by deviupasaka | 2023-07-25
+- [ ] | https://forum.amritananda.org/d/640-guruji-lsn-commentary-198-samanadhikavarjita | Guruji – LSN Commentary – 198) Samānādhikavarjitā | by deviupasaka | 2023-07-28
+- [ ] | https://forum.amritananda.org/d/641-guruji-lsn-commentary-199-sarvasaktimayi | Guruji – LSN Commentary – 199) Sarvaśaktimayī | by deviupasaka | 2023-07-28
+- [ ] | https://forum.amritananda.org/d/642-guruji-lsn-commentary-200-sarvamangala | Guruji – LSN Commentary – 200) Sarvamaṅgalā | by deviupasaka | 2023-07-28
+- [ ] | https://forum.amritananda.org/d/643-guruji-lsn-commentary-201-sadgatiprada | Guruji – LSN Commentary – 201) Sadgatipradā | by deviupasaka | 2023-07-30
+- [ ] | https://forum.amritananda.org/d/644-guruji-lsn-commentary-202-sarvesvari | Guruji – LSN Commentary – 202) Sarveśvarī | by deviupasaka | 2023-07-30
+- [ ] | https://forum.amritananda.org/d/645-guruji-lsn-commentary-203-sarvamayi | Guruji – LSN Commentary – 203) Sarvamayī | by deviupasaka | 2023-07-31
+- [ ] | https://forum.amritananda.org/d/646-guruji-lsn-commentary-204-sarvamantrasvarupini | Guruji – LSN Commentary – 204) Sarvamantrasvarūpiṇī | by deviupasaka | 2023-08-01
+- [ ] | https://forum.amritananda.org/d/647-lalitha-sahsranamam-nama-25 | Lalitha Sahsranamam Nama #25 | by JyothiViswanadham | 2023-08-02
+- [ ] | https://forum.amritananda.org/d/648-guruji-lsn-commentary-205-sarvayantratmika | Guruji – LSN Commentary – 205) Sarvayantrātmikā | by deviupasaka | 2023-08-03
+- [ ] | https://forum.amritananda.org/d/649-guruji-lsn-commentary-206-sarvatantrarupa | Guruji – LSN Commentary – 206) Sarvatantrarūpā | by deviupasaka | 2023-08-03
+- [ ] | https://forum.amritananda.org/d/650-guruji-lsn-commentary-207-manonmani | Guruji – LSN Commentary – 207) Manonmanī | by deviupasaka | 2023-08-03
+- [ ] | https://forum.amritananda.org/d/651-sri-caitanyananda-natha-sarasvati-haran-aiya-trisati | Śrī Caitanyānanda Nātha Sarasvatī (Haran Aiya) Triśatī | by Sundhara | 2023-08-05
+- [ ] | https://forum.amritananda.org/d/652-mapping-of-siddhis-to-emotions | Mapping of Siddhi's to Emotions | by JyothiViswanadham | 2023-08-23
+- [ ] | https://forum.amritananda.org/d/653-soundarya-lahari-visual-representation-knowing-deep-meaning | Soundarya Lahari Visual representation & knowing deep meaning | by JyothiViswanadham | 2023-09-24
+- [ ] | https://forum.amritananda.org/d/655-gurupaduka-mantra-meaning-in-telugu-script | GuruPaduka Mantra Meaning in Telugu Script | by Radhachandan | 2023-10-19
+- [ ] | https://forum.amritananda.org/d/656-assessment | Assessment | by Paulacveiga | 2023-10-22
+- [x] skipped | https://forum.amritananda.org/d/657-new-batch-sri-vidya-beginners-online-course-nov-4-dec-182023 -> skipped (admin/help thread) | New batch Sri Vidya Beginner's Online Course Nov 4-Dec 18,2023 | by Rama
+- [ ] | https://forum.amritananda.org/d/658-kundalini-meditation-and-yoni-puja | KUNDALINI MEDITATION AND YONI PUJA | by Shruti | 2023-10-26
+- [ ] | https://forum.amritananda.org/d/660-pranaprathista-in-sanskrit | pranaprathista in sanskrit | by vijayach4 | 2023-11-07
+- [ ] | https://forum.amritananda.org/d/662-khadgadi-pancadasa-mala | Khadgadi pancadasa mala | by Swaraa | 2023-12-12
+- [ ] | https://forum.amritananda.org/d/663-hyderabad-devotees | hyderabad devotees? | by susmithamutnuri | 2023-12-13
+- [ ] | https://forum.amritananda.org/d/664-itara-linga | Itara Linga | by cliffskater | 2023-12-21
+- [ ] | https://forum.amritananda.org/d/666-anybody-from-jaipur-rajasthan | Anybody from Jaipur, Rajasthan? | by Shambhava | 2024-01-13
+- [ ] | https://forum.amritananda.org/d/667-audio-guruji-on-the-internal-mantra-japa-toronto-1985 | Audio: Guruji on the Internal Mantra Japa (Toronto 1985) | by admin | 2024-01-14
+- [ ] | https://forum.amritananda.org/d/668-syama-navaratri-jan-19-27-2026-mantras-stotras-namavalis-pdf | Śyāmā Navarātri Jan 19 -27, 2026 - Mantras, Stotras, Namavalis PDF | by deviupasaka | 2024-02-02
+- [x] skipped | https://forum.amritananda.org/d/669-sri-vidya-beginners-course-online-batch-commences-feb-14th-2024-next-steps -> skipped (admin/help thread) | Sri Vidya Beginner's Course Online - Batch commences Feb 14th 2024 - Next steps | by Rama
+- [ ] | https://forum.amritananda.org/d/670-new-translation-of-cidvilasastava-of-amtananda-yogin | New Translation of Cidvilāsastava of Amṛtānanda Yogin | by admin | 2024-02-06
+- [ ] | https://forum.amritananda.org/d/671-lalita-navaratri-march-19-27-2026-mantras-stotras-namavalis-pdf | Lalitā Navarātri March 19 - 27, 2026 - Mantras, Stotras, Namavalis PDF | by deviupasaka | 2024-04-03
+- [x] skipped | https://forum.amritananda.org/d/672-sri-vidya-beginners-course-online-batch-commences-may-12th-2024 -> skipped (admin/help thread) | Sri Vidya Beginner's Course Online- Batch commences May 12th 2024 | by Rama
+- [ ] | https://forum.amritananda.org/d/674-varahi-navaratri-2024-jul-06-15-2024-mantras-stotras-namavalis-pdfs | Vārāhī Navarātri 2024 (Jul 06-15, 2024) - Mantras, Stotras, Namavalis PDFs | by deviupasaka | 2024-07-02
+- [ ] | https://forum.amritananda.org/d/675-anybody-in-new-orleans-louisiana-usa | Anybody in New Orleans, Louisiana, USA? | by nilasara | 2024-07-03
+- [ ] | https://forum.amritananda.org/d/676-english-translation-of-prana-prathistha-pooja | English translation of Prana Prathistha pooja. | by Vinesh24 | 2024-07-06
+- [ ] | https://forum.amritananda.org/d/677-unable-to-open-link-files | Unable to open Link files | by BhanuRamesh | 2024-07-09
+- [ ] | https://forum.amritananda.org/d/678-new-translation-of-the-saubhagyahdayastotra-of-sivananda | New translation of the Saubhāgyahṛdayastotra of Śivānanda | by Adikeshava | 2024-07-19
+- [ ] | https://forum.amritananda.org/d/679-sarvananda-tarangini-a-story-of-sarvananda-thakur-a-bengali-saint | Sarvānanda Taraṅgiṇī - A Story of Sarvānanda Ṭhakūr (A Bengali Saint) | by admin | 2024-07-21
+- [ ] | https://forum.amritananda.org/d/680-dattatreya-upanisad | Dattātreya Upaniṣad | by deviupasaka | 2024-07-30
+- [ ] | https://forum.amritananda.org/d/681-audio-of-the-starter-regume | Audio of the starter regume | by Jobin | 2024-08-01
+- [ ] | https://forum.amritananda.org/d/682-faqs-on-starter-regime-and-sacred-vak | FAQs on "Starter Regime" and "Sacred Vāk" | by deviupasaka | 2024-08-09
+- [ ] | https://forum.amritananda.org/d/683-sri-suktam-sadhana | Sri suktam sadhana | by Kamalambal | 2024-08-11
+- [x] skipped | https://forum.amritananda.org/d/684-sri-vidya-beginners-course-online-new-batch-21-aug-to-02-oct-2024 -> skipped (admin/help thread) | Sri Vidya Beginner's Course Online - New Batch - 21 Aug to 02 Oct, 2024 | by deviupasaka
+- [ ] | https://forum.amritananda.org/d/685-true-gayatri-mantra | True Gayatri Mantra | by srusa | 2024-08-15
+- [ ] | https://forum.amritananda.org/d/686-parampara-of-sri-amtanandanatha-sarasvati | Parampara of Śrī Amṛtānandanātha Sarasvatī | by admin | 2024-08-16
+- [ ] | https://forum.amritananda.org/d/687-lalitopakhyana-the-war-with-bhanasura-a-study-guide | Lalitopākhyāna: The War With Bhaṇḍāsura, A Study Guide | by admin | 2024-08-21
+- [ ] | https://forum.amritananda.org/d/688-lalitopakhyana-smaraprana-dipika-puja-by-ramesh-kuttichad-atmanandanatha | Lalitopākhyāna: Smaraprāṇa Dīpikā Pūjā by Ramesh Kuttichad (Ātmānandanātha) | by admin | 2024-08-21
+- [ ] | https://forum.amritananda.org/d/689-upcoming-beginners-sri-vidya-residential-course | Upcoming beginners sri vidya residential course | by Shilpa | 2024-08-30
+- [ ] | https://forum.amritananda.org/d/690-mahaganapati-navaratri-sep-14-to-sep-24-2026-mantras-stotras-namavalis-pdf | Mahāgaṇapati Navarātri, Sep 14 to Sep 24, 2026 - Mantras, Stotras, Namavalis PDF | by deviupasaka | 2024-09-04
+- [ ] | https://forum.amritananda.org/d/691-description-of-khadgamala-deities | Description of Khadgamala deities | by ADITHYARAJ | 2024-09-26
+- [ ] | https://forum.amritananda.org/d/692-mahaganapati-nyasa | Mahaganapati Nyasa | by Cork4725 | 2024-09-27
+- [ ] | https://forum.amritananda.org/d/693-sri-vidya-starter-regime-in-telugu | sri vidya Starter_regime in Telugu | by kiransingh | 2024-09-28
+- [ ] | https://forum.amritananda.org/d/694-dasara-brahmotsava-oct-11-to-oct-26-2026-mantras-stotras-namavalis-pdf | Dasarā Brahmotsavaṃ (Oct 11 to Oct 26, 2026) - Mantras, Stotras, Namavalis PDF | by deviupasaka | 2024-09-30
+- [ ] | https://forum.amritananda.org/d/695-starting-40-day-practice-on-navratri | Starting 40 day practice on Navratri | by Sandeep320 | 2024-10-02
+- [ ] | https://forum.amritananda.org/d/696-online-courses | Online Courses? | by Banyantree108 | 2024-10-03
+- [ ] | https://forum.amritananda.org/d/698-lalitopakhyana-sripura-a-study-guide | Lalitopākhyāna: Śrīpura, A Study Guide | by admin | 2024-10-07
+- [ ] | https://forum.amritananda.org/d/699-lalitopakhyana-chapter-summaries | Lalitopākhyāna: Chapter Summaries | by admin | 2024-10-07
+- [ ] | https://forum.amritananda.org/d/700-feelings-towards-the-goddess | Feelings towards the Goddess | by kaulayogi | 2024-10-19
+- [x] skipped | https://forum.amritananda.org/d/702-sri-vidya-beginners-course-online-new-batch-16-nov-to-30th-dec-2024 -> skipped (admin/help thread) | Sri Vidya Beginner's Course Online - New Batch - 16 Nov  to 30th Dec, 2024 | by Rama
+- [x] skipped | https://forum.amritananda.org/d/703-audios-not-working -> skipped (admin/help thread) | Audios not working | by divinenergiess
+- [ ] | https://forum.amritananda.org/d/704-detailed-upasana-of-ganesha-tharpanam | Detailed Upasana of Ganesha Tharpanam | by yowija | 2024-11-24
+- [ ] | https://forum.amritananda.org/d/705-problem-solving-mantra | Problem Solving Mantra | by Gabosco4587 | 2024-12-04
+- [ ] | https://forum.amritananda.org/d/706-pre-requiste-given-to-sadhak | Pre-requiste given to Sadhak | by nivedita | 2024-12-05
+- [ ] | https://forum.amritananda.org/d/707-who-killed-visukra-and-who-killed-visanga-in-the-war-against-bhanasura | Who killed Viśukra and who killed Viṣaṅga in the war against Bhaṇḍāsurā? | by deviupasaka | 2024-12-06
+- [ ] | https://forum.amritananda.org/d/708-sri-dattatreya-jayanti-15-dec-2024 | Śrī Dattātreya Jayanti (15 Dec 2024) | by deviupasaka | 2024-12-10
+- [ ] | https://forum.amritananda.org/d/709-telugu-version-and-devnagrari | Telugu version and devnagrari | by shilpanarla | 2024-12-16
+- [ ] | https://forum.amritananda.org/d/711-are-sri-chakra-merus-still-available | Are  Sri Chakra Merus still available? | by arjunr2003 | 2024-12-24
+- [ ] | https://forum.amritananda.org/d/712-need-guidance-please-help | Need guidance. Please help. | by ViKa | 2024-12-27
+- [ ] | https://forum.amritananda.org/d/713-starter-regime | Starter regime | by Anandrken | 2024-12-29
+- [ ] | https://forum.amritananda.org/d/714-telugu-or-sanskrit-version-of-starter-documents | Telugu Or Sanskrit Version of Starter Documents | by Baala | 2024-12-30
+- [ ] | https://forum.amritananda.org/d/715-prana-pratistha-practice-mantra-in-devanagri-script | Prāṇa Pratiṣṭha Practice mantra in devanagri script | by Learner | 2025-01-03
+- [ ] | https://forum.amritananda.org/d/716-guidance-needed-for-mahaganapati-tarpan-on-yantras | Guidance needed for Mahaganapati Tarpan on Yantras | by Cork4725 | 2025-01-09
+- [ ] | https://forum.amritananda.org/d/717-14-lokas-in-fourth-avarana-in-sri-chakra | 14 Lokas in Fourth Avarana in Sri Chakra | by Paresha | 2025-01-11
+- [ ] | https://forum.amritananda.org/d/718-motivation-while-doing-the-starter-course | Motivation while doing the starter course | by veneetreddy | 2025-01-13
+- [ ] | https://forum.amritananda.org/d/719-sri-chakra-with-beejas-and-deities-embedded | Sri Chakra with Beejas and Deities embedded | by 2498 | 2025-01-17
+- [ ] | https://forum.amritananda.org/d/720-ganapati-meru | Ganapati Meru | by 2498 | 2025-01-17
+- [ ] | https://forum.amritananda.org/d/721-amirthanandanatha-saraswathi-swami-guru | Amirthanandanatha Saraswathi Swami Guru | by Viknesh | 2025-01-20
+- [ ] | https://forum.amritananda.org/d/722-syama-navaratri-jan-30-feb-06-2025-mantras-stotras-namavalis-pdf | Śyāmā Navarātri Jan 30 - Feb 06, 2025 - Mantras, Stotras, Namavalis PDF | by deviupasaka | 2025-01-25
+- [ ] | https://forum.amritananda.org/d/723-64-tantra | 64 Tantra | by Viknesh | 2025-02-01
+- [ ] | https://forum.amritananda.org/d/724-32-forms-of-kali | 32 forms of Kali | by Viknesh | 2025-02-04
+- [ ] | https://forum.amritananda.org/d/725-food-choices-in-the-path-of-sri-vidya | Food choices in the path of Sri Vidya | by patelsrachana | 2025-03-06
+- [ ] | https://forum.amritananda.org/d/726-vatuka-bhairava-mantra-question | Vatuka Bhairava Mantra Question | by Preetham1805 | 2025-03-08
+- [ ] | https://forum.amritananda.org/d/727-goddess-para | Goddess Para | by SuperPollito | 2025-03-14
+- [ ] | https://forum.amritananda.org/d/728-lalita-navaratri-march-30-april-6-2025-mantras-stotras-namavalis-pdf | Lalitā Navarātri March 30 - April 6, 2025 - Mantras, Stotras, Namavalis PDF | by deviupasaka | 2025-03-18
+- [ ] | https://forum.amritananda.org/d/729-hasa-pancaksari-meditation-audio | Haṃsa Pañcākṣarī (Meditation Audio) | by admin | 2025-04-01
+- [ ] | https://forum.amritananda.org/d/730-experiences-stories-of-guruji-share-yours | Experiences & Stories of Guruji: Share Yours! | by ADITHYARAJ | 2025-04-01
+- [ ] | https://forum.amritananda.org/d/731-pronunciation-of-chakra-bija-mantras | Pronunciation of chakra bija mantras | by hsharmadeb | 2025-04-03
+- [ ] | https://forum.amritananda.org/d/732-why-tiraskarini | Why Tiraskarini? | by Viknesh | 2025-04-14
+- [ ] | https://forum.amritananda.org/d/733-gopala-sundari | Gopala Sundari | by HRS | 2025-04-28
+- [ ] | https://forum.amritananda.org/d/734-hladini-or-radha-by-guruji | Hladini or Radha by Guruji | by HRS | 2025-05-13
+- [ ] | https://forum.amritananda.org/d/735-only-nectar | Only Nectar | by Azure | 2025-05-30
+- [x] skipped | https://forum.amritananda.org/d/736-next-steps -> skipped (admin/help thread) | Next steps | by Smita
+- [ ] | https://forum.amritananda.org/d/737-varahi-navaratri-2026-july-15-jul-23-2026-mantras-stotras-namavalis-pdfs | Vārāhī Navarātri 2026 (July 15-Jul 23, 2026) - Mantras, Stotras, Namavalis PDFs | by iamsuslav | 2025-06-12
+- [ ] | https://forum.amritananda.org/d/738-advaita-vedanta-and-sakshi-bhaava-be-a-witness | Advaita vedanta and Sakshi-bhaava (Be a witness) | by HRS | 2025-06-16
+- [ ] | https://forum.amritananda.org/d/739-pratyangira | Pratyangira | by Brahmacharin | 2025-06-16
+- [ ] | https://forum.amritananda.org/d/740-how-to-manifest-and-explanation-of-karma-theory-by-guruji | How to manifest and explanation of karma theory by Guruji | by HRS | 2025-06-17
+- [ ] | https://forum.amritananda.org/d/741-maa-kamakhya-menstruation-and-vamachara | Maa Kamakhya, menstruation and Vamachara | by HRS | 2025-06-23
+- [ ] | https://forum.amritananda.org/d/742-starter-regime | Starter Regime | by mayurjangale1 | 2025-06-28
+- [ ] | https://forum.amritananda.org/d/744-pregnancy-and-child-raising | Pregnancy and child raising | by Inquisitivedevi | 2025-07-03
+- [x] skipped | https://forum.amritananda.org/d/745-next-steps-after-enrollment -> skipped (admin/help thread) | Next steps after enrollment | by ShravaniArondekar
+- [ ] | https://forum.amritananda.org/d/746-question-regarding-gurus-and-what-my-next-best-steps-are | Question regarding guru’s and what my next best steps are. | by cibi101 | 2025-07-08
+- [ ] | https://forum.amritananda.org/d/747-sri-dattavadhuta-vaibhavam-english-translation | Śrī Dattāvadhūta Vaibhavam (English Translation) | by 2498 | 2025-07-15
+- [ ] | https://forum.amritananda.org/d/748-query | Query | by Nandhini | 2025-07-18
+- [ ] | https://forum.amritananda.org/d/749-rashmi-mala-audio | Rashmi mala audio? | by HRS | 2025-07-20
+- [ ] | https://forum.amritananda.org/d/750-yoginis-of-ashta-matrukas | Yoginis of Ashta matrukas | by sivaraml | 2025-08-02
+- [ ] | https://forum.amritananda.org/d/751-regarding-kundalini-meditation | Regarding Kundalini Meditation | by RadhikaU | 2025-08-04
+- [ ] | https://forum.amritananda.org/d/752-what-are-rules-niyamalu-for-starting-srividhya-upasana | What are rules (Niyamalu) for starting Srividhya upasana | by Rakesh | 2025-08-04
+- [ ] | https://forum.amritananda.org/d/754-shasta-practices-from-shrividya | Shasta practices from Shrividya | by Sam-N-516 | 2025-08-11
+- [ ] | https://forum.amritananda.org/d/755-beginner | Beginner | by Moh-77-amed | 2025-08-15
+- [ ] | https://forum.amritananda.org/d/756-time-constraint | Time Constraint | by ShriC | 2025-08-17
+- [ ] | https://forum.amritananda.org/d/757-panchadasi-versus-laghu-shodashi | Panchadasi versus Laghu Shodashi | by HRS | 2025-08-17
+- [ ] | https://forum.amritananda.org/d/759-sasta | Sasta | by Sam-N-516 | 2025-08-28
+- [ ] | https://forum.amritananda.org/d/761-would-like-to-know-when-the-next-online-beginners-course-will-be-started | Would like to know when the next online beginners course will be started | by shaktidevipuram | 2025-09-19
+- [ ] | https://forum.amritananda.org/d/762-would-like-to-know-when-the-next-online-beginners-course-will-be-started | Would like to know when the next online beginners course will be started | by shaktidevipuram | 2025-09-19
+- [ ] | https://forum.amritananda.org/d/763-pradipada | Pradipada | by Saket | 2025-09-26
+- [ ] | https://forum.amritananda.org/d/764-devi-upasana | Devi Upasana | by RadhikaU | 2025-10-31
+- [ ] | https://forum.amritananda.org/d/765-able-to-get-this-book | Able to get this book? | by Viknesh | 2025-12-09
+- [ ] | https://forum.amritananda.org/d/766-how-to-do-nama-japa-or-chant-the-name-of-goddess | How to do Nama-japa or chant the name of goddess | by Shubampr | 2026-01-02
+- [ ] | https://forum.amritananda.org/d/768-anybody-from-germany-austria-czech-or-poland | Anybody from Germany, Austria, Czech or Poland? | by MauriceO | 2026-01-05
+- [ ] | https://forum.amritananda.org/d/769-difference-between-marjanam-and-tharpanam | Difference between Marjanam and Tharpanam | by Viknesh | 2026-01-06
+- [ ] | https://forum.amritananda.org/d/770-bala-mantra | Bala Mantra | by sdhaka123 | 2026-01-22
+- [ ] | https://forum.amritananda.org/d/771-tripura-bhairavi | Tripura Bhairavi | by sdhaka123 | 2026-02-03
+- [ ] | https://forum.amritananda.org/d/772-what-happened-to-this-website-httpsgurujiamritatripodcom | What happened to this website - https://gurujiamrita.tripod.com | by vihu_vhu | 2026-02-12
+- [ ] | https://forum.amritananda.org/d/773-japa-and-sadhana-related-questions | Japa and sadhana related questions | by repentsoul | 2026-03-17
+- [ ] | https://forum.amritananda.org/d/774-shree-vidhya-sadahna | Shree vidhya sadahna | by Shweta | 2026-03-21
+- [ ] | https://forum.amritananda.org/d/775-need-guidance | Need guidance. | by GVK | 2026-03-23
+- [ ] | https://forum.amritananda.org/d/776-samaya-tantra-kaadi-school | Samaya Tantra (Kaadi School) | by Shailesh | 2026-03-30
+- [ ] | https://forum.amritananda.org/d/777-usa-tour-2026 | USA Tour 2026 | by nilasara | 2026-04-26
+- [ ] | https://forum.amritananda.org/d/778-inquiry-regarding-hardcover-edition-of-kinkini-visual-soundarya-lahari | Inquiry regarding Hardcover Edition of Kinkini Visual Soundarya Lahari | by Sri22 | 2026-04-27
+- [ ] | https://forum.amritananda.org/d/779-spiritual-and-psychological-abuse | Spiritual and psychological abuse | by Stefany-Ribeiro | 2026-04-28
+- [ ] | https://forum.amritananda.org/d/780-what-is-the-daily-time-commitment-for-sri-vidya-sadhana | What is the daily time commitment for Sri Vidya Sadhana? | by Nishanta | 2026-05-05
+- [ ] | https://forum.amritananda.org/d/781-statement-from-devipuram-regarding-vikram-vanam | Statement from Devipuram Regarding Vikram Vanam | by admin | 2026-05-05
+- [ ] | https://forum.amritananda.org/d/782-khadgamala-nyasa-and-internal-placement | Khadgamala Nyasa and Internal Placement | by Dhrruviika | 2026-05-14
+- [ ] | https://forum.amritananda.org/d/783-yakshini-experiencessadhana | Yakshini Experiences/Sadhana | by spinalkittie | 2026-05-17
+- [ ] | https://forum.amritananda.org/d/784-gurujis-regret | Guruji's regret | by HRS | 2026-05-29
+- [ ] | https://forum.amritananda.org/d/786-chanting-of-single-anuvakas-from-the-rudram-mahamrtyunjaya-mantra | Chanting of single Anuvakas from the Rudram, Mahamrtyunjaya Mantra | by bene_be | 2026-06-05
+- [ ] | https://forum.amritananda.org/d/787-practicial-way-of-mediatation-sri-vidya-sadana | Practicial way of mediatation  - Sri Vidya Sadana | by puneethbs | 2026-06-14
+- [ ] | https://forum.amritananda.org/d/788-sri-vidya-for-gay-people | Sri vidya for gay people? | by arpit | 2026-06-15
+- [x] skipped | https://forum.amritananda.org/d/789-inquiry-about-next-online-beginner-batch-schedule -> skipped (admin/help thread) | Inquiry about next online beginner batch schedule. | by raosuraj92
+- [ ] | https://forum.amritananda.org/d/790-unofficial-devipuram-beginners-telegram-group | Unofficial Devipuram Beginner's Telegram Group | by nilasara | 2026-07-16
+- [ ] | https://forum.amritananda.org/d/791-trishati | Trishati | by GVK | 2026-07-19
+- [ ] | https://forum.amritananda.org/d/792-this-amritananda-sri-vidya-forum | This Amritananda Sri Vidya Forum | by nilasara | 2026-07-21
+- [ ] | https://forum.amritananda.org/d/793-my-experiences-with-guru-amritananda-natha-saraswati-in-2026 | My experiences with Guru Amritananda Natha Saraswati in 2026 | by Pushpak | 2026-07-22
+- [ ] | https://forum.amritananda.org/d/794-7-28-2026-when-next-beginners-class | 7-28-2026 - When Next Beginner's Class? | by nilasara | 2026-07-28
+- [ ] | https://forum.amritananda.org/d/795-maa-bhuvneshwari | Maa bhuvneshwari | by Saket | 2026-07-29
+- [ ] | https://forum.amritananda.org/d/796-regarding-the-maha-maha-guru-paduka-mantra | Regarding the Maha Maha Guru Paduka Mantra | by Kartik | 2026-08-01
+- [ ] | https://forum.amritananda.org/d/797-doubt | Doubt | by Pushpak | 2026-08-09
+- [x] skipped | https://forum.amritananda.org/d/798-registration -> skipped (admin/help thread) | registration | by Preetiprakash828
+- [ ] | https://forum.amritananda.org/d/799-can-anyone-share-their-experience-of-devi-with-panchadashi-mantra | Can anyone share their experience of devi with panchadashi mantra ? | by Jai34bahadur | 2026-08-20
+- [ ] | https://forum.amritananda.org/d/800-kick-it-up-a-notch | Kick it up a notch | by nilasara | 2026-08-28
+- [ ] | https://forum.amritananda.org/d/801-european-sri-vidya-network | European Sri Vidya Network | by MauriceO | 2026-09-02
+- [ ] | https://forum.amritananda.org/d/803-sexual-practices-while-embarking-on-the-spiritual-path | Sexual practices while embarking on the spiritual path | by arpit | 2026-09-23
+- [ ] | https://forum.amritananda.org/d/804-tripura-tallika-publication-khagamala-devis-of-devipuram | Tripura Tallika Publication: Khaḍgamālā Devīs of Devipuram | by admin | 2026-09-26
+- [ ] | https://forum.amritananda.org/d/805-soda-honey-boost-what-makes-it-so-popular | Soda Honey Boost – What Makes It So Popular? | by dockwock | 2026-11-24
