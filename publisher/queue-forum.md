@@ -4,8 +4,8 @@ Tick lines like: `- [x] guruji | URL -> slug.html`. Pre-marked `skipped` lines a
 Abuse or dispute threads: skip and list them for the owner.
 
 - [x] guruji | https://forum.amritananda.org/d/4-what-is-devipuram -> what-is-devipuram-guruji-in-his-own-words.html | What is Devipuram? | by admin
-- [ ] | https://forum.amritananda.org/d/5-who-is-guruji-sri-amtananda-natha-saraswati | Who is Guruji Śrī Amṛtānanda Nātha Saraswatī? | by admin | 2021-06-09
-- [ ] | https://forum.amritananda.org/d/7-why-are-all-the-figures-of-god-at-devipuram-are-in-the-form-of-the-woman | Why are all the ﬁgures of God at Devipuram are in the form of the woman? | by admin | 2021-06-09
+- [x] guruji | https://forum.amritananda.org/d/5-who-is-guruji-sri-amtananda-natha-saraswati -> who-is-guruji-amritananda-meaning-and-life-story.html | Who is Guruji Śrī Amṛtānanda Nātha Saraswatī? | by admin | 2021-06-09
+- [x] guruji | https://forum.amritananda.org/d/7-why-are-all-the-figures-of-god-at-devipuram-are-in-the-form-of-the-woman -> why-devipuram-deities-are-female-guruji.html | Why are all the ﬁgures of God at Devipuram are in the form of the woman? | by admin | 2021-06-09
 - [ ] | https://forum.amritananda.org/d/8-why-are-so-many-of-female-idols-at-devipuram-are-nude | Why are so many of female idols at Devipuram are nude? | by admin | 2021-06-09
 - [ ] | https://forum.amritananda.org/d/9-why-are-there-so-many-idols-there-is-not-god-one | Why are there so many idols there? Is not God One? | by admin | 2021-06-09
 - [x] skipped | https://forum.amritananda.org/d/13-forum-rules -> skipped (admin/help thread) | Forum Rules | by admin

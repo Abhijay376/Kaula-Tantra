@@ -166,3 +166,5 @@ Date, slug, term used, volume (from Google + Keyword Surfer where available).
 2026-12-15 | bhairava-sin-eater-kotwal-of-kashi-visuvalingam.html | "bhairava kotwal of kashi" | no live keyword tool in this run, chosen for search intent
 2026-12-16 | nigamananda-paramahamsa-tantra-jnana-yoga-prema.html | "nigamananda paramahamsa" | no live keyword tool in this run, chosen for search intent
 2026-12-16 | what-is-devipuram-guruji-in-his-own-words.html | "what is devipuram" | no live keyword tool in this run, chosen for search intent
+2026-12-17 | who-is-guruji-amritananda-meaning-and-life-story.html | "who is guruji amritananda" | no live keyword tool in this run, chosen for search intent
+2026-12-17 | why-devipuram-deities-are-female-guruji.html | "why is god female devipuram" | no live keyword tool in this run, chosen for search intent
