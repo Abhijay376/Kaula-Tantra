@@ -170,3 +170,5 @@ Date, slug, term used, volume (from Google + Keyword Surfer where available).
 2026-12-17 | why-devipuram-deities-are-female-guruji.html | "why is god female devipuram" | no live keyword tool in this run, chosen for search intent
 2026-12-18 | why-devipuram-goddesses-are-nude-lust-into-love-guruji.html | "why are devipuram goddesses nude" | no live keyword tool in this run, chosen for search intent
 2026-12-18 | why-so-many-idols-if-god-is-one-guruji.html | "why so many idols if god is one" | no live keyword tool in this run, chosen for search intent
+2026-12-19 | different-versions-of-gurujis-teachings.html | "different versions of guruji's teachings" | no live keyword tool in this run, chosen for search intent
+2026-12-19 | the-goddess-and-the-guru-gurujis-biography.html | "the goddess and the guru" | no live keyword tool in this run, chosen for search intent

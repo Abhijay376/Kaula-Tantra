@@ -12,13 +12,13 @@ Abuse or dispute threads: skip and list them for the owner.
 - [x] skipped | https://forum.amritananda.org/d/15-sanskrit-dictionaries -> skipped (admin/help thread) | Sanskrit Dictionaries | by admin
 - [x] skipped | https://forum.amritananda.org/d/16-online-devanagari-keyboards -> skipped (admin/help thread) | Online Devanagari Keyboards | by admin
 - [x] skipped | https://forum.amritananda.org/d/17-online-transliteration -> skipped (admin/help thread) | Online Transliteration | by admin
-- [ ] | https://forum.amritananda.org/d/18-sources-of-rare-scanned-books | Sources of Rare Scanned Books | by admin | 2021-06-12
-- [ ] | https://forum.amritananda.org/d/19-stotras-in-sanskrit-and-other-languages | Stotras in Sanskrit and Other Languages | by admin | 2021-06-12
+- [x] skipped | https://forum.amritananda.org/d/18-sources-of-rare-scanned-books -> skipped (only a list of book websites, too thin) | Sources of Rare Scanned Books | by admin | 2021-06-12
+- [x] skipped | https://forum.amritananda.org/d/19-stotras-in-sanskrit-and-other-languages -> skipped (only two website links, too thin) | Stotras in Sanskrit and Other Languages | by admin | 2021-06-12
 - [x] skipped | https://forum.amritananda.org/d/20-how-to-type-transliterated-sanskrit-with-diacritics-in-mac-osx -> skipped (admin/help thread) | How to Type Transliterated Sanskrit with Diacritics in Mac OSX | by admin
 - [x] skipped | https://forum.amritananda.org/d/21-devanagari-typing-and-keyboard-layouts -> skipped (admin/help thread) | Devanāgarī Typing and Keyboard Layouts | by admin
-- [ ] | https://forum.amritananda.org/d/24-on-the-variations-of-gurujis-teachings-audio | On the Variations of Guruji’s Teachings (Audio) | by admin | 2021-06-13
+- [x] guruji | https://forum.amritananda.org/d/24-on-the-variations-of-gurujis-teachings-audio -> different-versions-of-gurujis-teachings.html | On the Variations of Guruji’s Teachings (Audio) | by admin | 2021-06-13
 - [x] skipped | https://forum.amritananda.org/d/25-about-this-forum -> skipped (admin/help thread) | About this Forum | by admin
-- [ ] | https://forum.amritananda.org/d/27-the-goddess-and-the-guru-gurujis-biography | "The Goddess and the Guru" - Guruji's Biography | by admin | 2021-06-20
+- [x] reference | https://forum.amritananda.org/d/27-the-goddess-and-the-guru-gurujis-biography -> the-goddess-and-the-guru-gurujis-biography.html | "The Goddess and the Guru" - Guruji's Biography | by admin | 2021-06-20
 - [ ] | https://forum.amritananda.org/d/28-gifts-from-the-goddess-gurujis-selected-works | "Gifts from the Goddess" - Guruji's Selected Works | by admin | 2021-06-20
 - [x] skipped | https://forum.amritananda.org/d/30-tutorial-how-to-create-a-post -> skipped (admin/help thread) | Tutorial: How to Create a Post | by admin
 - [ ] | https://forum.amritananda.org/d/32-guruji-on-the-symbolism-of-kamakhya-seated-above-siva | Guruji on the symbolism of Kāmākhyā seated above Śiva | by admin | 2021-06-23
