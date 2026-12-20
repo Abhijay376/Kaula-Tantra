@@ -19,9 +19,9 @@ Abuse or dispute threads: skip and list them for the owner.
 - [x] guruji | https://forum.amritananda.org/d/24-on-the-variations-of-gurujis-teachings-audio -> different-versions-of-gurujis-teachings.html | On the Variations of Guruji’s Teachings (Audio) | by admin | 2021-06-13
 - [x] skipped | https://forum.amritananda.org/d/25-about-this-forum -> skipped (admin/help thread) | About this Forum | by admin
 - [x] reference | https://forum.amritananda.org/d/27-the-goddess-and-the-guru-gurujis-biography -> the-goddess-and-the-guru-gurujis-biography.html | "The Goddess and the Guru" - Guruji's Biography | by admin | 2021-06-20
-- [ ] | https://forum.amritananda.org/d/28-gifts-from-the-goddess-gurujis-selected-works | "Gifts from the Goddess" - Guruji's Selected Works | by admin | 2021-06-20
+- [x] reference | https://forum.amritananda.org/d/28-gifts-from-the-goddess-gurujis-selected-works -> gifts-from-the-goddess-gurujis-selected-works.html | "Gifts from the Goddess" - Guruji's Selected Works | by admin | 2021-06-20
 - [x] skipped | https://forum.amritananda.org/d/30-tutorial-how-to-create-a-post -> skipped (admin/help thread) | Tutorial: How to Create a Post | by admin
-- [ ] | https://forum.amritananda.org/d/32-guruji-on-the-symbolism-of-kamakhya-seated-above-siva | Guruji on the symbolism of Kāmākhyā seated above Śiva | by admin | 2021-06-23
+- [x] guruji | https://forum.amritananda.org/d/32-guruji-on-the-symbolism-of-kamakhya-seated-above-siva -> kamakhya-seated-above-shiva-symbolism-guruji.html | Guruji on the symbolism of Kāmākhyā seated above Śiva | by admin | 2021-06-23
 - [ ] | https://forum.amritananda.org/d/33-guru-stotram-compiled-by-guruji-english-devanagari-telugu-video-pdf | Guru Stotram Compiled by Guruji (English, Devanāgari, Telugu) (Video & PDF) | by admin | 2021-06-23
 - [ ] | https://forum.amritananda.org/d/34-guruji-amritananda-a-documentary-by-raja-choudhury-video-audio | Guruji Amritananda - A Documentary by Raja Choudhury (Video & Audio) | by admin | 2021-06-23
 - [ ] | https://forum.amritananda.org/d/35-powerful-healing-nama-trayi-astra-mantra-by-guruji-audio | Powerful Healing Nama Trayi Astra Mantra by Guruji (Audio) | by admin | 2021-06-23

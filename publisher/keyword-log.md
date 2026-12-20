@@ -172,3 +172,5 @@ Date, slug, term used, volume (from Google + Keyword Surfer where available).
 2026-12-18 | why-so-many-idols-if-god-is-one-guruji.html | "why so many idols if god is one" | no live keyword tool in this run, chosen for search intent
 2026-12-19 | different-versions-of-gurujis-teachings.html | "different versions of guruji's teachings" | no live keyword tool in this run, chosen for search intent
 2026-12-19 | the-goddess-and-the-guru-gurujis-biography.html | "the goddess and the guru" | no live keyword tool in this run, chosen for search intent
+2026-12-20 | gifts-from-the-goddess-gurujis-selected-works.html | "gifts from the goddess guruji" | no live keyword tool in this run, chosen for search intent
+2026-12-20 | kamakhya-seated-above-shiva-symbolism-guruji.html | "kamakhya seated above shiva" | no live keyword tool in this run, chosen for search intent
