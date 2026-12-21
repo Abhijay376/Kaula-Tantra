@@ -22,9 +22,9 @@ Abuse or dispute threads: skip and list them for the owner.
 - [x] reference | https://forum.amritananda.org/d/28-gifts-from-the-goddess-gurujis-selected-works -> gifts-from-the-goddess-gurujis-selected-works.html | "Gifts from the Goddess" - Guruji's Selected Works | by admin | 2021-06-20
 - [x] skipped | https://forum.amritananda.org/d/30-tutorial-how-to-create-a-post -> skipped (admin/help thread) | Tutorial: How to Create a Post | by admin
 - [x] guruji | https://forum.amritananda.org/d/32-guruji-on-the-symbolism-of-kamakhya-seated-above-siva -> kamakhya-seated-above-shiva-symbolism-guruji.html | Guruji on the symbolism of Kāmākhyā seated above Śiva | by admin | 2021-06-23
-- [ ] | https://forum.amritananda.org/d/33-guru-stotram-compiled-by-guruji-english-devanagari-telugu-video-pdf | Guru Stotram Compiled by Guruji (English, Devanāgari, Telugu) (Video & PDF) | by admin | 2021-06-23
-- [ ] | https://forum.amritananda.org/d/34-guruji-amritananda-a-documentary-by-raja-choudhury-video-audio | Guruji Amritananda - A Documentary by Raja Choudhury (Video & Audio) | by admin | 2021-06-23
-- [ ] | https://forum.amritananda.org/d/35-powerful-healing-nama-trayi-astra-mantra-by-guruji-audio | Powerful Healing Nama Trayi Astra Mantra by Guruji (Audio) | by admin | 2021-06-23
+- [x] guruji | https://forum.amritananda.org/d/33-guru-stotram-compiled-by-guruji-english-devanagari-telugu-video-pdf -> guru-stotram-with-meaning-guruji-13-verses.html | Guru Stotram Compiled by Guruji (English, Devanāgari, Telugu) (Video & PDF) | by admin | 2021-06-23
+- [x] skipped | https://forum.amritananda.org/d/34-guruji-amritananda-a-documentary-by-raja-choudhury-video-audio -> skipped (video embed with a short film blurb, too thin) | Guruji Amritananda - A Documentary by Raja Choudhury (Video & Audio) | by admin | 2021-06-23
+- [x] guruji | https://forum.amritananda.org/d/35-powerful-healing-nama-trayi-astra-mantra-by-guruji-audio -> nama-trayi-mantra-achyuta-ananta-govinda.html | Powerful Healing Nama Trayi Astra Mantra by Guruji (Audio) | by admin | 2021-06-23
 - [ ] | https://forum.amritananda.org/d/37-adoration-of-sri-guru-a-compilation-pdf | Adoration of Śrī Guru: A Compilation (PDF) | by admin | 2021-06-23
 - [ ] | https://forum.amritananda.org/d/38-panca-pallava-5-mantra-extensions | Pañca Pallava - 5 Mantra Extensions | by admin | 2021-06-24
 - [ ] | https://forum.amritananda.org/d/41-ganapatis-vedic-mantra-and-its-meaning-recited-by-guruji-audio | Gaṇapati's Vedic Mantra and its Meaning – Recited by Guruji (Audio) | by admin | 2021-07-02

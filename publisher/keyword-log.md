@@ -174,3 +174,5 @@ Date, slug, term used, volume (from Google + Keyword Surfer where available).
 2026-12-19 | the-goddess-and-the-guru-gurujis-biography.html | "the goddess and the guru" | no live keyword tool in this run, chosen for search intent
 2026-12-20 | gifts-from-the-goddess-gurujis-selected-works.html | "gifts from the goddess guruji" | no live keyword tool in this run, chosen for search intent
 2026-12-20 | kamakhya-seated-above-shiva-symbolism-guruji.html | "kamakhya seated above shiva" | no live keyword tool in this run, chosen for search intent
+2026-12-21 | guru-stotram-with-meaning-guruji-13-verses.html | "guru stotram with meaning" | no live keyword tool in this run, chosen for search intent
+2026-12-21 | nama-trayi-mantra-achyuta-ananta-govinda.html | "nama trayi mantra" | no live keyword tool in this run, chosen for search intent
