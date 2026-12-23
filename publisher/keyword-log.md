@@ -178,3 +178,5 @@ Date, slug, term used, volume (from Google + Keyword Surfer where available).
 2026-12-21 | nama-trayi-mantra-achyuta-ananta-govinda.html | "nama trayi mantra" | no live keyword tool in this run, chosen for search intent
 2026-12-22 | adoration-of-sri-guru-guru-worship-in-sri-vidya.html | "guru worship in sri vidya" | no live keyword tool in this run, chosen for search intent
 2026-12-22 | pancha-pallava-five-mantra-endings-meaning.html | "pancha pallava" | no live keyword tool in this run, chosen for search intent
+2026-12-23 | who-is-dattatreya-supreme-guru-in-sri-vidya.html | "who is dattatreya" | no live keyword tool in this run, chosen for search intent
+2026-12-23 | who-is-goddess-bala-tripurasundari-guruji.html | "bala tripurasundari" | no live keyword tool in this run, chosen for search intent

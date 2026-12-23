@@ -27,11 +27,11 @@ Abuse or dispute threads: skip and list them for the owner.
 - [x] guruji | https://forum.amritananda.org/d/35-powerful-healing-nama-trayi-astra-mantra-by-guruji-audio -> nama-trayi-mantra-achyuta-ananta-govinda.html | Powerful Healing Nama Trayi Astra Mantra by Guruji (Audio) | by admin | 2021-06-23
 - [x] guruji | https://forum.amritananda.org/d/37-adoration-of-sri-guru-a-compilation-pdf -> adoration-of-sri-guru-guru-worship-in-sri-vidya.html | Adoration of Śrī Guru: A Compilation (PDF) | by admin | 2021-06-23
 - [x] reference | https://forum.amritananda.org/d/38-panca-pallava-5-mantra-extensions -> pancha-pallava-five-mantra-endings-meaning.html | Pañca Pallava - 5 Mantra Extensions | by admin | 2021-06-24
-- [ ] | https://forum.amritananda.org/d/41-ganapatis-vedic-mantra-and-its-meaning-recited-by-guruji-audio | Gaṇapati's Vedic Mantra and its Meaning – Recited by Guruji (Audio) | by admin | 2021-07-02
-- [ ] | https://forum.amritananda.org/d/42-why-do-the-last-two-vowels-in-satcakra-japa-differ-from-the-alphabet-sequence | Why do the last two vowels in Ṣaṭcakra Japa differ from the alphabet sequence? | by admin | 2021-07-16
+- [x] guruji | https://forum.amritananda.org/d/41-ganapatis-vedic-mantra-and-its-meaning-recited-by-guruji-audio -> uscp-prayer-to-lord-ganesha.html (already on site) | Gaṇapati's Vedic Mantra and its Meaning – Recited by Guruji (Audio) | by admin | 2021-07-02
+- [x] skipped | https://forum.amritananda.org/d/42-why-do-the-last-two-vowels-in-satcakra-japa-differ-from-the-alphabet-sequence -> skipped (short letter note, too thin) | Why do the last two vowels in Ṣaṭcakra Japa differ from the alphabet sequence? | by admin | 2021-07-16
 - [x] skipped | https://forum.amritananda.org/d/43-goldendict-install-sanskrit-dictionaries-on-your-computer -> skipped (admin/help thread) | GoldenDict - Install Sanskrit Dictionaries on your Computer | by admin
-- [ ] | https://forum.amritananda.org/d/44-who-is-dattatreya | Who is Dattatreya? | by admin | 2021-07-16
-- [ ] | https://forum.amritananda.org/d/45-who-is-the-goddess-bala | Who is the Goddess Bālā? | by admin | 2021-07-16
+- [x] guruji | https://forum.amritananda.org/d/44-who-is-dattatreya -> who-is-dattatreya-supreme-guru-in-sri-vidya.html | Who is Dattatreya? | by admin | 2021-07-16
+- [x] guruji | https://forum.amritananda.org/d/45-who-is-the-goddess-bala -> who-is-goddess-bala-tripurasundari-guruji.html | Who is the Goddess Bālā? | by admin | 2021-07-16
 - [ ] | https://forum.amritananda.org/d/46-who-are-the-nitya-devis | Who are the Nityā Devis? | by admin | 2021-07-16
 - [ ] | https://forum.amritananda.org/d/47-who-are-the-10-wisdom-goddesses | Who are the 10 Wisdom Goddesses? | by admin | 2021-07-16
 - [ ] | https://forum.amritananda.org/d/48-what-is-devipurams-mahameru | What is Devipuram's Mahāmeru? | by admin | 2021-07-16
