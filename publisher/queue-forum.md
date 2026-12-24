@@ -32,9 +32,9 @@ Abuse or dispute threads: skip and list them for the owner.
 - [x] skipped | https://forum.amritananda.org/d/43-goldendict-install-sanskrit-dictionaries-on-your-computer -> skipped (admin/help thread) | GoldenDict - Install Sanskrit Dictionaries on your Computer | by admin
 - [x] guruji | https://forum.amritananda.org/d/44-who-is-dattatreya -> who-is-dattatreya-supreme-guru-in-sri-vidya.html | Who is Dattatreya? | by admin | 2021-07-16
 - [x] guruji | https://forum.amritananda.org/d/45-who-is-the-goddess-bala -> who-is-goddess-bala-tripurasundari-guruji.html | Who is the Goddess Bālā? | by admin | 2021-07-16
-- [ ] | https://forum.amritananda.org/d/46-who-are-the-nitya-devis | Who are the Nityā Devis? | by admin | 2021-07-16
-- [ ] | https://forum.amritananda.org/d/47-who-are-the-10-wisdom-goddesses | Who are the 10 Wisdom Goddesses? | by admin | 2021-07-16
-- [ ] | https://forum.amritananda.org/d/48-what-is-devipurams-mahameru | What is Devipuram's Mahāmeru? | by admin | 2021-07-16
+- [x] guruji | https://forum.amritananda.org/d/46-who-are-the-nitya-devis -> who-are-the-nitya-devis-moon-phases-sri-chakra.html | Who are the Nityā Devis? | by admin | 2021-07-16
+- [x] guruji | https://forum.amritananda.org/d/47-who-are-the-10-wisdom-goddesses -> dasha-maha-vidyas.html (already on site) | Who are the 10 Wisdom Goddesses? | by admin | 2021-07-16
+- [x] guruji | https://forum.amritananda.org/d/48-what-is-devipurams-mahameru -> what-is-mahameru-sri-meru-chakra-devipuram.html | What is Devipuram's Mahāmeru? | by admin | 2021-07-16
 - [ ] | https://forum.amritananda.org/d/49-devipuram-mahameru-a-divine-mother-speaks | Devipuram Mahāmeru: A Divine Mother Speaks | by admin | 2021-07-16
 - [ ] | https://forum.amritananda.org/d/50-the-merus-of-devipuram-a-conversation-with-guruji | The Merus of Devipuram: A Conversation with Guruji | by admin | 2021-07-16
 - [ ] | https://forum.amritananda.org/d/51-healing-chakras-through-affirmations-by-guruji-audio | Healing Chakras Through Affirmations by Guruji (Audio) | by admin | 2021-07-16

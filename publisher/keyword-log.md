@@ -180,3 +180,5 @@ Date, slug, term used, volume (from Google + Keyword Surfer where available).
 2026-12-22 | pancha-pallava-five-mantra-endings-meaning.html | "pancha pallava" | no live keyword tool in this run, chosen for search intent
 2026-12-23 | who-is-dattatreya-supreme-guru-in-sri-vidya.html | "who is dattatreya" | no live keyword tool in this run, chosen for search intent
 2026-12-23 | who-is-goddess-bala-tripurasundari-guruji.html | "bala tripurasundari" | no live keyword tool in this run, chosen for search intent
+2026-12-24 | who-are-the-nitya-devis-moon-phases-sri-chakra.html | "nitya devis" | no live keyword tool in this run, chosen for search intent
+2026-12-24 | what-is-mahameru-sri-meru-chakra-devipuram.html | "what is mahameru" | no live keyword tool in this run, chosen for search intent
