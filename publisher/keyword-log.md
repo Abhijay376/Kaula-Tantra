@@ -182,3 +182,5 @@ Date, slug, term used, volume (from Google + Keyword Surfer where available).
 2026-12-23 | who-is-goddess-bala-tripurasundari-guruji.html | "bala tripurasundari" | no live keyword tool in this run, chosen for search intent
 2026-12-24 | who-are-the-nitya-devis-moon-phases-sri-chakra.html | "nitya devis" | no live keyword tool in this run, chosen for search intent
 2026-12-24 | what-is-mahameru-sri-meru-chakra-devipuram.html | "what is mahameru" | no live keyword tool in this run, chosen for search intent
+2026-12-25 | can-sri-chakra-harm-without-initiation-devi-answers.html | "sri chakra without initiation" | no live keyword tool in this run, chosen for search intent
+2026-12-25 | maha-meru-at-home-guruji-interview-devipuram.html | "maha meru at home" | no live keyword tool in this run, chosen for search intent
