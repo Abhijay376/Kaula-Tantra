@@ -186,3 +186,5 @@ Date, slug, term used, volume (from Google + Keyword Surfer where available).
 2026-12-25 | maha-meru-at-home-guruji-interview-devipuram.html | "maha meru at home" | no live keyword tool in this run, chosen for search intent
 2026-12-26 | chakra-healing-affirmations-guruji-seven-chakras.html | "chakra healing affirmations" | no live keyword tool in this run, chosen for search intent
 2026-12-26 | cosmic-journey-of-the-soul-guruji-satsang-1991.html | "cosmic journey of the soul" | no live keyword tool in this run, chosen for search intent
+2026-12-27 | what-is-spirituality-interview-with-guruji.html | "what is spirituality" | no live keyword tool in this run, chosen for search intent
+2026-12-27 | kalyanananda-tirtha-guru-of-gurujis-guru.html | "kalyanananda tirtha" | no live keyword tool in this run, chosen for search intent
