@@ -42,8 +42,8 @@ Abuse or dispute threads: skip and list them for the owner.
 - [x] guruji | https://forum.amritananda.org/d/55-interview-with-guruji-amritananda-video-text -> what-is-spirituality-interview-with-guruji.html | Interview with Guruji Amritananda (Video & Text) | by admin | 2021-07-16
 - [x] skipped | https://forum.amritananda.org/d/56-parama-guru-sri-svaprakasananda-tirtha-hasa-avadhuta-guru-garu -> skipped (book extract on Guru Garu, life and passing already covered in guru-garu-katha-avadhuta-swaprakashananda-theertha.html and guru-poornima-guruji-on-his-gurus-passing.html) | Parama Guru: Śrī Svaprākāśānanda Tīrtha Haṁsa Avadhūta [Guru Garu] | by admin | 2021-07-16
 - [x] member | https://forum.amritananda.org/d/57-parameshti-guru-sri-kalyanananda-tirtha -> kalyanananda-tirtha-guru-of-gurujis-guru.html | Parameshti Guru: Śrī Kalyāṇānanda Tīrtha | by admin | 2021-07-16
-- [ ] | https://forum.amritananda.org/d/58-guruji-and-the-yakshini | Guruji and the Yakshini | by admin | 2021-07-16
-- [ ] | https://forum.amritananda.org/d/59-sri-lalita-pancaratna-stotra-learn-with-guruji-audio | Śrī Lalitā Pañcaratna Stotra - Learn with Guruji (Audio) | by admin | 2021-07-17
+- [x] guruji | https://forum.amritananda.org/d/58-guruji-and-the-yakshini -> guruji-and-the-yakshini-buried-treasure-story.html | Guruji and the Yakshini | by admin | 2021-07-16
+- [x] guruji | https://forum.amritananda.org/d/59-sri-lalita-pancaratna-stotra-learn-with-guruji-audio -> lalita-pancharatnam-lyrics-meaning-guruji.html | Śrī Lalitā Pañcaratna Stotra - Learn with Guruji (Audio) | by admin | 2021-07-17
 - [ ] | https://forum.amritananda.org/d/60-varahi-dhyana-sloka-parasurama-kalpasutra | Vārāhī Dhyāna Śloka (Paraśurāma Kalpasūtra) | by admin | 2021-07-17
 - [ ] | https://forum.amritananda.org/d/61-sri-varahi-dvadasa-nama-stotram-12-names-of-sri-varahi | Śrī Vārāhī Dvādaśa Nāma Stotram (12 Names Of Śrī Vārāhī) | by admin | 2021-07-17
 - [ ] | https://forum.amritananda.org/d/62-sri-varahi-kavacam | Śrī Vārāhī Kavacam | by admin | 2021-07-17

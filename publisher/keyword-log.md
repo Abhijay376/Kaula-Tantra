@@ -188,3 +188,5 @@ Date, slug, term used, volume (from Google + Keyword Surfer where available).
 2026-12-26 | cosmic-journey-of-the-soul-guruji-satsang-1991.html | "cosmic journey of the soul" | no live keyword tool in this run, chosen for search intent
 2026-12-27 | what-is-spirituality-interview-with-guruji.html | "what is spirituality" | no live keyword tool in this run, chosen for search intent
 2026-12-27 | kalyanananda-tirtha-guru-of-gurujis-guru.html | "kalyanananda tirtha" | no live keyword tool in this run, chosen for search intent
+2026-12-28 | guruji-and-the-yakshini-buried-treasure-story.html | "guruji yakshini story" | no live keyword tool in this run, chosen for search intent
+2026-12-28 | lalita-pancharatnam-lyrics-meaning-guruji.html | "lalita pancharatnam" | no live keyword tool in this run, chosen for search intent
