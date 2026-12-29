@@ -44,8 +44,8 @@ Abuse or dispute threads: skip and list them for the owner.
 - [x] member | https://forum.amritananda.org/d/57-parameshti-guru-sri-kalyanananda-tirtha -> kalyanananda-tirtha-guru-of-gurujis-guru.html | Parameshti Guru: Śrī Kalyāṇānanda Tīrtha | by admin | 2021-07-16
 - [x] guruji | https://forum.amritananda.org/d/58-guruji-and-the-yakshini -> guruji-and-the-yakshini-buried-treasure-story.html | Guruji and the Yakshini | by admin | 2021-07-16
 - [x] guruji | https://forum.amritananda.org/d/59-sri-lalita-pancaratna-stotra-learn-with-guruji-audio -> lalita-pancharatnam-lyrics-meaning-guruji.html | Śrī Lalitā Pañcaratna Stotra - Learn with Guruji (Audio) | by admin | 2021-07-17
-- [ ] | https://forum.amritananda.org/d/60-varahi-dhyana-sloka-parasurama-kalpasutra | Vārāhī Dhyāna Śloka (Paraśurāma Kalpasūtra) | by admin | 2021-07-17
-- [ ] | https://forum.amritananda.org/d/61-sri-varahi-dvadasa-nama-stotram-12-names-of-sri-varahi | Śrī Vārāhī Dvādaśa Nāma Stotram (12 Names Of Śrī Vārāhī) | by admin | 2021-07-17
+- [x] guruji | https://forum.amritananda.org/d/60-varahi-dhyana-sloka-parasurama-kalpasutra -> varahi-dhyana-sloka-lyrics-meaning-guruji.html | Vārāhī Dhyāna Śloka (Paraśurāma Kalpasūtra) | by admin | 2021-07-17
+- [x] member | https://forum.amritananda.org/d/61-sri-varahi-dvadasa-nama-stotram-12-names-of-sri-varahi -> varahi-12-names-dwadasa-nama-stotram-meaning.html | Śrī Vārāhī Dvādaśa Nāma Stotram (12 Names Of Śrī Vārāhī) | by admin | 2021-07-17
 - [ ] | https://forum.amritananda.org/d/62-sri-varahi-kavacam | Śrī Vārāhī Kavacam | by admin | 2021-07-17
 - [ ] | https://forum.amritananda.org/d/63-mahaganapati-dhyana-sloka-recited-by-guruji | Mahāgaṇapati Dhyāna Śloka (Recited by Guruji) | by admin | 2021-07-17
 - [ ] | https://forum.amritananda.org/d/65-varahi-navaratri-mantras-stotras-namavalis-pdf | Vārāhī Navarātri: Mantras, Stotras, Namavalis PDF | by admin | 2021-07-17

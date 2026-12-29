@@ -190,3 +190,5 @@ Date, slug, term used, volume (from Google + Keyword Surfer where available).
 2026-12-27 | kalyanananda-tirtha-guru-of-gurujis-guru.html | "kalyanananda tirtha" | no live keyword tool in this run, chosen for search intent
 2026-12-28 | guruji-and-the-yakshini-buried-treasure-story.html | "guruji yakshini story" | no live keyword tool in this run, chosen for search intent
 2026-12-28 | lalita-pancharatnam-lyrics-meaning-guruji.html | "lalita pancharatnam" | no live keyword tool in this run, chosen for search intent
+2026-12-29 | varahi-dhyana-sloka-lyrics-meaning-guruji.html | "varahi dhyana sloka" | no live keyword tool in this run, chosen for search intent
+2026-12-29 | varahi-12-names-dwadasa-nama-stotram-meaning.html | "varahi 12 names" | no live keyword tool in this run, chosen for search intent
