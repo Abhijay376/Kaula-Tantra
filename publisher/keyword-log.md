@@ -192,3 +192,5 @@ Date, slug, term used, volume (from Google + Keyword Surfer where available).
 2026-12-28 | lalita-pancharatnam-lyrics-meaning-guruji.html | "lalita pancharatnam" | no live keyword tool in this run, chosen for search intent
 2026-12-29 | varahi-dhyana-sloka-lyrics-meaning-guruji.html | "varahi dhyana sloka" | no live keyword tool in this run, chosen for search intent
 2026-12-29 | varahi-12-names-dwadasa-nama-stotram-meaning.html | "varahi 12 names" | no live keyword tool in this run, chosen for search intent
+2026-12-30 | varahi-kavacham-lyrics-meaning.html | "varahi kavacham" | no live keyword tool in this run, chosen for search intent
+2026-12-30 | mahaganapati-dhyana-sloka-lyrics-meaning-guruji.html | "mahaganapati dhyana sloka" | no live keyword tool in this run, chosen for search intent

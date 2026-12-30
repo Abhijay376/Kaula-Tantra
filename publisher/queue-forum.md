@@ -46,8 +46,8 @@ Abuse or dispute threads: skip and list them for the owner.
 - [x] guruji | https://forum.amritananda.org/d/59-sri-lalita-pancaratna-stotra-learn-with-guruji-audio -> lalita-pancharatnam-lyrics-meaning-guruji.html | Śrī Lalitā Pañcaratna Stotra - Learn with Guruji (Audio) | by admin | 2021-07-17
 - [x] guruji | https://forum.amritananda.org/d/60-varahi-dhyana-sloka-parasurama-kalpasutra -> varahi-dhyana-sloka-lyrics-meaning-guruji.html | Vārāhī Dhyāna Śloka (Paraśurāma Kalpasūtra) | by admin | 2021-07-17
 - [x] member | https://forum.amritananda.org/d/61-sri-varahi-dvadasa-nama-stotram-12-names-of-sri-varahi -> varahi-12-names-dwadasa-nama-stotram-meaning.html | Śrī Vārāhī Dvādaśa Nāma Stotram (12 Names Of Śrī Vārāhī) | by admin | 2021-07-17
-- [ ] | https://forum.amritananda.org/d/62-sri-varahi-kavacam | Śrī Vārāhī Kavacam | by admin | 2021-07-17
-- [ ] | https://forum.amritananda.org/d/63-mahaganapati-dhyana-sloka-recited-by-guruji | Mahāgaṇapati Dhyāna Śloka (Recited by Guruji) | by admin | 2021-07-17
+- [x] reference | https://forum.amritananda.org/d/62-sri-varahi-kavacam -> varahi-kavacham-lyrics-meaning.html | Śrī Vārāhī Kavacam | by admin | 2021-07-17
+- [x] guruji | https://forum.amritananda.org/d/63-mahaganapati-dhyana-sloka-recited-by-guruji -> mahaganapati-dhyana-sloka-lyrics-meaning-guruji.html | Mahāgaṇapati Dhyāna Śloka (Recited by Guruji) | by admin | 2021-07-17
 - [ ] | https://forum.amritananda.org/d/65-varahi-navaratri-mantras-stotras-namavalis-pdf | Vārāhī Navarātri: Mantras, Stotras, Namavalis PDF | by admin | 2021-07-17
 - [ ] | https://forum.amritananda.org/d/66-guruji-on-matangi | Guruji on Mātaṅgī | by admin | 2021-07-17
 - [ ] | https://forum.amritananda.org/d/67-sri-syamala-soasanama-stotram-16-names-of-syamala | Śrī Śyāmalā Ṣōḍaśanāma Stōtram (16 Names of Śyāmalā) | by admin | 2021-07-17
