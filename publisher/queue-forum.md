@@ -48,9 +48,9 @@ Abuse or dispute threads: skip and list them for the owner.
 - [x] member | https://forum.amritananda.org/d/61-sri-varahi-dvadasa-nama-stotram-12-names-of-sri-varahi -> varahi-12-names-dwadasa-nama-stotram-meaning.html | Śrī Vārāhī Dvādaśa Nāma Stotram (12 Names Of Śrī Vārāhī) | by admin | 2021-07-17
 - [x] reference | https://forum.amritananda.org/d/62-sri-varahi-kavacam -> varahi-kavacham-lyrics-meaning.html | Śrī Vārāhī Kavacam | by admin | 2021-07-17
 - [x] guruji | https://forum.amritananda.org/d/63-mahaganapati-dhyana-sloka-recited-by-guruji -> mahaganapati-dhyana-sloka-lyrics-meaning-guruji.html | Mahāgaṇapati Dhyāna Śloka (Recited by Guruji) | by admin | 2021-07-17
-- [ ] | https://forum.amritananda.org/d/65-varahi-navaratri-mantras-stotras-namavalis-pdf | Vārāhī Navarātri: Mantras, Stotras, Namavalis PDF | by admin | 2021-07-17
-- [ ] | https://forum.amritananda.org/d/66-guruji-on-matangi | Guruji on Mātaṅgī | by admin | 2021-07-17
-- [ ] | https://forum.amritananda.org/d/67-sri-syamala-soasanama-stotram-16-names-of-syamala | Śrī Śyāmalā Ṣōḍaśanāma Stōtram (16 Names of Śyāmalā) | by admin | 2021-07-17
+- [x] skipped | https://forum.amritananda.org/d/65-varahi-navaratri-mantras-stotras-namavalis-pdf -> skipped (only a contents list and a PDF download link) | Vārāhī Navarātri: Mantras, Stotras, Namavalis PDF | by admin | 2021-07-17
+- [x] guruji | https://forum.amritananda.org/d/66-guruji-on-matangi -> matangi-devi-guruji-on-the-ninth-mahavidya.html | Guruji on Mātaṅgī | by admin | 2021-07-17
+- [x] reference | https://forum.amritananda.org/d/67-sri-syamala-soasanama-stotram-16-names-of-syamala -> shyamala-16-names-shodasa-nama-stotram-meaning.html | Śrī Śyāmalā Ṣōḍaśanāma Stōtram (16 Names of Śyāmalā) | by admin | 2021-07-17
 - [ ] | https://forum.amritananda.org/d/68-bala-tripurasundari-meditation-by-yogamba-sahita-atmanandantha | Bālā Tripurasundari Meditation (by Yogamba Sahita Atmanandantha) | by admin | 2021-07-17
 - [ ] | https://forum.amritananda.org/d/69-mahaganapati-meditation-by-yogamba-sahita-atmanandantha | Mahāgaṇapati Meditation (by Yogamba Sahita Atmanandantha) | by admin | 2021-07-17
 - [ ] | https://forum.amritananda.org/d/70-raja-syama-navaratri-resources-mantras-stotras-namavalis | Rāja Śyāmā Navarātri Resources (Mantras, Stotras, Namavalis) | by admin | 2021-07-17
