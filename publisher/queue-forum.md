@@ -51,11 +51,11 @@ Abuse or dispute threads: skip and list them for the owner.
 - [x] skipped | https://forum.amritananda.org/d/65-varahi-navaratri-mantras-stotras-namavalis-pdf -> skipped (only a contents list and a PDF download link) | Vārāhī Navarātri: Mantras, Stotras, Namavalis PDF | by admin | 2021-07-17
 - [x] guruji | https://forum.amritananda.org/d/66-guruji-on-matangi -> matangi-devi-guruji-on-the-ninth-mahavidya.html | Guruji on Mātaṅgī | by admin | 2021-07-17
 - [x] reference | https://forum.amritananda.org/d/67-sri-syamala-soasanama-stotram-16-names-of-syamala -> shyamala-16-names-shodasa-nama-stotram-meaning.html | Śrī Śyāmalā Ṣōḍaśanāma Stōtram (16 Names of Śyāmalā) | by admin | 2021-07-17
-- [ ] | https://forum.amritananda.org/d/68-bala-tripurasundari-meditation-by-yogamba-sahita-atmanandantha | Bālā Tripurasundari Meditation (by Yogamba Sahita Atmanandantha) | by admin | 2021-07-17
-- [ ] | https://forum.amritananda.org/d/69-mahaganapati-meditation-by-yogamba-sahita-atmanandantha | Mahāgaṇapati Meditation (by Yogamba Sahita Atmanandantha) | by admin | 2021-07-17
-- [ ] | https://forum.amritananda.org/d/70-raja-syama-navaratri-resources-mantras-stotras-namavalis | Rāja Śyāmā Navarātri Resources (Mantras, Stotras, Namavalis) | by admin | 2021-07-17
-- [ ] | https://forum.amritananda.org/d/71-lalitopakhyana-lalita-mahatmya | Lalitopākhyāna (Lalitā Mahatmya) | by admin | 2021-07-17
-- [ ] | https://forum.amritananda.org/d/112-parasurama-kalpasutra | Paraśurāma Kalpasūtra | by admin | 2021-07-17
+- [x] reference | https://forum.amritananda.org/d/68-bala-tripurasundari-meditation-by-yogamba-sahita-atmanandantha -> bala-meditation-guide.html (already on site) | Bālā Tripurasundari Meditation (by Yogamba Sahita Atmanandantha) | by admin | 2021-07-17
+- [x] member | https://forum.amritananda.org/d/69-mahaganapati-meditation-by-yogamba-sahita-atmanandantha -> mahaganapati-mantra-meditation-28-syllables.html | Mahāgaṇapati Meditation (by Yogamba Sahita Atmanandantha) | by admin | 2021-07-17
+- [x] skipped | https://forum.amritananda.org/d/70-raja-syama-navaratri-resources-mantras-stotras-namavalis -> skipped (only a contents list, PDF downloads and links to other threads) | Rāja Śyāmā Navarātri Resources (Mantras, Stotras, Namavalis) | by admin | 2021-07-17
+- [x] skipped | https://forum.amritananda.org/d/71-lalitopakhyana-lalita-mahatmya -> skipped (only a book title and a PDF download link) | Lalitopākhyāna (Lalitā Mahatmya) | by admin | 2021-07-17
+- [x] guruji | https://forum.amritananda.org/d/112-parasurama-kalpasutra -> parashurama-kalpa-sutra-guruji-five-parts.html | Paraśurāma Kalpasūtra | by admin | 2021-07-17
 - [ ] | https://forum.amritananda.org/d/73-guruji-on-nyasa | Guruji on Nyāsa | by admin | 2021-07-17
 - [ ] | https://forum.amritananda.org/d/74-durga-suktam-text-audio-video | Durgā Sūktam (Text, Audio, Video) | by admin | 2021-07-17
 - [ ] | https://forum.amritananda.org/d/75-sri-suktam-text-video-audio | Śrī Sūktam (Text, Video, Audio) | by admin | 2021-07-17

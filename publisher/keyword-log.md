@@ -196,3 +196,5 @@ Date, slug, term used, volume (from Google + Keyword Surfer where available).
 2026-12-30 | mahaganapati-dhyana-sloka-lyrics-meaning-guruji.html | "mahaganapati dhyana sloka" | no live keyword tool in this run, chosen for search intent
 2026-12-31 | matangi-devi-guruji-on-the-ninth-mahavidya.html | "matangi devi" | no live keyword tool in this run, chosen for search intent
 2026-12-31 | shyamala-16-names-shodasa-nama-stotram-meaning.html | "shyamala 16 names" | no live keyword tool in this run, chosen for search intent
+2027-01-01 | mahaganapati-mantra-meditation-28-syllables.html | "mahaganapati mantra" | no live keyword tool in this run, chosen for search intent
+2027-01-01 | parashurama-kalpa-sutra-guruji-five-parts.html | "parashurama kalpa sutra" | no live keyword tool in this run, chosen for search intent
